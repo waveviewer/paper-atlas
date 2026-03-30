@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICLR 2026 Research Topic Explorer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        :root {
+            --bg: #f4efe6;
+            --panel: rgba(255, 252, 246, 0.92);
+            --panel-strong: #fffdf8;
+            --text: #1f2933;
+            --muted: #5c6670;
+            --accent: #bf5b2c;
+            --accent-strong: #8a3d1d;
+            --accent-soft: rgba(191, 91, 44, 0.12);
+            --secondary: #0b6e75;
+            --ok: #2d7f5e;
+            --bad: #c75146;
+            --shadow: 0 18px 50px rgba(43, 51, 57, 0.14);
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Georgia, "Times New Roman", "PingFang SC", "Hiragino Sans GB", serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, rgba(11, 110, 117, 0.16), transparent 28%),
+                radial-gradient(circle at top right, rgba(191, 91, 44, 0.18), transparent 24%),
+                linear-gradient(180deg, #f7f0e6 0%, #f0e8dd 100%);
+            min-height: 100vh;
+        }
+
+        .app-shell {
+            width: min(1460px, calc(100vw - 32px));
+            margin: 24px auto 40px;
+        }
+
+        .hero, .section, .sidebar, .review-panel {
+            background: var(--panel);
+            border: 1px solid rgba(31, 41, 51, 0.08);
+            box-shadow: var(--shadow);
+            backdrop-filter: blur(16px);
+        }
+
+        .hero {
+            position: relative;
+            overflow: hidden;
+            border-radius: 34px;
+            padding: 32px;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            right: -120px;
+            top: -120px;
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(191, 91, 44, 0.2), transparent 70%);
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--secondary);
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: rgba(11, 110, 117, 0.12);
+            margin-bottom: 20px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.35fr 0.9fr;
+            gap: 28px;
+            align-items: end;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            margin: 0;
+            font-size: clamp(34px, 5vw, 60px);
+            line-height: 0.94;
+            letter-spacing: -0.04em;
+        }
+
+        .hero p {
+            margin: 18px 0 0;
+            color: var(--muted);
+            font-size: 17px;
+            line-height: 1.7;
+            max-width: 760px;
+        }
+
+        .hero-meta, .reading-list, .topic-filter-wrap, .review-panel, .paper-card {
+            display: grid;
+            gap: 16px;
+        }
+
+        .meta-card {
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.66);
+            border: 1px solid rgba(31, 41, 51, 0.08);
+            padding: 18px 20px;
+        }
+
+        .meta-card strong {
+            display: block;
+            font-size: 24px;
+            margin-bottom: 6px;
+        }
+
+        .section {
+            margin-top: 28px;
+            border-radius: 30px;
+            padding: 28px;
+        }
+
+        .section-header, .domain-topline, .domain-actions, .tiny-row, .review-toolbar, .paper-meta, .topic-filter-actions {
+            display: flex;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .section-header {
+            align-items: end;
+            margin-bottom: 20px;
+        }
+
+        .section-header h2, .sidebar h2, .review-header h2 {
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: -0.03em;
+        }
+
+        .section-header p, .muted {
+            margin: 6px 0 0;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .stat-card {
+            padding: 20px 22px;
+            border-radius: 24px;
+            background: linear-gradient(180deg, rgba(255,255,255,0.82), rgba(252,248,241,0.92));
+            border: 1px solid rgba(31, 41, 51, 0.08);
+        }
+
+        .stat-value {
+            font-size: 36px;
+            letter-spacing: -0.05em;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 13px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+        }
+
+        .chart-grid {
+            display: grid;
+            grid-template-columns: minmax(0, 1.1fr) minmax(420px, 0.9fr);
+            gap: 20px;
+        }
+
+        .chart-card {
+            padding: 22px;
+            border-radius: 24px;
+            background: rgba(255, 255, 255, 0.76);
+            border: 1px solid rgba(31, 41, 51, 0.08);
+            min-height: 480px;
+        }
+
+        .chart-card h3 { margin: 0 0 10px; font-size: 22px; }
+        .chart-card p { margin: 0 0 18px; color: var(--muted); line-height: 1.6; }
+        .keyword-canvas-shell { height: 390px; }
+
+        .domain-chart-shell {
+            display: grid;
+            grid-template-columns: minmax(300px, 0.95fr) minmax(220px, 1.05fr);
+            gap: 16px;
+            align-items: center;
+            min-height: 380px;
+        }
+
+        .domain-canvas-wrap { position: relative; height: 340px; }
+
+        .domain-legend {
+            display: grid;
+            gap: 10px;
+            max-height: 360px;
+            overflow: auto;
+            padding-right: 8px;
+        }
+
+        .legend-item {
+            display: grid;
+            grid-template-columns: 14px 1fr auto;
+            gap: 10px;
+            align-items: center;
+            padding: 10px 12px;
+            border-radius: 16px;
+            background: rgba(244, 238, 227, 0.7);
+        }
+
+        .legend-dot { width: 14px; height: 14px; border-radius: 50%; }
+        .legend-label { font-size: 14px; }
+        .legend-value { font-size: 13px; color: var(--muted); }
+
+        .domain-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 18px;
+        }
+
+        .domain-card {
+            position: relative;
+            overflow: hidden;
+            border-radius: 28px;
+            padding: 24px;
+            background: linear-gradient(160deg, rgba(255,255,255,0.92), rgba(249,243,235,0.96));
+            border: 1px solid rgba(31, 41, 51, 0.08);
+            display: grid;
+            gap: 18px;
+        }
+
+        .domain-card > * {
+            position: relative;
+            z-index: 1;
+        }
+
+        .domain-card::after {
+            content: "";
+            position: absolute;
+            inset: auto -40px -40px auto;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(11, 110, 117, 0.18), transparent 72%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .domain-card h3 {
+            margin: 0;
+            font-size: 26px;
+            letter-spacing: -0.04em;
+        }
+
+        .paper-count {
+            min-width: 72px;
+            text-align: center;
+            padding: 10px 12px;
+            border-radius: 18px;
+            background: var(--accent-soft);
+            color: var(--accent-strong);
+            font-weight: 700;
+        }
+
+        .topic-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .topic-chip, button, .button-link {
+            border: 0;
+            border-radius: 999px;
+            text-decoration: none;
+        }
+
+        .topic-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 8px 12px;
+            background: rgba(11, 110, 117, 0.11);
+            color: var(--secondary);
+            font-size: 13px;
+        }
+
+        .topic-chip.active { background: var(--secondary); color: #fff; }
+
+        button, .button-link {
+            cursor: pointer;
+            padding: 12px 18px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: transform 0.18s ease, box-shadow 0.18s ease;
+        }
+
+        button:hover, .button-link:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 22px rgba(31, 41, 51, 0.12);
+        }
+
+        .primary-btn { background: linear-gradient(135deg, #bf5b2c, #d9804f); color: #fff; }
+        .secondary-btn { background: rgba(11, 110, 117, 0.12); color: var(--secondary); }
+        .ghost-btn { background: rgba(31, 41, 51, 0.06); color: var(--text); padding: 8px 12px; }
+
+        .review-layout {
+            display: grid;
+            grid-template-columns: 320px minmax(0, 1fr);
+            gap: 18px;
+            min-height: calc(100vh - 60px);
+        }
+
+        .sidebar, .review-panel { border-radius: 28px; padding: 22px; }
+
+        .sidebar {
+            display: grid;
+            grid-template-rows: auto auto 1fr auto;
+            gap: 16px;
+            min-height: 0;
+        }
+
+        .reading-list {
+            display: grid;
+            gap: 16px;
+            min-height: 0;
+            max-height: 100%;
+            overflow-y: auto;
+            overscroll-behavior: contain;
+            padding-right: 6px;
+        }
+
+        .reading-list::-webkit-scrollbar { width: 10px; }
+        .reading-list::-webkit-scrollbar-track { background: rgba(31, 41, 51, 0.06); border-radius: 999px; }
+        .reading-list::-webkit-scrollbar-thumb { background: rgba(11, 110, 117, 0.35); border-radius: 999px; }
+
+        .reading-item {
+            border-radius: 18px;
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.82);
+            border: 1px solid rgba(31, 41, 51, 0.07);
+            display: grid;
+            gap: 8px;
+        }
+
+        .reading-item strong { font-size: 15px; line-height: 1.45; }
+        .tiny-row { font-size: 12px; color: var(--muted); align-items: center; }
+
+        .review-frame {
+            display: grid;
+            grid-template-columns: 84px minmax(0, 1fr) 84px;
+            gap: 18px;
+            align-items: stretch;
+        }
+
+        .nav-btn {
+            border-radius: 24px;
+            background: rgba(11, 110, 117, 0.12);
+            color: var(--secondary);
+            font-size: 24px;
+            min-height: 100%;
+        }
+
+        .paper-card {
+            border-radius: 30px;
+            background: var(--panel-strong);
+            border: 1px solid rgba(31, 41, 51, 0.08);
+            padding: 28px;
+        }
+
+        .paper-header { display: grid; gap: 10px; }
+
+        .paper-header h3 {
+            margin: 0;
+            font-size: clamp(28px, 3vw, 40px);
+            line-height: 1.1;
+            letter-spacing: -0.04em;
+        }
+
+        .paper-meta { align-items: center; color: var(--muted); font-size: 14px; }
+
+        .abstract-card {
+            padding: 18px 20px;
+            border-radius: 22px;
+            background: linear-gradient(180deg, rgba(244, 238, 227, 0.72), rgba(255,255,255,0.92));
+            border: 1px solid rgba(191, 91, 44, 0.14);
+        }
+
+        .abstract-card h4, .keyword-block h4 { margin: 0 0 12px; font-size: 17px; }
+        .abstract-card p { margin: 0; line-height: 1.8; color: #36414a; white-space: pre-wrap; }
+
+        .notice {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 12px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(11, 110, 117, 0.11);
+            color: var(--secondary);
+            font-size: 12px;
+        }
+
+        .action-bar {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .decision-btn { padding: 18px 20px; border-radius: 22px; font-size: 18px; }
+        .reject-btn { background: rgba(199, 81, 70, 0.13); color: var(--bad); }
+        .accept-btn { background: rgba(45, 127, 94, 0.16); color: var(--ok); }
+
+        .empty-state {
+            padding: 22px;
+            border-radius: 20px;
+            background: rgba(31, 41, 51, 0.05);
+            color: var(--muted);
+            text-align: center;
+        }
+
+        .footer-note { margin-top: 20px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+
+        @media (max-width: 1180px) {
+            .hero-grid, .chart-grid, .review-layout, .review-frame, .domain-chart-shell { grid-template-columns: 1fr; }
+            .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .nav-btn { min-height: 64px; }
+        }
+
+        @media (max-width: 720px) {
+            .app-shell { width: min(100vw - 16px, 100%); margin-top: 12px; }
+            .hero, .section, .sidebar, .review-panel, .paper-card { padding: 18px; border-radius: 22px; }
+            .stats-grid, .action-bar { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    <script src="./keyword_app_data.js"></script>
+    <script>
+        const APP_DATA = window.__ICLR_APP_DATA__;
+        if (!APP_DATA) {
+            document.getElementById('app').innerHTML = '<div style="width:min(860px,calc(100vw - 32px));margin:40px auto;padding:24px;border-radius:24px;background:rgba(255,252,246,0.96);border:1px solid rgba(31,41,51,0.08);box-shadow:0 18px 50px rgba(43,51,57,0.14);font-family:Georgia,serif;color:#1f2933;line-height:1.7;">页面数据未成功加载。请确认 keyword_app_data.js 与当前 HTML 位于同一目录，然后重新打开页面。</div>';
+            throw new Error('window.__ICLR_APP_DATA__ is missing');
+        }
+        const COLORS = ['#bf5b2c', '#0b6e75', '#d9804f', '#567c8d', '#7f5539', '#2d7f5e', '#9a6d38', '#9f3a2b', '#436f6f', '#7a8c5f', '#b48b57', '#5e6e82'];
+        const app = document.getElementById('app');
+        const requestedDomain = new URLSearchParams(window.location.search).get('domain');
+
+        function escapeHtml(value) {
+            return String(value)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function saveJson(key, value) { localStorage.setItem(key, JSON.stringify(value)); }
+
+        function loadJson(key, fallback) {
+            try {
+                const raw = localStorage.getItem(key);
+                return raw ? JSON.parse(raw) : fallback;
+            } catch (error) {
+                return fallback;
+            }
+        }
+
+        function getDomainPapers(domain) {
+            return APP_DATA.papers
+                .filter((paper) => paper.domain === domain)
+                .sort((left, right) => left.title.localeCompare(right.title));
+        }
+
+        function openDomain(domain) {
+            const url = `${window.location.pathname}?domain=${encodeURIComponent(domain)}`;
+            window.open(url, '_blank');
+        }
+
+        window.openDomain = openDomain;
+
+        function buildMarkdown(domain, selectedPapers) {
+            const conferenceName = APP_DATA.summary.conference_name || 'Conference';
+            const creatorName = APP_DATA.summary.creator_name || 'Unknown Creator';
+            const creatorEmail = APP_DATA.summary.creator_email || '';
+            const copyrightLicense = APP_DATA.summary.copyright_license || 'All rights reserved';
+            const lines = [
+                `# ${conferenceName} 精读列表 - ${domain}`,
+                '',
+                `导出时间: ${new Date().toLocaleString('zh-CN')}`,
+                `论文数量: ${selectedPapers.length}`,
+                `制作人: ${creatorName}${creatorEmail ? ` (${creatorEmail})` : ''}`,
+                `许可协议: ${copyrightLicense}`,
+                '',
+            ];
+            selectedPapers.forEach((paper, index) => {
+                lines.push(`## ${index + 1}. ${paper.title}`);
+                lines.push('');
+                lines.push(`- Authors: ${paper.authors.join(', ')}`);
+                lines.push(`- Domain: ${paper.domain}`);
+                lines.push(`- Topics: ${paper.topics.join(' / ')}`);
+                lines.push(`- Category: ${paper.category}`);
+                lines.push(`- Venue: ${paper.venue}`);
+                lines.push(`- Forum: ${paper.forum_url}`);
+                lines.push(`- PDF: ${paper.pdf_url}`);
+                lines.push(`- Keywords: ${paper.keywords.join(', ')}`);
+                if (paper.has_open_source_repo && paper.github_repo_candidates?.length) {
+                    lines.push(`- Code: ${paper.github_repo_candidates.join(', ')}`);
+                }
+                lines.push('');
+                lines.push('### 中文摘要');
+                lines.push('');
+                lines.push(paper.abstract_zh || '未缓存中文摘要，以下为英文摘要。');
+                lines.push('');
+                if (!paper.abstract_zh && paper.abstract_en) {
+                    lines.push('### English Abstract');
+                    lines.push('');
+                    lines.push(paper.abstract_en);
+                    lines.push('');
+                }
+            });
+            return lines.join('\n');
+        }
+
+        function triggerDownload(filename, content) {
+            const blob = new Blob([content], { type: 'text/markdown;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const anchor = document.createElement('a');
+            anchor.href = url;
+            anchor.download = filename;
+            document.body.appendChild(anchor);
+            anchor.click();
+            anchor.remove();
+            URL.revokeObjectURL(url);
+        }
+
+        function renderHomePage() {
+            const conferenceName = APP_DATA.summary.conference_name || 'Conference';
+            const creatorName = APP_DATA.summary.creator_name || 'Unknown Creator';
+            const creatorEmail = APP_DATA.summary.creator_email || '';
+            const copyrightLicense = APP_DATA.summary.copyright_license || 'All rights reserved';
+            app.innerHTML = `
+                <div class="app-shell">
+                    <section class="hero">
+                        <div class="hero-grid">
+                            <div>
+                                <div class="eyebrow">${escapeHtml(conferenceName)} • Formal Accepts Only • Topic Explorer</div>
+                                <h1>热点速览，逐篇精读。</h1>
+                                <p>正式录用论文按研究领域与细分 topic 做了归纳，你可以从热点概览进入某个领域，在新页面里逐篇审读，勾选需要精读的文章，并导出为本地 Markdown。</p>
+                            </div>
+                            <div class="hero-meta">
+                                <div class="meta-card"><strong>${escapeHtml(creatorName)}</strong><span>制作人${creatorEmail ? `：${escapeHtml(creatorEmail)}` : ''}</span></div>
+                                <div class="meta-card"><strong>${APP_DATA.summary.total_papers}</strong><span>正式录用论文，已自动排除所有 conditional accept。</span></div>
+                                <div class="meta-card"><strong>${APP_DATA.summary.open_source_papers || 0}</strong><span>带公开代码仓库的论文，可在审读页一键筛选。</span></div>
+                                <div class="meta-card"><strong>${escapeHtml(APP_DATA.summary.top_domain_name)}</strong><span>当前最热领域，覆盖 ${APP_DATA.summary.top_domain_papers} 篇论文。</span></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="section">
+                        <div class="section-header">
+                            <div>
+                                <h2>整体概览</h2>
+                                <p>统计基于正式录用论文，领域计数采用主领域分类。</p>
+                            </div>
+                            <div class="muted">生成时间：${escapeHtml(APP_DATA.summary.generated_at)}</div>
+                        </div>
+                        <div class="stats-grid">
+                            <div class="stat-card"><div class="stat-value">${APP_DATA.summary.total_papers}</div><div class="stat-label">正式录用论文</div></div>
+                            <div class="stat-card"><div class="stat-value">${APP_DATA.summary.open_source_papers || 0}</div><div class="stat-label">开源代码论文</div></div>
+                            <div class="stat-card"><div class="stat-value">${APP_DATA.summary.unique_keywords}</div><div class="stat-label">独立关键词</div></div>
+                            <div class="stat-card"><div class="stat-value">${APP_DATA.summary.domain_count}</div><div class="stat-label">研究领域</div></div>
+                            <div class="stat-card"><div class="stat-value">${APP_DATA.summary.total_topics}</div><div class="stat-label">细分 Topic</div></div>
+                        </div>
+                    </section>
+
+                    <section class="section">
+                        <div class="section-header">
+                            <div>
+                                <h2>热点分布</h2>
+                            </div>
+                        </div>
+                        <div class="chart-grid">
+                            <div class="chart-card">
+                                <h3>高频关键词</h3>
+                                <div class="keyword-canvas-shell"><canvas id="keywordChart"></canvas></div>
+                            </div>
+                            <div class="chart-card">
+                                <h3>主领域分布</h3>
+                                <p>每篇论文只归入一个主领域，反映会议总体结构。</p>
+                                <div class="domain-chart-shell">
+                                    <div class="domain-canvas-wrap"><canvas id="domainChart"></canvas></div>
+                                    <div id="domainLegend" class="domain-legend"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="section">
+                        <div class="section-header">
+                            <div>
+                                <h2>进入审读模式</h2>
+                                <p>点击任一领域，会在新页面打开审读界面。你可以先按 topic 过滤，再逐篇打叉或打勾。打勾的论文会进入左侧精读列表，并支持导出到本地 Markdown。</p>
+                            </div>
+                        </div>
+                        <div class="domain-grid">
+                            ${APP_DATA.domain_stats.map((domain, index) => `
+                                <article class="domain-card">
+                                    <div class="domain-topline">
+                                        <div>
+                                            <h3>${escapeHtml(domain.name)}</h3>
+                                            <div class="muted">Top ${index + 1} 热点领域 • ${domain.topic_count} 个 topic • 开源 ${domain.open_source_paper_count || 0} 篇</div>
+                                        </div>
+                                        <div class="paper-count">${domain.paper_count}<br><span style="font-size:12px;font-weight:500;">papers</span></div>
+                                    </div>
+                                    <div class="topic-list">
+                                        ${domain.top_topics.map((topic) => `<span class="topic-chip">${escapeHtml(topic.name)} · ${topic.count}</span>`).join('')}
+                                    </div>
+                                    <div class="domain-actions">
+                                        <div class="muted">代表关键词：${escapeHtml(domain.sample_keywords.join(', '))}</div>
+                                        <button class="primary-btn open-domain-btn" type="button" data-domain="${escapeHtml(domain.name)}">打开审读页</button>
+                                    </div>
+                                </article>
+                            `).join('')}
+                        </div>
+                        <div class="footer-note">审读页会将阅读位置和精读列表保存到浏览器本地存储中。导出时只会包含你勾选的论文。制作人：${escapeHtml(creatorName)}${creatorEmail ? `（${escapeHtml(creatorEmail)}）` : ''}。许可协议：${escapeHtml(copyrightLicense)}。</div>
+                    </section>
+                </div>
+            `;
+            document.querySelectorAll('.open-domain-btn').forEach((button) => {
+                button.addEventListener('click', (event) => {
+                    const domain = event.currentTarget.getAttribute('data-domain');
+                    if (domain) {
+                        openDomain(domain);
+                    }
+                });
+            });
+            renderCharts();
+        }
+
+        function renderCharts() {
+            const keywordCtx = document.getElementById('keywordChart').getContext('2d');
+            new Chart(keywordCtx, {
+                type: 'bar',
+                data: {
+                    labels: APP_DATA.top_keywords.map((item) => item.keyword),
+                    datasets: [{
+                        data: APP_DATA.top_keywords.map((item) => item.count),
+                        borderRadius: 12,
+                        backgroundColor: APP_DATA.top_keywords.map((_, index) => COLORS[index % COLORS.length] + 'cc'),
+                    }],
+                },
+                options: {
+                    indexAxis: 'y',
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: {
+                        x: { beginAtZero: true, grid: { color: 'rgba(31,41,51,0.08)' } },
+                        y: { grid: { display: false } },
+                    },
+                },
+            });
+
+            const domainCtx = document.getElementById('domainChart').getContext('2d');
+            new Chart(domainCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: APP_DATA.domain_stats.map((domain) => domain.name),
+                    datasets: [{
+                        data: APP_DATA.domain_stats.map((domain) => domain.paper_count),
+                        backgroundColor: APP_DATA.domain_stats.map((_, index) => COLORS[index % COLORS.length]),
+                        borderWidth: 0,
+                        hoverOffset: 8,
+                    }],
+                },
+                options: {
+                    maintainAspectRatio: false,
+                    cutout: '60%',
+                    plugins: { legend: { display: false } },
+                },
+            });
+
+            document.getElementById('domainLegend').innerHTML = APP_DATA.domain_stats
+                .map((domain, index) => `
+                    <div class="legend-item">
+                        <span class="legend-dot" style="background:${COLORS[index % COLORS.length]}"></span>
+                        <span class="legend-label">${escapeHtml(domain.name)}</span>
+                        <span class="legend-value">${domain.paper_count}</span>
+                    </div>
+                `)
+                .join('');
+        }
+
+        function renderReviewPage(domain) {
+            const allPapers = getDomainPapers(domain);
+            if (!allPapers.length) {
+                app.innerHTML = `<div class="app-shell"><section class="section"><h2>未找到领域</h2><p class="muted">领域 ${escapeHtml(domain)} 没有对应论文。请返回首页重新选择。</p><button class="primary-btn" type="button" onclick="window.location.href = window.location.pathname">返回首页</button></section></div>`;
+                return;
+            }
+
+            const domainInfo = APP_DATA.domain_stats.find((item) => item.name === domain);
+            const confSlug = String(APP_DATA.summary.conference_name || 'conference').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+            const prefix = `${confSlug}-review-${domain}`;
+            let activeTopics = loadJson(`${prefix}-topics`, []);
+            let readingListIds = loadJson(`${prefix}-reading-list`, []);
+            let cursorIndex = loadJson(`${prefix}-cursor`, 0);
+            let rejectedIds = loadJson(`${prefix}-rejected`, []);
+            let onlyWithRepo = loadJson(`${prefix}-only-repo`, false);
+
+            function getFilteredPapers() {
+                let filtered = allPapers;
+                if (onlyWithRepo) {
+                    filtered = filtered.filter((paper) => paper.has_open_source_repo);
+                }
+                if (!activeTopics.length) { return filtered; }
+                return filtered.filter((paper) => paper.topics.some((topic) => activeTopics.includes(topic)));
+            }
+
+            function persist() {
+                saveJson(`${prefix}-topics`, activeTopics);
+                saveJson(`${prefix}-reading-list`, readingListIds);
+                saveJson(`${prefix}-cursor`, cursorIndex);
+                saveJson(`${prefix}-rejected`, rejectedIds);
+                saveJson(`${prefix}-only-repo`, onlyWithRepo);
+            }
+
+            function advance(step) {
+                const filtered = getFilteredPapers();
+                if (!filtered.length) {
+                    cursorIndex = 0;
+                } else {
+                    cursorIndex = (cursorIndex + step + filtered.length) % filtered.length;
+                }
+                persist();
+                render();
+            }
+
+            function toggleTopic(topic) {
+                activeTopics = activeTopics.includes(topic)
+                    ? activeTopics.filter((item) => item !== topic)
+                    : [...activeTopics, topic];
+                cursorIndex = 0;
+                persist();
+                render();
+            }
+
+            function clearTopics() {
+                activeTopics = [];
+                cursorIndex = 0;
+                persist();
+                render();
+            }
+
+            function clearCurrentState() {
+                activeTopics = [];
+                readingListIds = [];
+                rejectedIds = [];
+                onlyWithRepo = false;
+                cursorIndex = 0;
+                persist();
+                render();
+            }
+
+            function toggleRepoOnly() {
+                onlyWithRepo = !onlyWithRepo;
+                cursorIndex = 0;
+                persist();
+                render();
+            }
+
+            function acceptCurrent(paper) {
+                if (!readingListIds.includes(paper.forum_id)) {
+                    readingListIds = [...readingListIds, paper.forum_id];
+                }
+                rejectedIds = rejectedIds.filter((id) => id !== paper.forum_id);
+                persist();
+                advance(1);
+            }
+
+            function rejectCurrent(paper) {
+                if (!rejectedIds.includes(paper.forum_id)) {
+                    rejectedIds = [...rejectedIds, paper.forum_id];
+                }
+                persist();
+                advance(1);
+            }
+
+            function removeFromReadingList(forumId) {
+                readingListIds = readingListIds.filter((id) => id !== forumId);
+                persist();
+                render();
+            }
+
+            function exportReadingList() {
+                const selectedPapers = readingListIds.map((id) => allPapers.find((paper) => paper.forum_id === id)).filter(Boolean);
+                if (!selectedPapers.length) {
+                    alert('当前精读列表为空，无法导出。');
+                    return;
+                }
+                const safeDomain = domain.replace(/[^\w\u4e00-\u9fa5-]+/g, '_');
+                triggerDownload(`${safeDomain}_reading_list.md`, buildMarkdown(domain, selectedPapers));
+            }
+
+            function render() {
+                const filtered = getFilteredPapers();
+                const currentPaper = filtered[cursorIndex] || null;
+                const readingListPapers = readingListIds.map((id) => allPapers.find((paper) => paper.forum_id === id)).filter(Boolean);
+                app.innerHTML = `
+                    <div class="app-shell review-layout">
+                        <aside class="sidebar">
+                            <div>
+                                <h2>${escapeHtml(domain)}</h2>
+                                <p class="muted">${escapeHtml(domainInfo.description)}</p>
+                            </div>
+                            <div class="meta-card" style="background:rgba(11,110,117,0.08);">
+                                <strong>${readingListPapers.length}</strong>
+                                <span>已加入精读列表</span>
+                            </div>
+                            <div class="reading-list">
+                                ${readingListPapers.length ? readingListPapers.map((paper) => `
+                                    <div class="reading-item">
+                                        <strong>${escapeHtml(paper.title)}</strong>
+                                        <div class="tiny-row">
+                                            <span>${escapeHtml(paper.topics.join(' / '))}</span>
+                                            <button class="ghost-btn remove-reading-item-btn" type="button" data-forum-id="${escapeHtml(paper.forum_id)}">移除</button>
+                                        </div>
+                                    </div>
+                                `).join('') : '<div class="empty-state">还没有勾选的论文。看到值得精读的内容时点右下角的勾即可。</div>'}
+                            </div>
+                            <div class="topic-filter-actions">
+                                <button class="primary-btn" type="button" onclick="window.__reviewApi.exportList()">导出 Markdown</button>
+                                <button class="ghost-btn" type="button" onclick="window.__reviewApi.clearState()">清空当前状态</button>
+                                <button class="secondary-btn" type="button" onclick="window.location.href = window.location.pathname">返回首页</button>
+                            </div>
+                        </aside>
+
+                        <section class="review-panel">
+                            <div class="review-toolbar">
+                                <div class="review-header">
+                                    <h2>逐篇审读</h2>
+                                    <p class="muted">当前筛选后共有 ${filtered.length} 篇论文。支持左右切换，或直接按键盘方向键。打勾会自动加入左侧列表并切到下一篇。${onlyWithRepo ? '已开启仅看有代码。' : ''}</p>
+                                </div>
+                                <div class="meta-card" style="min-width:220px;">
+                                    <strong>${currentPaper ? cursorIndex + 1 : 0} / ${filtered.length}</strong>
+                                    <span>当前位置${rejectedIds.length ? `，已跳过 ${rejectedIds.length} 篇` : ''}</span>
+                                </div>
+                            </div>
+
+                            <div class="topic-filter-wrap">
+                                <div class="topic-list">
+                                    ${domainInfo.topics.map((topic) => `
+                                        <button class="topic-chip topic-filter-btn ${activeTopics.includes(topic.name) ? 'active' : ''}" type="button" data-topic="${escapeHtml(topic.name)}">${escapeHtml(topic.name)} · ${topic.count}</button>
+                                    `).join('')}
+                                </div>
+                                <div class="topic-filter-actions">
+                                    <button class="ghost-btn" type="button" onclick="window.__reviewApi.toggleRepoOnly()">${onlyWithRepo ? '显示全部论文' : '仅看有代码'}</button>
+                                    <button class="ghost-btn" type="button" onclick="window.__reviewApi.clearTopics()">清空 Topic 筛选</button>
+                                </div>
+                            </div>
+
+                            ${currentPaper ? `
+                                <div class="review-frame">
+                                    <button class="nav-btn" type="button" onclick="window.__reviewApi.prev()">←</button>
+                                    <article class="paper-card">
+                                        <div class="paper-header">
+                                            <div class="paper-meta">
+                                                <span>${escapeHtml(currentPaper.category)}</span>
+                                                <span>•</span>
+                                                <span>${escapeHtml(currentPaper.venue)}</span>
+                                                <span>•</span>
+                                                <span>${escapeHtml(currentPaper.topics.join(' / '))}</span>
+                                            </div>
+                                            <h3>${escapeHtml(currentPaper.title)}</h3>
+                                            <div class="paper-meta"><span>${escapeHtml(currentPaper.authors.join(', '))}</span></div>
+                                            <div class="topic-filter-actions">
+                                                <a class="button-link secondary-btn" href="${escapeHtml(currentPaper.forum_url)}" target="_blank" rel="noreferrer">OpenReview</a>
+                                                <a class="button-link secondary-btn" href="${escapeHtml(currentPaper.pdf_url)}" target="_blank" rel="noreferrer">PDF</a>
+                                                ${(currentPaper.github_repo_candidates || []).slice(0, 2).map((repoUrl) => `<a class="button-link secondary-btn" href="${escapeHtml(repoUrl)}" target="_blank" rel="noreferrer">Code</a>`).join('')}
+                                            </div>
+                                        </div>
+
+                                        <div class="abstract-card">
+                                            <h4>中文摘要</h4>
+                                            <p>${escapeHtml(currentPaper.abstract_zh || currentPaper.abstract_en || '暂无摘要')}</p>
+                                            ${currentPaper.abstract_zh ? '' : '<div class="notice">当前未缓存中文摘要，已回退为英文摘要。</div>'}
+                                        </div>
+
+                                        <div class="keyword-block">
+                                            <h4>关键词</h4>
+                                            <div class="topic-list">${currentPaper.keywords.map((keyword) => `<span class="topic-chip">${escapeHtml(keyword)}</span>`).join('')}</div>
+                                        </div>
+
+                                        <div class="action-bar">
+                                            <button class="decision-btn reject-btn" type="button" onclick="window.__reviewApi.reject()">✕ 跳过，下一篇</button>
+                                            <button class="decision-btn accept-btn" type="button" onclick="window.__reviewApi.accept()">✓ 加入精读列表</button>
+                                        </div>
+                                    </article>
+                                    <button class="nav-btn" type="button" onclick="window.__reviewApi.next()">→</button>
+                                </div>
+                            ` : '<div class="empty-state">当前 Topic 组合下没有论文。请放宽筛选条件。</div>'}
+                        </section>
+                    </div>
+                `;
+
+                window.__reviewApi = {
+                    prev: () => advance(-1),
+                    next: () => advance(1),
+                    toggleTopic,
+                    toggleRepoOnly,
+                    clearTopics,
+                    clearState: clearCurrentState,
+                    accept: () => currentPaper && acceptCurrent(currentPaper),
+                    reject: () => currentPaper && rejectCurrent(currentPaper),
+                    remove: removeFromReadingList,
+                    exportList: exportReadingList,
+                };
+
+                app.querySelectorAll('.remove-reading-item-btn').forEach((button) => {
+                    button.addEventListener('click', (event) => {
+                        const forumId = event.currentTarget.getAttribute('data-forum-id');
+                        if (forumId) {
+                            removeFromReadingList(forumId);
+                        }
+                    });
+                });
+
+                app.querySelectorAll('.topic-filter-btn').forEach((button) => {
+                    button.addEventListener('click', (event) => {
+                        const topic = event.currentTarget.getAttribute('data-topic');
+                        if (topic) {
+                            toggleTopic(topic);
+                        }
+                    });
+                });
+            }
+
+            window.onkeydown = (event) => {
+                if (event.key === 'ArrowLeft') { advance(-1); }
+                else if (event.key === 'ArrowRight') { advance(1); }
+            };
+
+            persist();
+            render();
+        }
+
+        if (requestedDomain) { renderReviewPage(requestedDomain); }
+        else { renderHomePage(); }
+    </script>
+</body>
+</html>

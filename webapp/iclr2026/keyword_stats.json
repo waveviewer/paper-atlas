@@ -1,0 +1,1084 @@
+{
+  "summary": {
+    "generated_at": "2026-03-27 18:14:46",
+    "total_papers": 5340,
+    "open_source_papers": 1663,
+    "unique_keywords": 9168,
+    "domain_count": 16,
+    "total_topics": 1553,
+    "translated_papers": 5340,
+    "top_domain_name": "LLM & 语言模型",
+    "top_domain_papers": 2879
+  },
+  "domain_stats": [
+    {
+      "name": "LLM & 语言模型",
+      "paper_count": 2879,
+      "open_source_paper_count": 923,
+      "topic_count": 417,
+      "topics": [
+        {
+          "name": "知识增强与 RAG",
+          "count": 1690
+        },
+        {
+          "name": "推理与规划",
+          "count": 1490
+        },
+        {
+          "name": "多模态 LLM",
+          "count": 671
+        },
+        {
+          "name": "Agent 与工具调用",
+          "count": 652
+        },
+        {
+          "name": "对齐与安全",
+          "count": 651
+        },
+        {
+          "name": "高效推理",
+          "count": 322
+        },
+        {
+          "name": "Large Language Models",
+          "count": 18
+        },
+        {
+          "name": "LLM",
+          "count": 11
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "知识增强与 RAG",
+          "count": 1690
+        },
+        {
+          "name": "推理与规划",
+          "count": 1490
+        },
+        {
+          "name": "多模态 LLM",
+          "count": 671
+        },
+        {
+          "name": "Agent 与工具调用",
+          "count": 652
+        }
+      ],
+      "sample_keywords": [
+        "large language models",
+        "reinforcement learning",
+        "large language model",
+        "llm",
+        "reasoning"
+      ],
+      "description": "这个领域共 2879 篇正式录用论文，重点 topic 包括 知识增强与 RAG, 推理与规划, 多模态 LLM, Agent 与工具调用。"
+    },
+    {
+      "name": "扩散与生成模型",
+      "paper_count": 660,
+      "open_source_paper_count": 255,
+      "topic_count": 336,
+      "topics": [
+        {
+          "name": "采样与加速",
+          "count": 304
+        },
+        {
+          "name": "编辑与控制",
+          "count": 230
+        },
+        {
+          "name": "文生图",
+          "count": 189
+        },
+        {
+          "name": "视频生成",
+          "count": 120
+        },
+        {
+          "name": "3D 生成",
+          "count": 37
+        },
+        {
+          "name": "Generative Models",
+          "count": 8
+        },
+        {
+          "name": "Diffusion Models",
+          "count": 7
+        },
+        {
+          "name": "Flow Matching",
+          "count": 7
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "采样与加速",
+          "count": 304
+        },
+        {
+          "name": "编辑与控制",
+          "count": 230
+        },
+        {
+          "name": "文生图",
+          "count": 189
+        },
+        {
+          "name": "视频生成",
+          "count": 120
+        }
+      ],
+      "sample_keywords": [
+        "diffusion models",
+        "generative models",
+        "diffusion model",
+        "flow matching",
+        "video generation"
+      ],
+      "description": "这个领域共 660 篇正式录用论文，重点 topic 包括 采样与加速, 编辑与控制, 文生图, 视频生成。"
+    },
+    {
+      "name": "学习理论与可解释性",
+      "paper_count": 337,
+      "open_source_paper_count": 71,
+      "topic_count": 130,
+      "topics": [
+        {
+          "name": "泛化理论",
+          "count": 176
+        },
+        {
+          "name": "优化与收敛分析",
+          "count": 147
+        },
+        {
+          "name": "校准与不确定性",
+          "count": 44
+        },
+        {
+          "name": "机制可解释性",
+          "count": 42
+        },
+        {
+          "name": "gradient flow",
+          "count": 3
+        },
+        {
+          "name": "neural networks",
+          "count": 2
+        },
+        {
+          "name": "learning-augmented algorithms",
+          "count": 2
+        },
+        {
+          "name": "theory",
+          "count": 2
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "泛化理论",
+          "count": 176
+        },
+        {
+          "name": "优化与收敛分析",
+          "count": 147
+        },
+        {
+          "name": "校准与不确定性",
+          "count": 44
+        },
+        {
+          "name": "机制可解释性",
+          "count": 42
+        }
+      ],
+      "sample_keywords": [
+        "generalization",
+        "optimization",
+        "learning theory",
+        "mechanistic interpretability",
+        "theory"
+      ],
+      "description": "这个领域共 337 篇正式录用论文，重点 topic 包括 泛化理论, 优化与收敛分析, 校准与不确定性, 机制可解释性。"
+    },
+    {
+      "name": "计算机视觉",
+      "paper_count": 276,
+      "open_source_paper_count": 86,
+      "topic_count": 44,
+      "topics": [
+        {
+          "name": "姿态与人体分析",
+          "count": 212
+        },
+        {
+          "name": "视频理解",
+          "count": 130
+        },
+        {
+          "name": "检测与分割",
+          "count": 108
+        },
+        {
+          "name": "鲁棒性与泛化",
+          "count": 84
+        },
+        {
+          "name": "image restoration",
+          "count": 2
+        },
+        {
+          "name": "Computer Vision",
+          "count": 1
+        },
+        {
+          "name": "Interpretability",
+          "count": 1
+        },
+        {
+          "name": "Dynamical system",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "姿态与人体分析",
+          "count": 212
+        },
+        {
+          "name": "视频理解",
+          "count": 130
+        },
+        {
+          "name": "检测与分割",
+          "count": 108
+        },
+        {
+          "name": "鲁棒性与泛化",
+          "count": 84
+        }
+      ],
+      "sample_keywords": [
+        "computer vision",
+        "representation learning",
+        "video understanding",
+        "object detection",
+        "deep learning"
+      ],
+      "description": "这个领域共 276 篇正式录用论文，重点 topic 包括 姿态与人体分析, 视频理解, 检测与分割, 鲁棒性与泛化。"
+    },
+    {
+      "name": "优化与训练系统",
+      "paper_count": 243,
+      "open_source_paper_count": 54,
+      "topic_count": 281,
+      "topics": [
+        {
+          "name": "推理系统",
+          "count": 60
+        },
+        {
+          "name": "模型压缩",
+          "count": 56
+        },
+        {
+          "name": "分布式训练",
+          "count": 37
+        },
+        {
+          "name": "优化器设计",
+          "count": 36
+        },
+        {
+          "name": "random features",
+          "count": 3
+        },
+        {
+          "name": "Autonomous Driving",
+          "count": 3
+        },
+        {
+          "name": "PDE",
+          "count": 2
+        },
+        {
+          "name": "Deep Learning",
+          "count": 2
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "推理系统",
+          "count": 60
+        },
+        {
+          "name": "模型压缩",
+          "count": 56
+        },
+        {
+          "name": "分布式训练",
+          "count": 37
+        },
+        {
+          "name": "优化器设计",
+          "count": 36
+        }
+      ],
+      "sample_keywords": [
+        "optimization",
+        "quantization",
+        "autonomous driving",
+        "federated learning",
+        "dynamical systems"
+      ],
+      "description": "这个领域共 243 篇正式录用论文，重点 topic 包括 推理系统, 模型压缩, 分布式训练, 优化器设计。"
+    },
+    {
+      "name": "强化学习",
+      "paper_count": 237,
+      "open_source_paper_count": 72,
+      "topic_count": 107,
+      "topics": [
+        {
+          "name": "策略优化",
+          "count": 140
+        },
+        {
+          "name": "离线强化学习",
+          "count": 65
+        },
+        {
+          "name": "世界模型",
+          "count": 62
+        },
+        {
+          "name": "多智能体",
+          "count": 28
+        },
+        {
+          "name": "LLM 对齐",
+          "count": 20
+        },
+        {
+          "name": "Reinforcement Learning",
+          "count": 8
+        },
+        {
+          "name": "differentiable optimization",
+          "count": 1
+        },
+        {
+          "name": "model predictive control",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "策略优化",
+          "count": 140
+        },
+        {
+          "name": "离线强化学习",
+          "count": 65
+        },
+        {
+          "name": "世界模型",
+          "count": 62
+        },
+        {
+          "name": "多智能体",
+          "count": 28
+        }
+      ],
+      "sample_keywords": [
+        "reinforcement learning",
+        "offline reinforcement learning",
+        "multi-agent reinforcement learning",
+        "offline rl",
+        "flow matching"
+      ],
+      "description": "这个领域共 237 篇正式录用论文，重点 topic 包括 策略优化, 离线强化学习, 世界模型, 多智能体。"
+    },
+    {
+      "name": "图学习",
+      "paper_count": 128,
+      "open_source_paper_count": 33,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "图神经网络",
+          "count": 127
+        },
+        {
+          "name": "图 Transformer",
+          "count": 26
+        },
+        {
+          "name": "知识图谱",
+          "count": 24
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "图神经网络",
+          "count": 127
+        },
+        {
+          "name": "图 Transformer",
+          "count": 26
+        },
+        {
+          "name": "知识图谱",
+          "count": 24
+        }
+      ],
+      "sample_keywords": [
+        "graph neural networks",
+        "graph neural network",
+        "graph learning",
+        "gnn",
+        "causal discovery"
+      ],
+      "description": "这个领域共 128 篇正式录用论文，重点 topic 包括 图神经网络, 图 Transformer, 知识图谱。"
+    },
+    {
+      "name": "时间序列与概率建模",
+      "paper_count": 112,
+      "open_source_paper_count": 33,
+      "topic_count": 7,
+      "topics": [
+        {
+          "name": "时序预测",
+          "count": 87
+        },
+        {
+          "name": "概率推断",
+          "count": 31
+        },
+        {
+          "name": "因果分析",
+          "count": 25
+        },
+        {
+          "name": "点过程",
+          "count": 2
+        },
+        {
+          "name": "physics informed",
+          "count": 1
+        },
+        {
+          "name": "gaussian process",
+          "count": 1
+        },
+        {
+          "name": "model selection",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "时序预测",
+          "count": 87
+        },
+        {
+          "name": "概率推断",
+          "count": 31
+        },
+        {
+          "name": "因果分析",
+          "count": 25
+        },
+        {
+          "name": "点过程",
+          "count": 2
+        }
+      ],
+      "sample_keywords": [
+        "time series forecasting",
+        "time series",
+        "causal discovery",
+        "time-series",
+        "foundation models"
+      ],
+      "description": "这个领域共 112 篇正式录用论文，重点 topic 包括 时序预测, 概率推断, 因果分析, 点过程。"
+    },
+    {
+      "name": "表示学习",
+      "paper_count": 95,
+      "open_source_paper_count": 27,
+      "topic_count": 90,
+      "topics": [
+        {
+          "name": "对比学习",
+          "count": 35
+        },
+        {
+          "name": "自监督学习",
+          "count": 32
+        },
+        {
+          "name": "表征压缩",
+          "count": 13
+        },
+        {
+          "name": "Representation Learning",
+          "count": 4
+        },
+        {
+          "name": "representation learning",
+          "count": 2
+        },
+        {
+          "name": "Graph Neural Networks",
+          "count": 1
+        },
+        {
+          "name": "Graph Clustering",
+          "count": 1
+        },
+        {
+          "name": "$\\ell_1$ distance",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "对比学习",
+          "count": 35
+        },
+        {
+          "name": "自监督学习",
+          "count": 32
+        },
+        {
+          "name": "表征压缩",
+          "count": 13
+        },
+        {
+          "name": "Representation Learning",
+          "count": 4
+        }
+      ],
+      "sample_keywords": [
+        "representation learning",
+        "contrastive learning",
+        "self-supervised learning",
+        "foundation model",
+        "graph neural networks"
+      ],
+      "description": "这个领域共 95 篇正式录用论文，重点 topic 包括 对比学习, 自监督学习, 表征压缩, Representation Learning。"
+    },
+    {
+      "name": "3DGS",
+      "paper_count": 82,
+      "open_source_paper_count": 40,
+      "topic_count": 12,
+      "topics": [
+        {
+          "name": "静态场景重建",
+          "count": 71
+        },
+        {
+          "name": "动态场景 / 4DGS",
+          "count": 42
+        },
+        {
+          "name": "压缩与实时渲染",
+          "count": 41
+        },
+        {
+          "name": "人体 / Avatar",
+          "count": 24
+        },
+        {
+          "name": "编辑与生成",
+          "count": 20
+        },
+        {
+          "name": "SLAM / 机器人",
+          "count": 15
+        },
+        {
+          "name": "Wasserstein",
+          "count": 1
+        },
+        {
+          "name": "Fisher-Rao",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "静态场景重建",
+          "count": 71
+        },
+        {
+          "name": "动态场景 / 4DGS",
+          "count": 42
+        },
+        {
+          "name": "压缩与实时渲染",
+          "count": 41
+        },
+        {
+          "name": "人体 / Avatar",
+          "count": 24
+        }
+      ],
+      "sample_keywords": [
+        "3d gaussian splatting",
+        "gaussian splatting",
+        "novel view synthesis",
+        "3d reconstruction",
+        "neural rendering"
+      ],
+      "description": "这个领域共 82 篇正式录用论文，重点 topic 包括 静态场景重建, 动态场景 / 4DGS, 压缩与实时渲染, 人体 / Avatar。"
+    },
+    {
+      "name": "隐私与可信机器学习",
+      "paper_count": 80,
+      "open_source_paper_count": 14,
+      "topic_count": 4,
+      "topics": [
+        {
+          "name": "鲁棒性与攻击",
+          "count": 56
+        },
+        {
+          "name": "差分隐私",
+          "count": 32
+        },
+        {
+          "name": "公平性与审计",
+          "count": 20
+        },
+        {
+          "name": "水印与安全",
+          "count": 15
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "鲁棒性与攻击",
+          "count": 56
+        },
+        {
+          "name": "差分隐私",
+          "count": 32
+        },
+        {
+          "name": "公平性与审计",
+          "count": 20
+        },
+        {
+          "name": "水印与安全",
+          "count": 15
+        }
+      ],
+      "sample_keywords": [
+        "differential privacy",
+        "adversarial robustness",
+        "fairness",
+        "federated learning",
+        "deep learning"
+      ],
+      "description": "这个领域共 80 篇正式录用论文，重点 topic 包括 鲁棒性与攻击, 差分隐私, 公平性与审计, 水印与安全。"
+    },
+    {
+      "name": "多模态学习",
+      "paper_count": 78,
+      "open_source_paper_count": 14,
+      "topic_count": 41,
+      "topics": [
+        {
+          "name": "检索与对齐",
+          "count": 37
+        },
+        {
+          "name": "视觉语言理解",
+          "count": 32
+        },
+        {
+          "name": "视频多模态",
+          "count": 16
+        },
+        {
+          "name": "音频多模态",
+          "count": 10
+        },
+        {
+          "name": "Missing Modality",
+          "count": 2
+        },
+        {
+          "name": "high-quality dataset",
+          "count": 1
+        },
+        {
+          "name": "multimodal dataset",
+          "count": 1
+        },
+        {
+          "name": "interleaved image-text synergy",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "检索与对齐",
+          "count": 37
+        },
+        {
+          "name": "视觉语言理解",
+          "count": 32
+        },
+        {
+          "name": "视频多模态",
+          "count": 16
+        },
+        {
+          "name": "音频多模态",
+          "count": 10
+        }
+      ],
+      "sample_keywords": [
+        "multimodal learning",
+        "autonomous driving",
+        "multimodal representation learning",
+        "multi-modal learning",
+        "mixture-of-experts"
+      ],
+      "description": "这个领域共 78 篇正式录用论文，重点 topic 包括 检索与对齐, 视觉语言理解, 视频多模态, 音频多模态。"
+    },
+    {
+      "name": "3D视觉与重建",
+      "paper_count": 55,
+      "open_source_paper_count": 15,
+      "topic_count": 5,
+      "topics": [
+        {
+          "name": "场景重建",
+          "count": 26
+        },
+        {
+          "name": "点云 / 网格",
+          "count": 24
+        },
+        {
+          "name": "SLAM 与定位",
+          "count": 17
+        },
+        {
+          "name": "NeRF / 神经渲染",
+          "count": 9
+        },
+        {
+          "name": "human performance capture; monocular human performance capture; feed-forward reconstruction",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "场景重建",
+          "count": 26
+        },
+        {
+          "name": "点云 / 网格",
+          "count": 24
+        },
+        {
+          "name": "SLAM 与定位",
+          "count": 17
+        },
+        {
+          "name": "NeRF / 神经渲染",
+          "count": 9
+        }
+      ],
+      "sample_keywords": [
+        "3d reconstruction",
+        "novel view synthesis",
+        "multi-view clustering",
+        "efficiency",
+        "3d scene reconstruction"
+      ],
+      "description": "这个领域共 55 篇正式录用论文，重点 topic 包括 场景重建, 点云 / 网格, SLAM 与定位, NeRF / 神经渲染。"
+    },
+    {
+      "name": "持续学习与迁移",
+      "paper_count": 31,
+      "open_source_paper_count": 10,
+      "topic_count": 8,
+      "topics": [
+        {
+          "name": "元学习",
+          "count": 11
+        },
+        {
+          "name": "上下文学习",
+          "count": 11
+        },
+        {
+          "name": "持续学习",
+          "count": 9
+        },
+        {
+          "name": "迁移与域适应",
+          "count": 7
+        },
+        {
+          "name": "Depth Estimation",
+          "count": 1
+        },
+        {
+          "name": "Partial differential equations",
+          "count": 1
+        },
+        {
+          "name": "Neural operators",
+          "count": 1
+        },
+        {
+          "name": "super-resolution",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "元学习",
+          "count": 11
+        },
+        {
+          "name": "上下文学习",
+          "count": 11
+        },
+        {
+          "name": "持续学习",
+          "count": 9
+        },
+        {
+          "name": "迁移与域适应",
+          "count": 7
+        }
+      ],
+      "sample_keywords": [
+        "continual learning",
+        "in-context learning",
+        "transfer learning",
+        "meta-learning",
+        "lifelong learning"
+      ],
+      "description": "这个领域共 31 篇正式录用论文，重点 topic 包括 元学习, 上下文学习, 持续学习, 迁移与域适应。"
+    },
+    {
+      "name": "医疗与科学智能",
+      "paper_count": 24,
+      "open_source_paper_count": 8,
+      "topic_count": 4,
+      "topics": [
+        {
+          "name": "医学影像",
+          "count": 24
+        },
+        {
+          "name": "蛋白质与分子",
+          "count": 18
+        },
+        {
+          "name": "科学发现",
+          "count": 10
+        },
+        {
+          "name": "生物序列",
+          "count": 7
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "医学影像",
+          "count": 24
+        },
+        {
+          "name": "蛋白质与分子",
+          "count": 18
+        },
+        {
+          "name": "科学发现",
+          "count": 10
+        },
+        {
+          "name": "生物序列",
+          "count": 7
+        }
+      ],
+      "sample_keywords": [
+        "ai for science",
+        "optimal transport",
+        "deep learning",
+        "representation learning",
+        "tensor notation"
+      ],
+      "description": "这个领域共 24 篇正式录用论文，重点 topic 包括 医学影像, 蛋白质与分子, 科学发现, 生物序列。"
+    },
+    {
+      "name": "其他",
+      "paper_count": 23,
+      "open_source_paper_count": 8,
+      "topic_count": 64,
+      "topics": [
+        {
+          "name": "Clustering",
+          "count": 3
+        },
+        {
+          "name": "Test-Time Adaptation",
+          "count": 2
+        },
+        {
+          "name": "optimal transport",
+          "count": 1
+        },
+        {
+          "name": "p-Wasserstein",
+          "count": 1
+        },
+        {
+          "name": "min-cost matching",
+          "count": 1
+        },
+        {
+          "name": "quantum machine learning",
+          "count": 1
+        },
+        {
+          "name": "QML",
+          "count": 1
+        },
+        {
+          "name": "quantum algorithms",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Clustering",
+          "count": 3
+        },
+        {
+          "name": "Test-Time Adaptation",
+          "count": 2
+        },
+        {
+          "name": "optimal transport",
+          "count": 1
+        },
+        {
+          "name": "p-Wasserstein",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "clustering",
+        "test-time adaptation",
+        "optimal transport",
+        "p-wasserstein",
+        "min-cost matching"
+      ],
+      "description": "这个领域共 23 篇正式录用论文，重点 topic 包括 Clustering, Test-Time Adaptation, optimal transport, p-Wasserstein。"
+    }
+  ],
+  "top_keywords": [
+    {
+      "keyword": "large language models",
+      "count": 398
+    },
+    {
+      "keyword": "reinforcement learning",
+      "count": 382
+    },
+    {
+      "keyword": "large language model",
+      "count": 194
+    },
+    {
+      "keyword": "llm",
+      "count": 189
+    },
+    {
+      "keyword": "diffusion models",
+      "count": 151
+    },
+    {
+      "keyword": "benchmark",
+      "count": 151
+    },
+    {
+      "keyword": "reasoning",
+      "count": 144
+    },
+    {
+      "keyword": "representation learning",
+      "count": 99
+    },
+    {
+      "keyword": "interpretability",
+      "count": 95
+    },
+    {
+      "keyword": "llms",
+      "count": 89
+    },
+    {
+      "keyword": "generative models",
+      "count": 83
+    },
+    {
+      "keyword": "flow matching",
+      "count": 78
+    },
+    {
+      "keyword": "diffusion model",
+      "count": 69
+    },
+    {
+      "keyword": "deep learning",
+      "count": 56
+    },
+    {
+      "keyword": "video generation",
+      "count": 55
+    },
+    {
+      "keyword": "evaluation",
+      "count": 53
+    },
+    {
+      "keyword": "multimodal large language models",
+      "count": 51
+    },
+    {
+      "keyword": "continual learning",
+      "count": 50
+    }
+  ],
+  "category_distribution": {
+    "accept_oral": 223,
+    "accept_poster": 5117
+  },
+  "coverage": {
+    "abstract_en": 5340,
+    "abstract_zh": 5340,
+    "translated_now": 0,
+    "translation_limit_per_run": 0,
+    "translator_enabled": false
+  }
+}
