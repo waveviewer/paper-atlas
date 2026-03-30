@@ -1,0 +1,10 @@
+[
+    {
+        "abstract_en": "We propose a novel attention mechanism that reduces computational complexity from quadratic to linear while maintaining strong performance on standard language modeling benchmarks.",
+        "abstract_zh": ""
+    },
+    {
+        "abstract_en": "This paper introduces a contrastive learning framework for graph neural networks, achieving state-of-the-art results on node classification and link prediction tasks across multiple datasets.",
+        "abstract_zh": ""
+    }
+]
