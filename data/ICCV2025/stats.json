@@ -1,0 +1,23 @@
+{
+  "conference": "ICCV",
+  "year": 2025,
+  "source": "iccv2025",
+  "generated_at_utc": "2026-03-30T06:41:24Z",
+  "input_json": "/Users/wave/Projects/iclr2026/tmp/ICCV2025/05_github_labeled.json",
+  "papers_json": "/Users/wave/Projects/iclr2026/data/ICCV2025/papers.json",
+  "records_input": 2701,
+  "records_normalized": 2701,
+  "records_deduplicated": 0,
+  "records_persisted": 2701,
+  "validation_errors_before_drop": 0,
+  "validation_errors_final": 0,
+  "dropped_invalid": 0,
+  "with_abstract_en": 2701,
+  "with_abstract_zh": 2341,
+  "with_repo_candidates": 1273,
+  "repo_found_by_title_search": 1273,
+  "full_code": 944,
+  "only_readme": 90,
+  "only_project": 224,
+  "only_checkpoint": 0
+}
