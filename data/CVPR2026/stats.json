@@ -1,0 +1,23 @@
+{
+  "conference": "CVPR2026",
+  "year": 2026,
+  "source": "cvf",
+  "generated_at_utc": "2026-06-20T23:56:31Z",
+  "input_json": "/Users/wave/Projects/PaperAtlas/tmp/CVPR2026/05_github_labeled.json",
+  "papers_json": "/Users/wave/Projects/PaperAtlas/data/CVPR2026/papers.json",
+  "records_input": 4068,
+  "records_normalized": 4068,
+  "records_deduplicated": 0,
+  "records_persisted": 4068,
+  "validation_errors_before_drop": 0,
+  "validation_errors_final": 0,
+  "dropped_invalid": 0,
+  "with_abstract_en": 4068,
+  "with_abstract_zh": 4068,
+  "with_repo_candidates": 3062,
+  "repo_found_by_title_search": 2923,
+  "full_code": 1982,
+  "only_readme": 277,
+  "only_project": 736,
+  "only_checkpoint": 1
+}

@@ -1,0 +1,1082 @@
+{
+  "summary": {
+    "generated_at": "2026-06-21 07:56:32",
+    "total_papers": 4068,
+    "open_source_papers": 3062,
+    "unique_keywords": 17456,
+    "domain_count": 16,
+    "total_topics": 918,
+    "translated_papers": 4068,
+    "top_domain_name": "LLM & 语言模型",
+    "top_domain_papers": 1413
+  },
+  "domain_stats": [
+    {
+      "name": "LLM & 语言模型",
+      "paper_count": 1413,
+      "open_source_paper_count": 1097,
+      "topic_count": 76,
+      "topics": [
+        {
+          "name": "多模态 LLM",
+          "count": 984
+        },
+        {
+          "name": "知识增强与 RAG",
+          "count": 904
+        },
+        {
+          "name": "推理与规划",
+          "count": 714
+        },
+        {
+          "name": "对齐与安全",
+          "count": 370
+        },
+        {
+          "name": "Agent 与工具调用",
+          "count": 274
+        },
+        {
+          "name": "高效推理",
+          "count": 114
+        },
+        {
+          "name": "3DGS",
+          "count": 3
+        },
+        {
+          "name": "Drift Kernel",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "多模态 LLM",
+          "count": 984
+        },
+        {
+          "name": "知识增强与 RAG",
+          "count": 904
+        },
+        {
+          "name": "推理与规划",
+          "count": 714
+        },
+        {
+          "name": "对齐与安全",
+          "count": 370
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "vision-language models",
+        "multimodal large language models",
+        "visual",
+        "reinforcement learning"
+      ],
+      "description": "这个领域共 1413 篇正式录用论文，重点 topic 包括 多模态 LLM, 知识增强与 RAG, 推理与规划, 对齐与安全。"
+    },
+    {
+      "name": "扩散与生成模型",
+      "paper_count": 758,
+      "open_source_paper_count": 569,
+      "topic_count": 309,
+      "topics": [
+        {
+          "name": "采样与加速",
+          "count": 364
+        },
+        {
+          "name": "编辑与控制",
+          "count": 313
+        },
+        {
+          "name": "文生图",
+          "count": 221
+        },
+        {
+          "name": "视频生成",
+          "count": 178
+        },
+        {
+          "name": "3D 生成",
+          "count": 71
+        },
+        {
+          "name": "3DGS",
+          "count": 11
+        },
+        {
+          "name": "Generation",
+          "count": 4
+        },
+        {
+          "name": "Diffusion Models",
+          "count": 4
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "采样与加速",
+          "count": 364
+        },
+        {
+          "name": "编辑与控制",
+          "count": 313
+        },
+        {
+          "name": "文生图",
+          "count": 221
+        },
+        {
+          "name": "视频生成",
+          "count": 178
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "diffusion models",
+        "diffusion",
+        "generation",
+        "video"
+      ],
+      "description": "这个领域共 758 篇正式录用论文，重点 topic 包括 采样与加速, 编辑与控制, 文生图, 视频生成。"
+    },
+    {
+      "name": "计算机视觉",
+      "paper_count": 739,
+      "open_source_paper_count": 567,
+      "topic_count": 91,
+      "topics": [
+        {
+          "name": "姿态与人体分析",
+          "count": 566
+        },
+        {
+          "name": "检测与分割",
+          "count": 406
+        },
+        {
+          "name": "视频理解",
+          "count": 350
+        },
+        {
+          "name": "鲁棒性与泛化",
+          "count": 198
+        },
+        {
+          "name": "3DGS",
+          "count": 4
+        },
+        {
+          "name": "Efficient",
+          "count": 3
+        },
+        {
+          "name": "Causal",
+          "count": 2
+        },
+        {
+          "name": "Spots",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "姿态与人体分析",
+          "count": 566
+        },
+        {
+          "name": "检测与分割",
+          "count": 406
+        },
+        {
+          "name": "视频理解",
+          "count": 350
+        },
+        {
+          "name": "鲁棒性与泛化",
+          "count": 198
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "learning",
+        "video",
+        "3d",
+        "segmentation"
+      ],
+      "description": "这个领域共 739 篇正式录用论文，重点 topic 包括 姿态与人体分析, 检测与分割, 视频理解, 鲁棒性与泛化。"
+    },
+    {
+      "name": "3DGS",
+      "paper_count": 413,
+      "open_source_paper_count": 312,
+      "topic_count": 41,
+      "topics": [
+        {
+          "name": "静态场景重建",
+          "count": 291
+        },
+        {
+          "name": "动态场景 / 4DGS",
+          "count": 185
+        },
+        {
+          "name": "压缩与实时渲染",
+          "count": 157
+        },
+        {
+          "name": "人体 / Avatar",
+          "count": 125
+        },
+        {
+          "name": "编辑与生成",
+          "count": 85
+        },
+        {
+          "name": "SLAM / 机器人",
+          "count": 83
+        },
+        {
+          "name": "3DGS",
+          "count": 15
+        },
+        {
+          "name": "spatially anchored representations",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "静态场景重建",
+          "count": 291
+        },
+        {
+          "name": "动态场景 / 4DGS",
+          "count": 185
+        },
+        {
+          "name": "压缩与实时渲染",
+          "count": 157
+        },
+        {
+          "name": "人体 / Avatar",
+          "count": 125
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "3d gaussian splatting",
+        "novel view synthesis",
+        "gaussian splatting",
+        "gaussian"
+      ],
+      "description": "这个领域共 413 篇正式录用论文，重点 topic 包括 静态场景重建, 动态场景 / 4DGS, 压缩与实时渲染, 人体 / Avatar。"
+    },
+    {
+      "name": "多模态学习",
+      "paper_count": 169,
+      "open_source_paper_count": 125,
+      "topic_count": 104,
+      "topics": [
+        {
+          "name": "检索与对齐",
+          "count": 76
+        },
+        {
+          "name": "视觉语言理解",
+          "count": 67
+        },
+        {
+          "name": "视频多模态",
+          "count": 37
+        },
+        {
+          "name": "音频多模态",
+          "count": 10
+        },
+        {
+          "name": "Multimodal",
+          "count": 4
+        },
+        {
+          "name": "3DGS",
+          "count": 3
+        },
+        {
+          "name": "Learning",
+          "count": 3
+        },
+        {
+          "name": "Benchmark",
+          "count": 2
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "检索与对齐",
+          "count": 76
+        },
+        {
+          "name": "视觉语言理解",
+          "count": 67
+        },
+        {
+          "name": "视频多模态",
+          "count": 37
+        },
+        {
+          "name": "音频多模态",
+          "count": 10
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "multimodal",
+        "vision-language models",
+        "learning",
+        "multi-modal"
+      ],
+      "description": "这个领域共 169 篇正式录用论文，重点 topic 包括 检索与对齐, 视觉语言理解, 视频多模态, 音频多模态。"
+    },
+    {
+      "name": "3D视觉与重建",
+      "paper_count": 152,
+      "open_source_paper_count": 115,
+      "topic_count": 16,
+      "topics": [
+        {
+          "name": "场景重建",
+          "count": 102
+        },
+        {
+          "name": "点云 / 网格",
+          "count": 69
+        },
+        {
+          "name": "SLAM 与定位",
+          "count": 40
+        },
+        {
+          "name": "NeRF / 神经渲染",
+          "count": 15
+        },
+        {
+          "name": "Revisiting",
+          "count": 1
+        },
+        {
+          "name": "3D",
+          "count": 1
+        },
+        {
+          "name": "Reconstruction",
+          "count": 1
+        },
+        {
+          "name": "EventHub",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "场景重建",
+          "count": 102
+        },
+        {
+          "name": "点云 / 网格",
+          "count": 69
+        },
+        {
+          "name": "SLAM 与定位",
+          "count": 40
+        },
+        {
+          "name": "NeRF / 神经渲染",
+          "count": 15
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "3d",
+        "3d reconstruction",
+        "reconstruction",
+        "novel view synthesis"
+      ],
+      "description": "这个领域共 152 篇正式录用论文，重点 topic 包括 场景重建, 点云 / 网格, SLAM 与定位, NeRF / 神经渲染。"
+    },
+    {
+      "name": "优化与训练系统",
+      "paper_count": 130,
+      "open_source_paper_count": 86,
+      "topic_count": 145,
+      "topics": [
+        {
+          "name": "推理系统",
+          "count": 44
+        },
+        {
+          "name": "模型压缩",
+          "count": 35
+        },
+        {
+          "name": "分布式训练",
+          "count": 23
+        },
+        {
+          "name": "优化器设计",
+          "count": 7
+        },
+        {
+          "name": "3DGS",
+          "count": 6
+        },
+        {
+          "name": "Learning",
+          "count": 3
+        },
+        {
+          "name": "End-to-End Autonomous Driving",
+          "count": 2
+        },
+        {
+          "name": "Closed-Loop",
+          "count": 2
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "推理系统",
+          "count": 44
+        },
+        {
+          "name": "模型压缩",
+          "count": 35
+        },
+        {
+          "name": "分布式训练",
+          "count": 23
+        },
+        {
+          "name": "优化器设计",
+          "count": 7
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "3d",
+        "optimization",
+        "quantization",
+        "learning"
+      ],
+      "description": "这个领域共 130 篇正式录用论文，重点 topic 包括 推理系统, 模型压缩, 分布式训练, 优化器设计。"
+    },
+    {
+      "name": "强化学习",
+      "paper_count": 81,
+      "open_source_paper_count": 53,
+      "topic_count": 53,
+      "topics": [
+        {
+          "name": "策略优化",
+          "count": 38
+        },
+        {
+          "name": "离线强化学习",
+          "count": 30
+        },
+        {
+          "name": "世界模型",
+          "count": 19
+        },
+        {
+          "name": "LLM 对齐",
+          "count": 7
+        },
+        {
+          "name": "多智能体",
+          "count": 5
+        },
+        {
+          "name": "CamDirector",
+          "count": 1
+        },
+        {
+          "name": "Long-Term",
+          "count": 1
+        },
+        {
+          "name": "Coherent",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "策略优化",
+          "count": 38
+        },
+        {
+          "name": "离线强化学习",
+          "count": 30
+        },
+        {
+          "name": "世界模型",
+          "count": 19
+        },
+        {
+          "name": "LLM 对齐",
+          "count": 7
+        }
+      ],
+      "sample_keywords": [
+        "reinforcement learning",
+        "3dgs",
+        "learning",
+        "policy",
+        "motion"
+      ],
+      "description": "这个领域共 81 篇正式录用论文，重点 topic 包括 策略优化, 离线强化学习, 世界模型, LLM 对齐。"
+    },
+    {
+      "name": "隐私与可信机器学习",
+      "paper_count": 48,
+      "open_source_paper_count": 34,
+      "topic_count": 4,
+      "topics": [
+        {
+          "name": "鲁棒性与攻击",
+          "count": 43
+        },
+        {
+          "name": "差分隐私",
+          "count": 17
+        },
+        {
+          "name": "水印与安全",
+          "count": 17
+        },
+        {
+          "name": "公平性与审计",
+          "count": 8
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "鲁棒性与攻击",
+          "count": 43
+        },
+        {
+          "name": "差分隐私",
+          "count": 17
+        },
+        {
+          "name": "水印与安全",
+          "count": 17
+        },
+        {
+          "name": "公平性与审计",
+          "count": 8
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "robustness",
+        "adversarial attacks",
+        "robust",
+        "adversarial robustness"
+      ],
+      "description": "这个领域共 48 篇正式录用论文，重点 topic 包括 鲁棒性与攻击, 差分隐私, 水印与安全, 公平性与审计。"
+    },
+    {
+      "name": "学习理论与可解释性",
+      "paper_count": 47,
+      "open_source_paper_count": 32,
+      "topic_count": 19,
+      "topics": [
+        {
+          "name": "泛化理论",
+          "count": 25
+        },
+        {
+          "name": "优化与收敛分析",
+          "count": 19
+        },
+        {
+          "name": "校准与不确定性",
+          "count": 9
+        },
+        {
+          "name": "机制可解释性",
+          "count": 4
+        },
+        {
+          "name": "Anomaly-Related",
+          "count": 1
+        },
+        {
+          "name": "Residual",
+          "count": 1
+        },
+        {
+          "name": "Fields",
+          "count": 1
+        },
+        {
+          "name": "Solvability",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "泛化理论",
+          "count": 25
+        },
+        {
+          "name": "优化与收敛分析",
+          "count": 19
+        },
+        {
+          "name": "校准与不确定性",
+          "count": 9
+        },
+        {
+          "name": "机制可解释性",
+          "count": 4
+        }
+      ],
+      "sample_keywords": [
+        "federated learning",
+        "learning",
+        "3dgs",
+        "generalization",
+        "out-of-distribution generalization"
+      ],
+      "description": "这个领域共 47 篇正式录用论文，重点 topic 包括 泛化理论, 优化与收敛分析, 校准与不确定性, 机制可解释性。"
+    },
+    {
+      "name": "表示学习",
+      "paper_count": 43,
+      "open_source_paper_count": 24,
+      "topic_count": 15,
+      "topics": [
+        {
+          "name": "对比学习",
+          "count": 25
+        },
+        {
+          "name": "自监督学习",
+          "count": 21
+        },
+        {
+          "name": "表征压缩",
+          "count": 3
+        },
+        {
+          "name": "See",
+          "count": 1
+        },
+        {
+          "name": "Through",
+          "count": 1
+        },
+        {
+          "name": "Noise",
+          "count": 1
+        },
+        {
+          "name": "Multi-Prototype",
+          "count": 1
+        },
+        {
+          "name": "Compactness",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "对比学习",
+          "count": 25
+        },
+        {
+          "name": "自监督学习",
+          "count": 21
+        },
+        {
+          "name": "表征压缩",
+          "count": 3
+        },
+        {
+          "name": "See",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "learning",
+        "contrastive learning",
+        "self-supervised learning",
+        "hierarchical"
+      ],
+      "description": "这个领域共 43 篇正式录用论文，重点 topic 包括 对比学习, 自监督学习, 表征压缩, See。"
+    },
+    {
+      "name": "图学习",
+      "paper_count": 29,
+      "open_source_paper_count": 19,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "图神经网络",
+          "count": 29
+        },
+        {
+          "name": "图 Transformer",
+          "count": 4
+        },
+        {
+          "name": "知识图谱",
+          "count": 3
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "图神经网络",
+          "count": 29
+        },
+        {
+          "name": "图 Transformer",
+          "count": 4
+        },
+        {
+          "name": "知识图谱",
+          "count": 3
+        }
+      ],
+      "sample_keywords": [
+        "graph",
+        "3dgs",
+        "federated",
+        "learning",
+        "federated learning"
+      ],
+      "description": "这个领域共 29 篇正式录用论文，重点 topic 包括 图神经网络, 图 Transformer, 知识图谱。"
+    },
+    {
+      "name": "时间序列与概率建模",
+      "paper_count": 19,
+      "open_source_paper_count": 14,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "时序预测",
+          "count": 18
+        },
+        {
+          "name": "因果分析",
+          "count": 9
+        },
+        {
+          "name": "概率推断",
+          "count": 5
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "时序预测",
+          "count": 18
+        },
+        {
+          "name": "因果分析",
+          "count": 9
+        },
+        {
+          "name": "概率推断",
+          "count": 5
+        }
+      ],
+      "sample_keywords": [
+        "3dgs",
+        "estimation",
+        "video",
+        "flow",
+        "spiking neural networks"
+      ],
+      "description": "这个领域共 19 篇正式录用论文，重点 topic 包括 时序预测, 因果分析, 概率推断。"
+    },
+    {
+      "name": "持续学习与迁移",
+      "paper_count": 15,
+      "open_source_paper_count": 9,
+      "topic_count": 6,
+      "topics": [
+        {
+          "name": "元学习",
+          "count": 9
+        },
+        {
+          "name": "迁移与域适应",
+          "count": 7
+        },
+        {
+          "name": "持续学习",
+          "count": 6
+        },
+        {
+          "name": "Fast-FoundationStereo",
+          "count": 1
+        },
+        {
+          "name": "Real-Time",
+          "count": 1
+        },
+        {
+          "name": "Zero-Shot",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "元学习",
+          "count": 9
+        },
+        {
+          "name": "迁移与域适应",
+          "count": 7
+        },
+        {
+          "name": "持续学习",
+          "count": 6
+        },
+        {
+          "name": "Fast-FoundationStereo",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "meta-learning",
+        "continual learning",
+        "few-shot learning",
+        "transfer learning",
+        "lifelong learning"
+      ],
+      "description": "这个领域共 15 篇正式录用论文，重点 topic 包括 元学习, 迁移与域适应, 持续学习, Fast-FoundationStereo。"
+    },
+    {
+      "name": "其他",
+      "paper_count": 10,
+      "open_source_paper_count": 5,
+      "topic_count": 30,
+      "topics": [
+        {
+          "name": "Affine",
+          "count": 1
+        },
+        {
+          "name": "Perspective-Three-Point",
+          "count": 1
+        },
+        {
+          "name": "Problem",
+          "count": 1
+        },
+        {
+          "name": "Cross-Architecture",
+          "count": 1
+        },
+        {
+          "name": "Adaptation",
+          "count": 1
+        },
+        {
+          "name": "Cloud-Edge",
+          "count": 1
+        },
+        {
+          "name": "Streamlined",
+          "count": 1
+        },
+        {
+          "name": "Knowledge",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Affine",
+          "count": 1
+        },
+        {
+          "name": "Perspective-Three-Point",
+          "count": 1
+        },
+        {
+          "name": "Problem",
+          "count": 1
+        },
+        {
+          "name": "Cross-Architecture",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "affine",
+        "perspective-three-point",
+        "problem",
+        "cross-architecture",
+        "adaptation"
+      ],
+      "description": "这个领域共 10 篇正式录用论文，重点 topic 包括 Affine, Perspective-Three-Point, Problem, Cross-Architecture。"
+    },
+    {
+      "name": "医疗与科学智能",
+      "paper_count": 2,
+      "open_source_paper_count": 1,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "医学影像",
+          "count": 2
+        },
+        {
+          "name": "科学发现",
+          "count": 1
+        },
+        {
+          "name": "蛋白质与分子",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "医学影像",
+          "count": 2
+        },
+        {
+          "name": "科学发现",
+          "count": 1
+        },
+        {
+          "name": "蛋白质与分子",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "volumetric super-resolution",
+        "domain shift",
+        "3d dataset",
+        "paired high- and low-resolution scans",
+        "deep learning"
+      ],
+      "description": "这个领域共 2 篇正式录用论文，重点 topic 包括 医学影像, 科学发现, 蛋白质与分子。"
+    }
+  ],
+  "top_keywords": [
+    {
+      "keyword": "3dgs",
+      "count": 1160
+    },
+    {
+      "keyword": "3d",
+      "count": 152
+    },
+    {
+      "keyword": "learning",
+      "count": 151
+    },
+    {
+      "keyword": "vision-language models",
+      "count": 146
+    },
+    {
+      "keyword": "video",
+      "count": 132
+    },
+    {
+      "keyword": "reinforcement learning",
+      "count": 111
+    },
+    {
+      "keyword": "diffusion models",
+      "count": 109
+    },
+    {
+      "keyword": "benchmark",
+      "count": 109
+    },
+    {
+      "keyword": "image",
+      "count": 106
+    },
+    {
+      "keyword": "generation",
+      "count": 106
+    },
+    {
+      "keyword": "multimodal large language models",
+      "count": 104
+    },
+    {
+      "keyword": "visual",
+      "count": 101
+    },
+    {
+      "keyword": "diffusion",
+      "count": 99
+    },
+    {
+      "keyword": "multimodal",
+      "count": 92
+    },
+    {
+      "keyword": "models",
+      "count": 87
+    },
+    {
+      "keyword": "training-free",
+      "count": 81
+    },
+    {
+      "keyword": "efficient",
+      "count": 71
+    },
+    {
+      "keyword": "reasoning",
+      "count": 68
+    }
+  ],
+  "category_distribution": {
+    "accept_poster": 4068
+  },
+  "coverage": {
+    "abstract_en": 4068,
+    "abstract_zh": 4068,
+    "translated_now": 0,
+    "translation_limit_per_run": 0,
+    "translator_enabled": false
+  },
+  "persisted_stats": {
+    "conference": "CVPR2026",
+    "year": 2026,
+    "source": "cvf",
+    "generated_at_utc": "2026-06-20T23:56:31Z",
+    "input_json": "/Users/wave/Projects/PaperAtlas/tmp/CVPR2026/05_github_labeled.json",
+    "papers_json": "/Users/wave/Projects/PaperAtlas/data/CVPR2026/papers.json",
+    "records_input": 4068,
+    "records_normalized": 4068,
+    "records_deduplicated": 0,
+    "records_persisted": 4068,
+    "validation_errors_before_drop": 0,
+    "validation_errors_final": 0,
+    "dropped_invalid": 0,
+    "with_abstract_en": 4068,
+    "with_abstract_zh": 4068,
+    "with_repo_candidates": 3062,
+    "repo_found_by_title_search": 2923,
+    "full_code": 1982,
+    "only_readme": 277,
+    "only_project": 736,
+    "only_checkpoint": 1
+  }
+}
