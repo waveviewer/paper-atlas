@@ -77,6 +77,13 @@ HTML_TEMPLATE = """<!doctype html>
 		.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 		.btn.reject { background: rgba(199, 81, 70, 0.14); color: var(--bad); }
 		.btn.accept { background: rgba(45, 127, 94, 0.16); color: var(--ok); }
+			.repo-badge { display: inline-block; padding: 1px 7px; border-radius: 6px; font-size: 11px; font-weight: 700; vertical-align: middle; margin-left: 3px; letter-spacing: 0.04em; }
+			.badge-full-code { background: rgba(45, 127, 94, 0.12); color: var(--ok); }
+			.badge-readme-only { background: rgba(245, 158, 11, 0.12); color: #b45309; }
+			.badge-project-only { background: rgba(100, 116, 139, 0.1); color: #475569; }
+			.badge-fake { background: rgba(199, 81, 70, 0.1); color: var(--bad); cursor: help; }
+			.badge-verified { background: rgba(45, 127, 94, 0.1); color: var(--ok); }
+			.badge-checkpoint { background: rgba(139, 92, 246, 0.1); color: #7c3aed; }
 		.empty { border: 1px dashed var(--line); border-radius: 14px; padding: 14px; color: var(--muted); text-align: center; }
 		.paper-links a { color: var(--accent); text-decoration: none; margin-right: 10px; }
 		@media (max-width: 1080px) {
@@ -195,8 +202,8 @@ HTML_TEMPLATE = """<!doctype html>
 				</section>
 
 				<section class=\"grid\">
-					<section class=\"panel\"><div class=\"toolbar\"><h3 style=\"margin:0\">Top Keywords</h3></div><div class=\"chart-shell\"><canvas id=\"kwChart\"></canvas></div></section>
-					<section class=\"panel\"><div class=\"toolbar\"><h3 style=\"margin:0\">Domain Distribution</h3></div><div class=\"chart-shell\"><canvas id=\"domainChart\"></canvas></div></section>
+					<section class=\"panel\"><div class=\"toolbar\"><h3 style=\"margin:0\">Top Keywords <span style=\"font-size:11px;font-weight:400;color:var(--muted);margin-left:8px\">(标签频次·每篇可有多个)</span></h3></div><div class=\"chart-shell\"><canvas id=\"kwChart\"></canvas></div></section>
+					<section class=\"panel\"><div class=\"toolbar\"><h3 style=\"margin:0\">Domain Distribution <span style=\"font-size:11px;font-weight:400;color:var(--muted);margin-left:8px\">(唯一归属·每篇一个)</span></h3></div><div class=\"chart-shell\"><canvas id=\"domainChart\"></canvas></div></section>
 				</section>
 
 				<section class=\"panel\">
@@ -259,20 +266,23 @@ HTML_TEMPLATE = """<!doctype html>
 			let readingListIds = loadJson(`${prefix}-reading-list`, []);
 			let rejectedIds = loadJson(`${prefix}-rejected`, []);
 			let cursorIndex = loadJson(`${prefix}-cursor`, 0);
-			let onlyWithRepo = loadJson(`${prefix}-only-repo`, false);
+			let repoFilterMode = loadJson(`${prefix}-repo-filter`, 0); // 0=all 1=with-code 2=verified-only
 
 			function persist() {
 				saveJson(`${prefix}-topics`, activeTopics);
 				saveJson(`${prefix}-reading-list`, readingListIds);
 				saveJson(`${prefix}-rejected`, rejectedIds);
 				saveJson(`${prefix}-cursor`, cursorIndex);
-				saveJson(`${prefix}-only-repo`, onlyWithRepo);
+				saveJson(`${prefix}-repo-filter`, repoFilterMode);
 			}
 
 			function filteredPapers() {
 				let papers = allPapers;
-				if (onlyWithRepo) {
+				if (repoFilterMode >= 1) {
 					papers = papers.filter((p) => p.has_open_source_repo);
+				}
+				if (repoFilterMode >= 2) {
+					papers = papers.filter((p) => p.full_code && !p.repo_is_fake_open_source);
 				}
 				if (!activeTopics.length) {
 					return papers;
@@ -309,11 +319,15 @@ HTML_TEMPLATE = """<!doctype html>
 				render();
 			}
 
-			function toggleRepoOnly() {
-				onlyWithRepo = !onlyWithRepo;
+			function toggleRepoFilter() {
+				repoFilterMode = (repoFilterMode + 1) % 3;
 				cursorIndex = 0;
 				persist();
 				render();
+			}
+
+			function repoFilterLabel() {
+				return ['仅看有代码', '仅看已验证', '显示全部'][repoFilterMode];
 			}
 
 			function acceptCurrent(paper) {
@@ -354,7 +368,7 @@ HTML_TEMPLATE = """<!doctype html>
 				readingListIds = [];
 				rejectedIds = [];
 				cursorIndex = 0;
-				onlyWithRepo = false;
+				repoFilterMode = 0;
 				persist();
 				render();
 			}
@@ -388,7 +402,7 @@ HTML_TEMPLATE = """<!doctype html>
 									${current.forum_url ? `<a href=\"${esc(current.forum_url)}\" target=\"_blank\" rel=\"noreferrer\">Forum</a>` : ''}
 									${current.paper_url ? `<a href=\"${esc(current.paper_url)}\" target=\"_blank\" rel=\"noreferrer\">Paper</a>` : ''}
 									${current.pdf_url ? `<a href=\"${esc(current.pdf_url)}\" target=\"_blank\" rel=\"noreferrer\">PDF</a>` : ''}
-									${(current.github_repo_candidates || []).slice(0, 2).map((u) => `<a href=\"${esc(u)}\" target=\"_blank\" rel=\"noreferrer\">Code</a>`).join('')}
+									${(current.github_repo_candidates || []).slice(0, 2).map((u,i) => { let b=''; if(i===0&&current.repo_is_fake_open_source){b=`<span class=\"repo-badge badge-fake\" title=\"${esc(current.repo_fake_reason||'placeholder')}\">placeholder</span>`;} else if(i===0&&current.repo_is_verified_by_readme){b='<span class=\"repo-badge badge-verified\">verified</span>';} else if(i===0&&current.full_code){b='<span class=\"repo-badge badge-full-code\">code</span>';} else if(i===0&&current.only_checkpoint){b='<span class=\"repo-badge badge-checkpoint\">weights</span>';} else if(i===0&&current.only_readme){b='<span class=\"repo-badge badge-readme-only\">readme</span>';} else if(i===0&&current.only_project){b='<span class=\"repo-badge badge-project-only\">project</span>';} return `<a href=\"${esc(u)}\" target=\"_blank\" rel=\"noreferrer\">Code</a>${b}`; }).join(' ')}
 								</div>
 								<div class=\"abstract\">${esc(current.abstract_zh || current.abstract_en || '暂无摘要')}</div>
 								<div class=\"chips\">${(current.keywords || []).map((k) => `<span class=\"chip\">${esc(k)}</span>`).join('')}</div>
@@ -409,7 +423,7 @@ HTML_TEMPLATE = """<!doctype html>
 							</div>
 							<div class=\"chips\">${topicHtml || '<span class=\"muted\">无 topic 数据</span>'}</div>
 							<div class=\"toolbar\">
-								<button class=\"btn\" id=\"repoFilterBtn\">${onlyWithRepo ? '显示全部' : '仅看有代码'}</button>
+								<button class=\"btn\" id=\"repoFilterBtn\">${repoFilterLabel()}</button>
 								<button class=\"btn\" id=\"clearTopicBtn\">清空 Topic</button>
 							</div>
 							<div class=\"reading-list\">${readingHtml}</div>
@@ -449,7 +463,7 @@ HTML_TEMPLATE = """<!doctype html>
 
 				document.getElementById('prevBtn').addEventListener('click', () => advance(-1));
 				document.getElementById('nextBtn').addEventListener('click', () => advance(1));
-				document.getElementById('repoFilterBtn').addEventListener('click', toggleRepoOnly);
+				document.getElementById('repoFilterBtn').addEventListener('click', toggleRepoFilter);
 				document.getElementById('clearTopicBtn').addEventListener('click', clearTopics);
 				document.getElementById('exportBtn').addEventListener('click', exportReadingList);
 				document.getElementById('clearStateBtn').addEventListener('click', clearState);

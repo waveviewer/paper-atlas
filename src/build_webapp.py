@@ -68,8 +68,17 @@ def to_web_papers(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
         keywords = [str(k).strip() for k in rec.get("keywords", []) if str(k).strip()]
         abstract_en = str(rec.get("abstract_en", "") or "").strip()
         text = normalize_text(" ".join([title, " ".join(keywords), abstract_en]))
-        domain = classify_domain(text)
-        topics = classify_topics(domain, text, keywords)
+
+        # Prefer taxonomy fields, fallback to legacy classify
+        if rec.get("taxonomy_domain"):
+            domain = rec["taxonomy_domain"]
+            topics = rec.get("taxonomy_path", [])  # Full path as topics
+            taxonomy_keywords = rec.get("taxonomy_keywords", [])
+        else:
+            # Legacy classification
+            domain = classify_domain(text)
+            topics = classify_topics(domain, text, keywords)
+            taxonomy_keywords = []
 
         src = _source_specific(rec)
         forum_url = str(src.get("forum_url", "") or "").strip()
@@ -95,9 +104,19 @@ def to_web_papers(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "abstract_zh": str(rec.get("abstract_zh", "") or "").strip(),
                 "domain": domain,
                 "topics": topics,
+                "taxonomy_path": rec.get("taxonomy_path", []),
+                "taxonomy_keywords": taxonomy_keywords,
                 "github_repo_candidates": repo_candidates,
                 "repo_found_by_title_search": bool(rec.get("repo_found_by_title_search", False)),
                 "has_open_source_repo": bool(repo_candidates),
+                "full_code": bool(rec.get("full_code", False)),
+                "only_readme": bool(rec.get("only_readme", False)),
+                "only_project": bool(rec.get("only_project", False)),
+                "only_checkpoint": bool(rec.get("only_checkpoint", False)),
+                "abstract_github_urls": [str(u).strip() for u in rec.get("abstract_github_urls", []) if str(u).strip()],
+                "repo_is_verified_by_readme": bool(rec.get("repo_is_verified_by_readme", False)),
+                "repo_is_fake_open_source": bool(rec.get("repo_is_fake_open_source", False)),
+                "repo_fake_reason": str(rec.get("repo_fake_reason", "") or "").strip(),
             }
         )
 
