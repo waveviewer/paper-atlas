@@ -30,6 +30,55 @@ FATAL_STATUS_CODES = {400, 401, 403, 404}
 RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
 
 
+def load_api_config(config_path: Path | str | None = None) -> dict[str, str]:
+    """Parse optional markdown API config into a dict.
+
+    Looks for simple ``key: value`` or ``key = value`` lines (and markdown
+    table rows / bullet lines) carrying ``base_url``, ``api_key`` or ``model``.
+    Returns an empty dict when the file is absent or unreadable, so callers can
+    safely fall back to CLI args and environment variables.
+    """
+    path = Path(config_path).expanduser() if config_path else DEFAULT_CONFIG_MD
+    try:
+        if not path.exists():
+            return {}
+        text = path.read_text(encoding="utf-8")
+    except Exception:
+        return {}
+
+    config: dict[str, str] = {}
+    key_aliases = {
+        "base_url": "base_url",
+        "base url": "base_url",
+        "api_base_url": "base_url",
+        "url": "base_url",
+        "endpoint": "base_url",
+        "api_key": "api_key",
+        "api key": "api_key",
+        "key": "api_key",
+        "token": "api_key",
+        "model": "model",
+        "model_name": "model",
+    }
+
+    import re as _re
+
+    for raw_line in text.splitlines():
+        line = raw_line.strip().strip("|").strip("-").strip("*").strip()
+        if not line:
+            continue
+        match = _re.match(r"`?([A-Za-z_ ]+?)`?\s*[:=|]\s*`?([^`|]+?)`?\s*$", line)
+        if not match:
+            continue
+        raw_key = match.group(1).strip().lower()
+        value = match.group(2).strip()
+        canonical = key_aliases.get(raw_key)
+        if canonical and value and canonical not in config:
+            config[canonical] = value
+
+    return config
+
+
 def _ts() -> str:
     """Return the current local timestamp for log messages."""
     return time.strftime("%H:%M:%S")
