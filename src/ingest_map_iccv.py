@@ -177,8 +177,36 @@ def parse_author_list(raw_text: str) -> list[str]:
     return output
 
 
-def parse_openaccess_repository_html(raw_html: str, accepted_url: str) -> list[dict[str, Any]]:
-    """Parse CVF OpenAccess listing pages that use dt/dd paper blocks."""
+def _extract_venue_from_html(raw_html: str) -> str:
+    """Extract conference display name from HTML <title> tag.
+
+    E.g. "CVPR 2026 Open Access Repository" → "CVPR 2026"
+         "ICCV 2025 Open Access Repository" → "ICCV 2025"
+    """
+    title_match = re.search(r"<title>([^<]+)</title>", raw_html, flags=re.IGNORECASE)
+    if title_match:
+        title_text = unescape(title_match.group(1)).strip()
+        # Strip trailing "Open Access Repository" or similar suffixes
+        title_text = re.sub(r"\s*Open\s*Access\s*Repository\s*$", "", title_text, flags=re.IGNORECASE).strip()
+        if title_text:
+            return title_text
+    return ""
+
+
+def parse_openaccess_repository_html(raw_html: str, accepted_url: str, venue: str = "") -> list[dict[str, Any]]:
+    """Parse CVF OpenAccess listing pages that use dt/dd paper blocks.
+
+    Args:
+        raw_html: Full HTML content of the CVF proceedings page.
+        accepted_url: Base URL of the proceedings listing.
+        venue: Conference display name (e.g. "CVPR 2026"). Auto-detected
+               from <title> when empty.
+    """
+    if not venue:
+        venue = _extract_venue_from_html(raw_html)
+    if not venue:
+        venue = "CVF Conference"
+
     blocks = re.findall(
         r"<dt[^>]*class=\"ptitle\"[^>]*>(.*?)</dt>\s*<dd>(.*?)</dd>\s*<dd>(.*?)</dd>",
         raw_html,
@@ -248,7 +276,7 @@ def parse_openaccess_repository_html(raw_html: str, accepted_url: str) -> list[d
         output.append(
             {
                 "category": "accept_poster",
-                "venue": "ICCV 2025",
+                "venue": venue,
                 "title": title,
                 "authors": authors,
                 "keywords": [],
@@ -449,7 +477,7 @@ def parse_iccv_accepted_html(input_html: Path, accepted_url: str) -> list[dict[s
 def parse_cvf_paper_links(page_html: str, base_url: str) -> list[dict[str, str]]:
     """Extract CVF paper and PDF links from a proceedings page."""
     matches = re.findall(
-        r"<a[^>]*href=\"([^\"]*?/content/ICCV2025/html/[^\"]+\.html)\"[^>]*>(.*?)</a>",
+        r"<a[^>]*href=\"([^\"]*?/content/[A-Z]+[0-9]+/html/[^\"]+\.html)\"[^>]*>(.*?)</a>",
         page_html,
         flags=re.IGNORECASE | re.DOTALL,
     )

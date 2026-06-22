@@ -82,7 +82,9 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--no-retry-empty-cache", dest="retry_empty_cache", action="store_false")
     parser.add_argument("--max-new-keywords", type=int, default=2000)
 
+    parser.add_argument("--agent-api-key", default="")
     parser.add_argument("--agent-base-url", default="")
+    parser.add_argument("--agent-config-md", default="apiconfig/sjtu_model_api.md")
     parser.add_argument("--agent-model", default="")
     parser.add_argument("--request-timeout", type=float, default=25.0)
     parser.add_argument("--agent-max-retries", type=int, default=2)
