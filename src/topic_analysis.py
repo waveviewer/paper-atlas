@@ -363,25 +363,53 @@ def classify_topics(domain: str, text: str, keywords: list[str]) -> list[str]:
 
 
 def analyze_papers(papers: list[dict[str, Any]]) -> dict[str, Any]:
-    """Aggregate stats for web app rendering."""
+    """Aggregate stats for web app rendering.
+
+    Uses taxonomy fields (taxonomy_domain, taxonomy_keywords, taxonomy_path) when present;
+    falls back to legacy domain/topics/keywords fields otherwise.
+    """
     keyword_counter = Counter()
     domain_counter = Counter()
     category_counter = Counter()
     topic_counter_by_domain: dict[str, Counter[str]] = defaultdict(Counter)
     keyword_counter_by_domain: dict[str, Counter[str]] = defaultdict(Counter)
     open_source_counter_by_domain: Counter[str] = Counter()
+    l1_counter: Counter[str] = Counter()
+    l2_counter: Counter[str] = Counter()
+
+    taxonomy_mode = any(p.get("taxonomy_domain") for p in papers)
 
     for paper in papers:
-        category_counter[paper["category"]] += 1
-        domain_counter[paper["domain"]] += 1
+        category_counter[paper.get("category", "")] += 1
+
+        # Domain: prefer taxonomy_domain (L3, unique per paper), fallback to legacy "domain"
+        domain = paper.get("taxonomy_domain") or paper.get("domain", "")
+        domain_counter[domain] += 1
+
+        # L1/L2 hierarchy from taxonomy_path
+        tax_path = paper.get("taxonomy_path", [])
+        if isinstance(tax_path, list) and tax_path:
+            l1_counter[tax_path[0]] += 1
+            if len(tax_path) >= 2:
+                l2_counter[tax_path[1]] += 1
+
         if paper.get("has_open_source_repo"):
-            open_source_counter_by_domain[paper["domain"]] += 1
-        for keyword in paper["keywords"]:
-            lowered = keyword.lower()
-            keyword_counter[lowered] += 1
-            keyword_counter_by_domain[paper["domain"]][lowered] += 1
-        for topic in paper["topics"]:
-            topic_counter_by_domain[paper["domain"]][topic] += 1
+            open_source_counter_by_domain[domain] += 1
+
+        # Keywords: prefer taxonomy_keywords (managed, normalized), fallback to keywords
+        kw_source = paper.get("taxonomy_keywords") or paper.get("keywords", [])
+        for keyword in kw_source:
+            lowered = str(keyword).lower().strip()
+            if lowered:
+                keyword_counter[lowered] += 1
+                keyword_counter_by_domain[domain][lowered] += 1
+
+        # Topics: use taxonomy_path levels for hierarchy drilldown, fallback to legacy topics
+        topics = tax_path if (isinstance(tax_path, list) and tax_path) else paper.get("topics", [])
+        for topic in topics:
+            topic_str = str(topic).strip()
+            if topic_str:
+                topic_counter_by_domain[domain][topic_str] += 1
 
     domain_stats = []
     for domain, paper_count in domain_counter.most_common():
@@ -400,7 +428,10 @@ def analyze_papers(papers: list[dict[str, Any]]) -> dict[str, Any]:
             }
         )
 
-    top_keywords = [{"keyword": keyword, "count": count} for keyword, count in keyword_counter.most_common(18)]
+    top_keywords = [{"keyword": keyword, "count": count} for keyword, count in keyword_counter.most_common(30)]
+    l1_categories = [{"name": name, "count": count} for name, count in l1_counter.most_common()]
+    l2_categories = [{"name": name, "count": count} for name, count in l2_counter.most_common()]
+
     summary = {
         "generated_at": "",
         "total_papers": len(papers),
@@ -411,6 +442,9 @@ def analyze_papers(papers: list[dict[str, Any]]) -> dict[str, Any]:
         "translated_papers": sum(1 for p in papers if str(p.get("abstract_zh", "") or "").strip()),
         "top_domain_name": domain_stats[0]["name"] if domain_stats else "无",
         "top_domain_papers": domain_stats[0]["paper_count"] if domain_stats else 0,
+        "taxonomy_mode": taxonomy_mode,
+        "l1_categories": l1_categories,
+        "l2_categories": l2_categories,
     }
     return {
         "summary": summary,

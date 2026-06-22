@@ -105,6 +105,7 @@ def to_web_papers(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
                 "domain": domain,
                 "topics": topics,
                 "taxonomy_path": rec.get("taxonomy_path", []),
+                "taxonomy_domain": rec.get("taxonomy_domain", ""),
                 "taxonomy_keywords": taxonomy_keywords,
                 "github_repo_candidates": repo_candidates,
                 "repo_found_by_title_search": bool(rec.get("repo_found_by_title_search", False)),
