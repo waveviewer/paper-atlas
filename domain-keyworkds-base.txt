@@ -1,0 +1,157 @@
+1. CVPR (Computer Vision and Pattern Recognition)CVPR’s keyword tree is organized around core visual computing domains, expanding from broad areas into fine-tuned sub-categories.Recognition & Categorization: Object detection, classification, semantic segmentation, fine-grained analysis, and scene understanding.3D Vision & Multiview: 3D reconstruction, point clouds, SLAM, depth estimation, and 3D surface modeling.Video & Action Analysis: Spatiotemporal reasoning, video tracking, human pose estimation, and activity recognition.Generative & Low-Level Vision: Image synthesis, image/video editing, super-resolution, and denoising.Embodied AI & Robotics: Visual navigation, planning, reinforcement learning for vision, and Sim-to-Real transfer.Vision + Language (Multimodal): Visual question answering (VQA), captioning, grounding, and multimodal large language models.Fairness, Accountability, Privacy, & Ethics: Bias mitigation, synthetic data ethics, and privacy-preserving vision.2. NeurIPS (Neural Information Processing Systems)NeurIPS features a much broader, interdisciplinary AI and ML keyword taxonomy, branching out into core theoretical and applied domains.Machine Learning Algorithms: Supervised/unsupervised learning, deep learning, meta-learning, continual learning, and optimization.Theoretical & Mathematical Foundations: Statistical learning theory, information theory, bandits, and high-dimensional statistics.Probabilistic Methods: Bayesian inference, graphical models, and variational methods.Neuroscience & Cognitive Science: Computational neuroscience, neural coding, and brain-computer interfaces.AI for Science & Society: Healthcare, physics, biology, climate science, and broader impacts.Applications & Multimodal: NLP, computer vision, audio processing, and reinforcement learning.
+Keywords
+ 
+
+Keywords have to be chosen during the paper submission process. The purpose of the keywords is to assist the assignment of papers to area chairs and reviewers. They are sorted alphabetically.
+
+ 
+
+Active Learning
+Adversarial Networks
+Attention Models
+Audio and Speech Processing
+Auditory Perception and Modeling
+Bandit Algorithms
+Bayesian Nonparametrics
+Bayesian Theory
+Belief Propagation
+Benchmarks
+Biologically Plausible Deep Networks
+Boosting and Ensemble Methods
+Brain--Computer Interfaces and Neural Prostheses
+Brain Imaging
+Brain Mapping
+Brain Segmentation
+Causal Inference
+Classification
+Clustering
+Cognitive Science
+Collaborative Filtering
+Combinatorial Optimization
+Competitions or Challenges
+Competitive Analysis
+Components Analysis (e.g., CCA, ICA, LDA, PCA)
+Computational Biology and Bioinformatics
+Computational Complexity
+Computational Social Science
+Computer Vision
+Connectomics
+Control Theory
+Convex Optimization
+Data Sets or Data Repositories
+Decision and Control
+Deep Autoencoders
+Denoising
+Density Estimation
+Dialog- and/or Communication-Based Learning
+Distributed Inference
+Dynamical Systems
+Efficient Inference Methods
+Efficient Training Methods
+Embedding Approaches
+Exploration
+Fairness, Accountability, and Transparency
+Frequentist Statistics
+Game Playing
+Game Theory and Computational Economics
+Gaussian Processes
+Generative Models
+Graphical Models
+Hardness of Learning and Approximations
+Hardware and Systems
+Hierarchical Models
+Hierarchical RL
+Human or Animal Learning
+Hyperparameter Selection
+Image Segmentation
+Information Retrieval
+Information Theory
+Interaction-Based Deep Networks
+Kernel Methods
+Language for Cognitive Science
+Large Deviations and Asymptotic Analysis
+Large Margin Methods
+Latent Variable Models
+Learning Theory
+Learning to Learn
+Markov Decision Processes
+Matrix and Tensor Factorization
+MCMC
+
+Memory
+Memory-Augmented Neural Networks
+Metric Learning
+Missing Data
+Model-Based RL
+Model Selection and Structure Learning
+Motor Control
+Multi-Agent RL
+Multitask and Transfer Learning
+Music Modeling and Analysis
+Natural Language Processing
+Natural Scene Statistics
+Navigation
+Network Analysis
+Neural Abstract Machines
+Neural Coding
+Neuropsychology
+Neuroscience
+Non-Convex Optimization
+Nonlinear Dimensionality Reduction and Manifold Learning
+Object Detection
+Object Recognition
+One-Shot/Low-Shot Learning Approaches
+Online Learning
+Optimization for Deep Networks
+Perception
+Planning
+Plasticity and Adaptation
+Predictive Models
+Privacy, Anonymity, and Security
+Problem Solving
+Program Induction
+Quantitative Finance and Econometrics
+Ranking and Preference Learning
+Reasoning
+Recommender Systems
+Recurrent Networks
+Regression
+Regularization
+Reinforcement Learning
+Relational Learning
+Representation Learning
+Robotics
+Semi-Supervised Learning
+Signal Processing
+Similarity and Distance Learning
+Software Toolkits
+Source Separation
+Spaces of Functions and Kernels
+Sparse Coding and Dimensionality Expansion
+Sparsity and Compressed Sensing
+Spectral Methods
+Speech Recognition
+Spike Train Generation
+Statistical Physics of Learning
+Stochastic Methods
+Structured Prediction
+Submodular Optimization
+Supervised Deep Networks
+Synaptic Modulation
+Systems Biology
+Text Analysis
+Time Series Analysis
+Topic Models
+Unsupervised Learning
+Variational Inference
+Video, Motion and Tracking
+Virtual Environments
+Visual Features
+
+Visualization/Expository Techniques for Deep Networks
+Visual Perception
+Visual Question Answering
+Visual Scene Analysis and Interpretation
+Web Applications and Internet Data
+
+ICLR 2026's core keyword topics span the following specialized machine learning and deep learning areas:Foundation Models & LLMs: Large-scale training, context denoising, and Long-context Modeling.Agentic AI & Alignment: Reinforcement Learning from Human Feedback (RLHF), preference learning, and self-improving agentic systems.Multimodal Learning & Generative AI: Text-to-Image models, audio-language models (e.g., Music Flamingo), novel view synthesis, and 3D scenes.Safety & Robustness: Semantic leakage mitigation, chain-of-thought intervention debugging, and alignment evaluation.Core Theory & Optimization: High-performance semi-structured pruning, adaptive matrix factorization, and parallel scaling.Specialized Domains: Molecular generation, drug discovery, and medical image segmentation.
