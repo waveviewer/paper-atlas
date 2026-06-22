@@ -2,7 +2,7 @@ __pycache__/
 .claude/
 .venv/
 .DS_Store
-
+CVPR 2026 Open Access Repository*
 # 流水线中间产物与缓存（可由源码重新生成）
 tmp/
 
