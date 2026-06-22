@@ -24,6 +24,13 @@ REQUIRED_FIELDS: dict[str, type] = {
     "only_project": bool,
     "only_checkpoint": bool,
     "bibtex": str,
+    "abstract_github_urls": list,
+    "repo_is_verified_by_readme": bool,
+    "repo_is_fake_open_source": bool,
+    "repo_fake_reason": str,
+    "taxonomy_path": list,
+    "taxonomy_keywords": list,
+    "taxonomy_domain": str,
 }
 
 DEFAULTS: dict[str, Any] = {
@@ -45,9 +52,16 @@ DEFAULTS: dict[str, Any] = {
     "only_project": False,
     "only_checkpoint": False,
     "bibtex": "",
+    "abstract_github_urls": [],
+    "repo_is_verified_by_readme": False,
+    "repo_is_fake_open_source": False,
+    "repo_fake_reason": "",
+    "taxonomy_path": [],
+    "taxonomy_keywords": [],
+    "taxonomy_domain": "",
 }
 
-LIST_STR_FIELDS = {"authors", "keywords", "github_repo_candidates"}
+LIST_STR_FIELDS = {"authors", "keywords", "github_repo_candidates", "abstract_github_urls", "taxonomy_path", "taxonomy_keywords"}
 NON_EMPTY_STRING_FIELDS = {"conference", "source", "title"}
 
 
@@ -126,7 +140,8 @@ def normalize_record(record: dict[str, Any], opts: NormalizeOptions | None = Non
     for field in LIST_STR_FIELDS:
         out[field] = _as_str_list(out.get(field, []))
 
-    for field in ("repo_found_by_title_search", "full_code", "only_readme", "only_project", "only_checkpoint"):
+    for field in ("repo_found_by_title_search", "full_code", "only_readme", "only_project", "only_checkpoint",
+                  "repo_is_verified_by_readme", "repo_is_fake_open_source"):
         out[field] = bool(out.get(field, False))
 
     return out
