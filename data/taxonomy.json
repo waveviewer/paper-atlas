@@ -20650,6 +20650,1156 @@
       "keyword": "bipartite graph",
       "source_paper": "Anomaly as Non-Conformity via Training-Free Graph Laplacian Energy Minimization",
       "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "out-of-distribution detection",
+      "source_paper": "TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "test-time adaptation",
+      "source_paper": "TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "prompt learning",
+      "source_paper": "TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "ood detection",
+      "source_paper": "TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "pseudo-labeling",
+      "source_paper": "TTL: Test-time Textual Learning for OOD Detection with Pretrained Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "egocentric video",
+      "source_paper": "Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "object discovery",
+      "source_paper": "Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "temporal consistency",
+      "source_paper": "Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "image compression",
+      "source_paper": "Ultra-Low Bitrate Perceptual Image Compression with Shallow Encoder",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "shallow encoder",
+      "source_paper": "Ultra-Low Bitrate Perceptual Image Compression with Shallow Encoder",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "diffusion decoder",
+      "source_paper": "Ultra-Low Bitrate Perceptual Image Compression with Shallow Encoder",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "stereo image compression",
+      "source_paper": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "entropy coding",
+      "source_paper": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "frequency decomposition",
+      "source_paper": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "checkerboard context model",
+      "source_paper": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "inter-view redundancy",
+      "source_paper": "FreqSIC: Frequency-aware Stereo Image Compression with Bi-directional Checkerboard Context Model",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "video temporal grounding",
+      "source_paper": "T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "temporal grounding",
+      "source_paper": "T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "vision-language",
+      "source_paper": "T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "query-based localization",
+      "source_paper": "T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "temporal dynamics",
+      "source_paper": "T2SGrid: Temporal-to-Spatial Gridification for Video Temporal Grounding",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "sensor calibration",
+      "source_paper": "LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "multi-sensor fusion",
+      "source_paper": "LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "target-free calibration",
+      "source_paper": "LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "event camera",
+      "source_paper": "LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "LiDAR",
+      "source_paper": "LiREC-Net: A Target-Free and Learning-Based Network for LiDAR, RGB, and Event Calibration",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "open-vocabulary mapping",
+      "source_paper": "OVI-MAP: Open-Vocabulary Instance-Semantic Mapping",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "instance-semantic mapping",
+      "source_paper": "OVI-MAP: Open-Vocabulary Instance-Semantic Mapping",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "incremental mapping",
+      "source_paper": "OVI-MAP: Open-Vocabulary Instance-Semantic Mapping",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "3D instance segmentation",
+      "source_paper": "OVI-MAP: Open-Vocabulary Instance-Semantic Mapping",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "zero-shot semantic labeling",
+      "source_paper": "OVI-MAP: Open-Vocabulary Instance-Semantic Mapping",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "federated learning",
+      "source_paper": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Fine-Tuning & Adaptation"
+    },
+    {
+      "keyword": "federated unlearning",
+      "source_paper": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Fine-Tuning & Adaptation"
+    },
+    {
+      "keyword": "non-iid data",
+      "source_paper": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Fine-Tuning & Adaptation"
+    },
+    {
+      "keyword": "task vector alignment",
+      "source_paper": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Fine-Tuning & Adaptation"
+    },
+    {
+      "keyword": "loss landscape geometry",
+      "source_paper": "GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Fine-Tuning & Adaptation"
+    },
+    {
+      "keyword": "visual tokens",
+      "source_paper": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "semantic sparsity",
+      "source_paper": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "token pruning",
+      "source_paper": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "embedding analysis",
+      "source_paper": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "redundancy",
+      "source_paper": "What Do Visual Tokens Really Encode? Uncovering Sparsity and Redundancy in Multimodal Large Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "data-efficient fine-tuning",
+      "source_paper": "Less is More: Data-Efficient Adaptation for Controllable Text-to-Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "camera parameter control",
+      "source_paper": "Less is More: Data-Efficient Adaptation for Controllable Text-to-Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "synthetic data",
+      "source_paper": "Less is More: Data-Efficient Adaptation for Controllable Text-to-Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "deepfake detection",
+      "source_paper": "All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "tampering localization",
+      "source_paper": "All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "source tracing",
+      "source_paper": "All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "proactive forensics",
+      "source_paper": "All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "watermarking",
+      "source_paper": "All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "geometric reasoning",
+      "source_paper": "Socratic-Geo: Synthetic Data Generation and Cross-Modal Geometric Reasoning via Multi-Agent Interaction",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "synthetic data generation",
+      "source_paper": "Socratic-Geo: Synthetic Data Generation and Cross-Modal Geometric Reasoning via Multi-Agent Interaction",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "multi-agent interaction",
+      "source_paper": "Socratic-Geo: Synthetic Data Generation and Cross-Modal Geometric Reasoning via Multi-Agent Interaction",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "preference learning",
+      "source_paper": "Socratic-Geo: Synthetic Data Generation and Cross-Modal Geometric Reasoning via Multi-Agent Interaction",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "cross-modal reasoning",
+      "source_paper": "Socratic-Geo: Synthetic Data Generation and Cross-Modal Geometric Reasoning via Multi-Agent Interaction",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "molecular representation learning",
+      "source_paper": "Coordinate Denoising for Non-Equilibrium Molecular Representation Learning",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Self-Supervised Learning"
+    },
+    {
+      "keyword": "coordinate denoising",
+      "source_paper": "Coordinate Denoising for Non-Equilibrium Molecular Representation Learning",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Self-Supervised Learning"
+    },
+    {
+      "keyword": "non-equilibrium molecules",
+      "source_paper": "Coordinate Denoising for Non-Equilibrium Molecular Representation Learning",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Self-Supervised Learning"
+    },
+    {
+      "keyword": "potential energy surface",
+      "source_paper": "Coordinate Denoising for Non-Equilibrium Molecular Representation Learning",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Self-Supervised Learning"
+    },
+    {
+      "keyword": "atomic forces",
+      "source_paper": "Coordinate Denoising for Non-Equilibrium Molecular Representation Learning",
+      "suggested_domain": "Learning Theory & Optimization > Training Techniques > Self-Supervised Learning"
+    },
+    {
+      "keyword": "noisy labels",
+      "source_paper": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "suggested_domain": "Learning Theory & Optimization > Generalization & Robustness > Robustness"
+    },
+    {
+      "keyword": "label noise",
+      "source_paper": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "suggested_domain": "Learning Theory & Optimization > Generalization & Robustness > Robustness"
+    },
+    {
+      "keyword": "open-set recognition",
+      "source_paper": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "suggested_domain": "Learning Theory & Optimization > Generalization & Robustness > Robustness"
+    },
+    {
+      "keyword": "uncertainty estimation",
+      "source_paper": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "suggested_domain": "Learning Theory & Optimization > Generalization & Robustness > Robustness"
+    },
+    {
+      "keyword": "instance-dependent noise",
+      "source_paper": "Drainage: A Unifying Framework for Addressing Class Uncertainty",
+      "suggested_domain": "Learning Theory & Optimization > Generalization & Robustness > Robustness"
+    },
+    {
+      "keyword": "cross-view correspondence",
+      "source_paper": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "cycle-consistency",
+      "source_paper": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "test-time training",
+      "source_paper": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "egocentric video",
+      "source_paper": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "object correspondence",
+      "source_paper": "Learning Cross-View Object Correspondence via Cycle-Consistent Mask Prediction",
+      "suggested_domain": "Vision > Video Understanding > Motion & Tracking"
+    },
+    {
+      "keyword": "flow matching",
+      "source_paper": "Can We Build Scene Graphs, Not Classify Them? FlowSG: Progressive Image-Conditioned Scene Graph Generation with Flow Matching",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "VQ-VAE",
+      "source_paper": "Can We Build Scene Graphs, Not Classify Them? FlowSG: Progressive Image-Conditioned Scene Graph Generation with Flow Matching",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "continuous-time transport",
+      "source_paper": "Can We Build Scene Graphs, Not Classify Them? FlowSG: Progressive Image-Conditioned Scene Graph Generation with Flow Matching",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "EEG-to-image retrieval",
+      "source_paper": "SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Text-to-Image & Grounding > Visual Grounding"
+    },
+    {
+      "keyword": "test-time calibration",
+      "source_paper": "SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Text-to-Image & Grounding > Visual Grounding"
+    },
+    {
+      "keyword": "subject shift",
+      "source_paper": "SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Text-to-Image & Grounding > Visual Grounding"
+    },
+    {
+      "keyword": "hubness",
+      "source_paper": "SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Text-to-Image & Grounding > Visual Grounding"
+    },
+    {
+      "keyword": "product-of-experts",
+      "source_paper": "SATTC: Structure-Aware Label-Free Test-Time Calibration for Cross-Subject EEG-to-Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Text-to-Image & Grounding > Visual Grounding"
+    },
+    {
+      "keyword": "scene text super-resolution",
+      "source_paper": "Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "glyph restoration",
+      "source_paper": "Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "text-guided super-resolution",
+      "source_paper": "Restore Text First, Enhance Image Later: Two-Stage Scene Text Image Super-Resolution with Glyph Structure Guidance",
+      "suggested_domain": "Vision > Low-Level Vision > Super-Resolution"
+    },
+    {
+      "keyword": "lifelong learning",
+      "source_paper": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+      "suggested_domain": "Embodied AI & Robotics > Robotic Manipulation > Manipulation"
+    },
+    {
+      "keyword": "imitation learning",
+      "source_paper": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+      "suggested_domain": "Embodied AI & Robotics > Robotic Manipulation > Manipulation"
+    },
+    {
+      "keyword": "continual learning",
+      "source_paper": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+      "suggested_domain": "Embodied AI & Robotics > Robotic Manipulation > Manipulation"
+    },
+    {
+      "keyword": "experience replay",
+      "source_paper": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+      "suggested_domain": "Embodied AI & Robotics > Robotic Manipulation > Manipulation"
+    },
+    {
+      "keyword": "multimodal latent space",
+      "source_paper": "Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment",
+      "suggested_domain": "Embodied AI & Robotics > Robotic Manipulation > Manipulation"
+    },
+    {
+      "keyword": "document retrieval",
+      "source_paper": "Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "cross-modal retrieval",
+      "source_paper": "Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "curriculum learning",
+      "source_paper": "Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "late-interaction",
+      "source_paper": "Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "multi-vector representation",
+      "source_paper": "Evo-Retriever: LLM-Guided Curriculum Evolution with Viewpoint-Pathway Collaboration for Multimodal Document Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "LiDAR generation",
+      "source_paper": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Diffusion Models"
+    },
+    {
+      "keyword": "3D scene generation",
+      "source_paper": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Diffusion Models"
+    },
+    {
+      "keyword": "self-conditioned",
+      "source_paper": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Diffusion Models"
+    },
+    {
+      "keyword": "representation guidance",
+      "source_paper": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Diffusion Models"
+    },
+    {
+      "keyword": "text-to-LiDAR",
+      "source_paper": "A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Diffusion Models"
+    },
+    {
+      "keyword": "interpretability",
+      "source_paper": "Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "explainability",
+      "source_paper": "Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "spurious correlations",
+      "source_paper": "Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "faithfulness",
+      "source_paper": "Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "concept importance",
+      "source_paper": "Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "object hallucination",
+      "source_paper": "Fine-Grained Multi Image Object Hallucination Benchmark",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "multi-image reasoning",
+      "source_paper": "Fine-Grained Multi Image Object Hallucination Benchmark",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "benchmark",
+      "source_paper": "Fine-Grained Multi Image Object Hallucination Benchmark",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "fine-grained evaluation",
+      "source_paper": "Fine-Grained Multi Image Object Hallucination Benchmark",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "crack segmentation",
+      "source_paper": "MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "mamba attention",
+      "source_paper": "MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "mixer architecture",
+      "source_paper": "MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "edge gated convolution",
+      "source_paper": "MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "transmixer",
+      "source_paper": "MixerCSeg: An Efficient Mixer Architecture for Crack Segmentation via Decoupled Mamba Attention",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "token merging",
+      "source_paper": "Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "confidence prediction",
+      "source_paper": "Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "visual geometric transformers",
+      "source_paper": "Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "acceleration",
+      "source_paper": "Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "multi-view",
+      "source_paper": "Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "text-video retrieval",
+      "source_paper": "EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "fine-grained relationship learning",
+      "source_paper": "EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "energy-aware matching",
+      "source_paper": "EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "video representation",
+      "source_paper": "EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "text enrichment",
+      "source_paper": "EagleNet: Energy-Aware Fine-Grained Relationship Learning Network for Text-Video Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "domain generalization",
+      "source_paper": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "spectral shift",
+      "source_paper": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "mixture-of-experts",
+      "source_paper": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "foundation model fine-tuning",
+      "source_paper": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "spatially-adaptive refinement",
+      "source_paper": "Local Precise Refinement: A Dual-Gated Mixture-of-Experts for Enhancing Foundation Model Generalization against Spectral Shifts",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "stereo video generation",
+      "source_paper": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "camera-conditioned generation",
+      "source_paper": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "disparity estimation",
+      "source_paper": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "epipolar attention",
+      "source_paper": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "rotary positional encoding",
+      "source_paper": "Stereo World Model: Camera-Guided Stereo Video Generation",
+      "suggested_domain": "Vision > Generative & Synthesis > Video Generation"
+    },
+    {
+      "keyword": "motion understanding",
+      "source_paper": "MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "attention alignment",
+      "source_paper": "MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "video diffusion model",
+      "source_paper": "MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "cross-image editing",
+      "source_paper": "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "orthogonal subspace disentanglement",
+      "source_paper": "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "reverse-causal attention",
+      "source_paper": "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "information-flow masks",
+      "source_paper": "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "multi-reference editing",
+      "source_paper": "OrionEdit: Bridging Reference and Source Images for Generalized Cross-Image Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "streaming video",
+      "source_paper": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "token compression",
+      "source_paper": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "VideoLLM",
+      "source_paper": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "feature caching",
+      "source_paper": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "token pruning",
+      "source_paper": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "gait recognition",
+      "source_paper": "MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition",
+      "suggested_domain": "Vision > Recognition & Detection > Classification"
+    },
+    {
+      "keyword": "LiDAR-based recognition",
+      "source_paper": "MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition",
+      "suggested_domain": "Vision > Recognition & Detection > Classification"
+    },
+    {
+      "keyword": "multi-scale spatio-temporal fusion",
+      "source_paper": "MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition",
+      "suggested_domain": "Vision > Recognition & Detection > Classification"
+    },
+    {
+      "keyword": "point cloud recognition",
+      "source_paper": "MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition",
+      "suggested_domain": "Vision > Recognition & Detection > Classification"
+    },
+    {
+      "keyword": "temporal aggregation",
+      "source_paper": "MS^2Gait: A Multi-Scale Spatio-Temporal Fusion Network for LiDAR-based Gait Recognition",
+      "suggested_domain": "Vision > Recognition & Detection > Classification"
+    },
+    {
+      "keyword": "composed image retrieval",
+      "source_paper": "G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "zero-shot retrieval",
+      "source_paper": "G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "geodesic mixup",
+      "source_paper": "G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "semantic expansion",
+      "source_paper": "G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "semantic re-ranking",
+      "source_paper": "G-MIXER: Geodesic Mixup-based Implicit Semantic Expansion and Explicit Semantic Re-ranking for Zero-Shot Composed Image Retrieval",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "open-vocabulary dense perception",
+      "source_paper": "Reconstructing CLIP for Open-Vocabulary Dense Perception",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "dense representations",
+      "source_paper": "Reconstructing CLIP for Open-Vocabulary Dense Perception",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "self-distillation",
+      "source_paper": "Reconstructing CLIP for Open-Vocabulary Dense Perception",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "head-selective gating",
+      "source_paper": "Reconstructing CLIP for Open-Vocabulary Dense Perception",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "semantic segmentation",
+      "source_paper": "Reconstructing CLIP for Open-Vocabulary Dense Perception",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > CLIP & Alignment"
+    },
+    {
+      "keyword": "3D human motion editing",
+      "source_paper": "Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "motion editing",
+      "source_paper": "Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "cross-axis feature fusion",
+      "source_paper": "Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "joint-wise motion prediction",
+      "source_paper": "Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "MotionFix dataset",
+      "source_paper": "Cross-Axis Feature Fusion with Joint-Wise Motion Difference Prediction for Text-Based 3D Human Motion Editing",
+      "suggested_domain": "Vision > Generative & Synthesis > Image Editing"
+    },
+    {
+      "keyword": "domain generalization",
+      "source_paper": "GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "vision foundation models",
+      "source_paper": "GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "parameter-efficient fine-tuning",
+      "source_paper": "GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "geometry-consistent regularization",
+      "source_paper": "GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "curvature-guided perturbation",
+      "source_paper": "GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "cross-view pose estimation",
+      "source_paper": "VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "view-invariant representation",
+      "source_paper": "VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "polar transformation",
+      "source_paper": "VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "autonomous driving localization",
+      "source_paper": "VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "satellite-ground alignment",
+      "source_paper": "VIRD: View-Invariant Representation through Dual-Axis Transformation for Cross-View Pose Estimation",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "3d scene generation",
+      "source_paper": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "video diffusion",
+      "source_paper": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "geometric latents",
+      "source_paper": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "feed-forward reconstruction",
+      "source_paper": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "camera pose estimation",
+      "source_paper": "Gen3R: 3D Scene Generation Meets Feed-Forward Reconstruction",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "MLLM-agent",
+      "source_paper": "REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "3D segmentation",
+      "source_paper": "REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "reasoning segmentation",
+      "source_paper": "REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "spatial grounding",
+      "source_paper": "REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "open-world",
+      "source_paper": "REALM: An MLLM-Agent Framework for Open World 3D Reasoning Segmentation and Editing on Gaussian Splatting",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "surgical instrument segmentation",
+      "source_paper": "Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "positive knowledge transfer",
+      "source_paper": "Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "class incremental segmentation",
+      "source_paper": "Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "multi-view 3D",
+      "source_paper": "AVGGT: Rethinking Global Attention for Accelerating VGGT",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "global attention",
+      "source_paper": "AVGGT: Rethinking Global Attention for Accelerating VGGT",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "sparse attention",
+      "source_paper": "AVGGT: Rethinking Global Attention for Accelerating VGGT",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "acceleration",
+      "source_paper": "AVGGT: Rethinking Global Attention for Accelerating VGGT",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "cross-view alignment",
+      "source_paper": "AVGGT: Rethinking Global Attention for Accelerating VGGT",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > 3D Reconstruction"
+    },
+    {
+      "keyword": "image quality assessment",
+      "source_paper": "Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "degradation identification",
+      "source_paper": "Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "latent domain restoration",
+      "source_paper": "Restore, Assess, Repeat: A Unified Framework for Iterative Image Restoration",
+      "suggested_domain": "Vision > Low-Level Vision > Image Enhancement"
+    },
+    {
+      "keyword": "in-context segmentation",
+      "source_paper": "CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "compositional prompts",
+      "source_paper": "CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "fine-grained segmentation",
+      "source_paper": "CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "reference-guided segmentation",
+      "source_paper": "CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling",
+      "suggested_domain": "Vision > Recognition & Detection > Semantic Segmentation"
+    },
+    {
+      "keyword": "video representation learning",
+      "source_paper": "TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "frame prediction",
+      "source_paper": "TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "temporal consistency",
+      "source_paper": "TimeBridge: Self-Supervised Video Representation Learning via Start-End Joint Embedding and In-Between Frame Prediction",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "3D LiDAR anomaly segmentation",
+      "source_paper": "Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "out-of-distribution detection",
+      "source_paper": "Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "feature space modeling",
+      "source_paper": "Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "mixed real-synthetic datasets",
+      "source_paper": "Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "domain gap",
+      "source_paper": "Learning to Identify Out-of-Distribution Objects for 3D LiDAR Anomaly Segmentation",
+      "suggested_domain": "Embodied AI & Robotics > Autonomous Driving > Driving Perception"
+    },
+    {
+      "keyword": "object re-identification",
+      "source_paper": "Object-Generalized Re-Identification: A Step Towards Universal Instance Perception",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "cross-category generalization",
+      "source_paper": "Object-Generalized Re-Identification: A Step Towards Universal Instance Perception",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "meta-learning",
+      "source_paper": "Object-Generalized Re-Identification: A Step Towards Universal Instance Perception",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "domain generalization",
+      "source_paper": "Object-Generalized Re-Identification: A Step Towards Universal Instance Perception",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "identity representation learning",
+      "source_paper": "Object-Generalized Re-Identification: A Step Towards Universal Instance Perception",
+      "suggested_domain": "Vision > Recognition & Detection > Object Detection"
+    },
+    {
+      "keyword": "document parsing",
+      "source_paper": "Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "document understanding",
+      "source_paper": "Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "layout analysis",
+      "source_paper": "Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "structure-aware training",
+      "source_paper": "Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "end-to-end parsing",
+      "source_paper": "Towards Real-World Document Parsing via Realistic Scene Synthesis and Document-Aware Training",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "video reasoning",
+      "source_paper": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "temporal grounding",
+      "source_paper": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "tool-augmented learning",
+      "source_paper": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "reinforcement learning",
+      "source_paper": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "chain-of-thought",
+      "source_paper": "Thinking With Videos: Multimodal Tool-Augmented Reinforcement Learning for Long Video Reasoning",
+      "suggested_domain": "Multimodal & Vision-Language > Vision-Language Models > Multimodal LLMs"
+    },
+    {
+      "keyword": "human avatar",
+      "source_paper": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "blendshapes",
+      "source_paper": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "pose-dependent appearance",
+      "source_paper": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "mobile deployment",
+      "source_paper": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "avatar reconstruction",
+      "source_paper": "High-Fidelity Mobile Avatars with Pruned Local Blendshapes",
+      "suggested_domain": "Vision > 3D Vision & Reconstruction > Gaussian Splatting"
+    },
+    {
+      "keyword": "frame selection",
+      "source_paper": "Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "semantic boundary detection",
+      "source_paper": "Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "wavelet transform",
+      "source_paper": "Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "long video understanding",
+      "source_paper": "Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
+    },
+    {
+      "keyword": "large vision-language models",
+      "source_paper": "Wavelet-based Frame Selection by Detecting Semantic Boundary for Long Video Understanding",
+      "suggested_domain": "Vision > Video Understanding > Video Analysis"
     }
   ]
 }
