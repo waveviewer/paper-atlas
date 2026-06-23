@@ -71,8 +71,8 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--input-html",
-        default="ICCV 2025 Accepted Papers.html",
-        help="Path to locally saved ICCV accepted papers HTML.",
+        required=True,
+        help="Path to locally saved proceedings HTML (e.g. proceedings_html/ICCV2025/...).",
     )
     parser.add_argument("--conference", default="ICCV2025")
     parser.add_argument("--year", type=int, default=2025)
@@ -113,20 +113,7 @@ def log(message: str) -> None:
     print(f"[{stamp}] {message}", flush=True)
 
 
-def load_json(path: Path, default: Any) -> Any:
-    """Load JSON from disk, or return default when file is absent/invalid."""
-    if not path.exists():
-        return default
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return default
-
-
-def save_json(path: Path, payload: Any) -> None:
-    """Save JSON to disk with UTF-8 formatting."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+from utils import load_json, save_json
 
 
 def strip_tags(raw_html: str) -> str:

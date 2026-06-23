@@ -98,7 +98,7 @@ HTML_TEMPLATE = """<!doctype html>
 	<div class=\"wrap\" id=\"app\"></div>
 	<script src=\"./keyword_app_data.js\"></script>
 	<script>
-		const DATA = window.__ICLR_APP_DATA__ || null;
+		const DATA = window.__PAPERATLAS_DATA__ || null;
 		const app = document.getElementById('app');
 		const COLORS = ['#b85a2f','#0b6e75','#d3834f','#5f7f8f','#9d3d2c','#2e7d5e','#8a6f43','#507f70','#9a5f44','#5e6e82'];
 
@@ -171,7 +171,7 @@ HTML_TEMPLATE = """<!doctype html>
 
 		if (!DATA) {
 			app.innerHTML = '<section class=\"panel\"><h2>页面数据未加载</h2><p class=\"muted\">请确认 keyword_app_data.js 与当前 HTML 位于同一目录。</p></section>';
-			throw new Error('window.__ICLR_APP_DATA__ missing');
+			throw new Error('window.__PAPERATLAS_DATA__ missing');
 		}
 
 		const summary = DATA.summary || {};

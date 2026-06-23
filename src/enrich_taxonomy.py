@@ -15,6 +15,7 @@ import argparse
 import json
 import os
 import ssl
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -22,16 +23,11 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
-def load_json(path: Path, default: Any = None) -> Any:
-    if not path.exists():
-        return default if default is not None else {}
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, data: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+from utils import load_json, save_json
 
 
 def parse_args() -> argparse.Namespace:
@@ -104,6 +100,12 @@ Rules:
 - keywords must come from the taxonomy's predefined keyword lists
 - supplementary_keywords are NEW keywords not in taxonomy, should be specific/technical
 - If keywords are adequate, set supplementary_keywords to []
+- Choose the MOST SPECIFIC domain that fits the paper's PRIMARY contribution
+- DISAMBIGUATION for 3D/4D vision: if the paper models TIME/MOTION/DYNAMICS (dynamic scenes,
+  moving objects, video-to-4D, deformation, temporal evolution, 4D Gaussian Splatting/4DGS,
+  volumetric/free-viewpoint video), classify as "4D Reconstruction" — NOT "Gaussian Splatting"
+  or "3D Reconstruction". Reserve "Gaussian Splatting" for STATIC 3DGS scene representation,
+  and "3D Reconstruction" for STATIC geometry/NeRF/multi-view reconstruction.
 """
 
     user_prompt = f"""# Taxonomy

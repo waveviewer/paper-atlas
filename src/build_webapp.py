@@ -17,23 +17,13 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 from topic_analysis import analyze_papers, classify_domain, classify_topics, normalize_text
+from utils import load_json, save_json
 from webapp_template import HTML_TEMPLATE
-
-
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, payload: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Build conference web app from persisted papers dataset.")
-    parser.add_argument("--input-json", default="data/iclr2026test/papers.json")
+    parser.add_argument("--input-json", required=True, help="Path to papers.json")
     parser.add_argument("--stats-json", default="", help="Optional stats json from persist_dataset")
     parser.add_argument("--output-dir", default="", help="Default: webapp/<conference>")
     parser.add_argument("--conference-name", default="", help="Display name, default from first record conference")
@@ -126,7 +116,7 @@ def to_web_papers(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
 
 def generate_app_data_js(app_data: dict[str, Any]) -> str:
     payload = json.dumps(app_data, ensure_ascii=False).replace("</", "<\\/")
-    return f"window.__ICLR_APP_DATA__ = {payload};\n"
+    return f"window.__PAPERATLAS_DATA__ = {payload};\n"
 
 
 def main() -> int:

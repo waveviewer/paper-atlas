@@ -13,22 +13,12 @@ if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
 from schema import infer_defaults, normalize_record, validate_record
-
-
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, payload: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+from utils import load_json, save_json
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Normalize, validate, deduplicate and persist final papers dataset.")
-    parser.add_argument("--input-json", default="tmp/iclr2026test/05_github_labeled.json")
+    parser.add_argument("--input-json", required=True)
     parser.add_argument("--output-dir", default="")
     parser.add_argument("--papers-json", default="")
     parser.add_argument("--stats-json", default="")

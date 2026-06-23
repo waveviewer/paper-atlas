@@ -85,17 +85,11 @@ def log(message: str) -> None:
     print(f"[{ts()}] {message}", flush=True)
 
 
-def save_json(path: Path, payload: Any) -> None:
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 
-
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return default
+from utils import load_json, save_json
 
 
 def _with_retry(fetch_fn, *, desc: str, retries: int, backoff: float):

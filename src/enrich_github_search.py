@@ -5,6 +5,7 @@ import argparse
 import json
 import os
 import random
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -12,28 +13,24 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from utils import load_json, save_json
+
 GITHUB_API_SEARCH_URL = "https://api.github.com/search/repositories"
 
 # Bypass system proxy (localhost:7897) — urllib routes through it and hangs on GitHub.
-urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler({})))
-
-
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, payload: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+if os.environ.get("NO_PROXY") == "*" or os.environ.get("no_proxy") == "*":
+    urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler({})))
 
 
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Discover GitHub repo candidates by paper title.")
-    parser.add_argument("--input-json", default="tmp/iclr2026test/03_translated.json")
-    parser.add_argument("--output-json", default="tmp/iclr2026test/04_github_candidates.json")
-    parser.add_argument("--cache-json", default="tmp/iclr2026test/github_title_cache.json")
+    parser.add_argument("--input-json", required=True)
+    parser.add_argument("--output-json", required=True)
+    parser.add_argument("--cache-json", default="")
     parser.add_argument("--interval", type=float, default=2.0)
     parser.add_argument("--topk", type=int, default=3)
     parser.add_argument("--token", default=None)

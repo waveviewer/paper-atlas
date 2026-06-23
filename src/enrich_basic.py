@@ -32,6 +32,8 @@ if str(SRC_DIR) not in sys.path:
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+from utils import load_json, save_json, log, collapse_space
+
 schema_module = importlib.import_module("schema")
 infer_defaults = schema_module.infer_defaults
 normalize_record = schema_module.normalize_record
@@ -72,9 +74,9 @@ class KeywordLlmResult:
 def parse_args() -> argparse.Namespace:
     """Parse CLI arguments."""
     parser = argparse.ArgumentParser(description="Clean and enrich 01_basic records into 02_basic_enriched records.")
-    parser.add_argument("--input-json", default="tmp/ICCV2025/01_basic.json")
-    parser.add_argument("--output-json", default="tmp/ICCV2025/02_basic_enriched.json")
-    parser.add_argument("--cache-json", default="tmp/ICCV2025/keyword_extract_cache.json")
+    parser.add_argument("--input-json", required=True)
+    parser.add_argument("--output-json", required=True)
+    parser.add_argument("--cache-json", default="")
 
     parser.add_argument("--disable-llm-keywords", action="store_true")
     parser.add_argument("--force-regenerate-keywords", action="store_true")
@@ -95,33 +97,6 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--require-all-keywords", action="store_true")
     parser.add_argument("--verbose", action="store_true")
     return parser.parse_args()
-
-
-def log(message: str) -> None:
-    """Print timestamped logs."""
-    stamp = datetime.now().strftime("%H:%M:%S")
-    print(f"[{stamp}] {message}", flush=True)
-
-
-def load_json(path: Path, default: Any) -> Any:
-    """Load JSON payload from disk."""
-    if not path.exists():
-        return default
-    try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except Exception:
-        return default
-
-
-def save_json(path: Path, payload: Any) -> None:
-    """Save JSON payload to disk."""
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
-def collapse_space(text: str) -> str:
-    """Collapse repeated whitespaces."""
-    return " ".join(str(text or "").split()).strip()
 
 
 def normalize_category(text: str) -> str:

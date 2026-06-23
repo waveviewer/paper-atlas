@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -11,10 +12,17 @@ import urllib.request
 from pathlib import Path
 from typing import Any
 
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
+
+from utils import load_json, save_json
+
 GITHUB_API_REPO_URL = "https://api.github.com/repos"
 
-# Bypass system proxy (localhost:7897) — urllib routes through it and hangs on GitHub.
-urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler({})))
+# Bypass system proxy when NO_PROXY is set
+if os.environ.get("NO_PROXY") == "*" or os.environ.get("no_proxy") == "*":
+    urllib.request.install_opener(urllib.request.build_opener(urllib.request.ProxyHandler({})))
 
 CODE_FILE_EXTENSIONS = {
     ".py",
@@ -135,22 +143,11 @@ def check_readme_for_placeholder(owner: str, repo: str, token: str | None) -> tu
     return False, ""
 
 
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, payload: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Label repository candidate quality into four boolean fields.")
-    parser.add_argument("--input-json", default="tmp/iclr2026test/04_github_candidates.json")
-    parser.add_argument("--output-json", default="tmp/iclr2026test/05_github_labeled.json")
-    parser.add_argument("--cache-json", default="tmp/iclr2026test/github_repo_label_cache.json")
+    parser.add_argument("--input-json", required=True)
+    parser.add_argument("--output-json", required=True)
+    parser.add_argument("--cache-json", default="")
     parser.add_argument("--interval", type=float, default=1.0)
     parser.add_argument("--top-repos", type=int, default=1)
     parser.add_argument("--token", default=None)

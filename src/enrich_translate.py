@@ -17,8 +17,13 @@ except Exception:  # pragma: no cover
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
+SRC_DIR = Path(__file__).resolve().parent
+if str(SRC_DIR) not in sys.path:
+    sys.path.insert(0, str(SRC_DIR))
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
+
+from utils import load_json, save_json
 
 try:
     from apiconfig.translate_agent import (  # type: ignore
@@ -36,22 +41,11 @@ DEFAULT_BASE_URL = "https://models.sjtu.edu.cn/api/v1/chat/completions"
 DEFAULT_MODEL = "deepseek-chat"
 
 
-def load_json(path: Path, default: Any) -> Any:
-    if not path.exists():
-        return default
-    return json.loads(path.read_text(encoding="utf-8"))
-
-
-def save_json(path: Path, payload: Any) -> None:
-    path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Translate abstract_en to abstract_zh with cache and rate limit.")
-    parser.add_argument("--input-json", default="tmp/iclr2026test/01_basic.json")
-    parser.add_argument("--output-json", default="tmp/iclr2026test/03_translated.json")
-    parser.add_argument("--cache-json", default="tmp/iclr2026test/translate_cache.json")
+    parser.add_argument("--input-json", required=True)
+    parser.add_argument("--output-json", required=True)
+    parser.add_argument("--cache-json", default="")
     parser.add_argument("--interval", type=float, default=0.4, help="Seconds to sleep between translation calls")
     parser.add_argument("--batch-size", type=int, default=20)
     parser.add_argument("--max-new", type=int, default=1200)
