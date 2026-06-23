@@ -2,10 +2,20 @@ __pycache__/
 .claude/
 .venv/
 .DS_Store
-CVPR 2026 Open Access Repository*
+
 # 流水线中间产物与缓存（可由源码重新生成）
 tmp/
 
 # 环境变量文件
 .env
 *.env
+
+# 原始网页存档中的浏览器缓存资源（体积大，非必要）
+proceedings_html/*/_files/
+
+# 时间戳备份文件（不应入库）
+data/*-taxonomy.json
+data/*/papersbak.json
+
+# 历史脚本（已合并到 run_pipeline.sh）
+.deprecated_scripts/

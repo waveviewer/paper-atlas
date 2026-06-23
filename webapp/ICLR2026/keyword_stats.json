@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-03-27 18:14:46",
+    "generated_at": "2026-06-23 18:30:37",
     "total_papers": 5340,
     "open_source_papers": 1663,
     "unique_keywords": 9168,
@@ -8,7 +8,10 @@
     "total_topics": 1553,
     "translated_papers": 5340,
     "top_domain_name": "LLM & 语言模型",
-    "top_domain_papers": 2879
+    "top_domain_papers": 2879,
+    "taxonomy_mode": false,
+    "l1_categories": [],
+    "l2_categories": []
   },
   "domain_stats": [
     {
@@ -1068,6 +1071,54 @@
     {
       "keyword": "continual learning",
       "count": 50
+    },
+    {
+      "keyword": "generalization",
+      "count": 50
+    },
+    {
+      "keyword": "language models",
+      "count": 48
+    },
+    {
+      "keyword": "safety",
+      "count": 47
+    },
+    {
+      "keyword": "alignment",
+      "count": 47
+    },
+    {
+      "keyword": "agent",
+      "count": 46
+    },
+    {
+      "keyword": "transformers",
+      "count": 46
+    },
+    {
+      "keyword": "diffusion",
+      "count": 45
+    },
+    {
+      "keyword": "vision-language models",
+      "count": 44
+    },
+    {
+      "keyword": "in-context learning",
+      "count": 43
+    },
+    {
+      "keyword": "image generation",
+      "count": 43
+    },
+    {
+      "keyword": "mechanistic interpretability",
+      "count": 43
+    },
+    {
+      "keyword": "transformer",
+      "count": 42
     }
   ],
   "category_distribution": {
@@ -1080,5 +1131,28 @@
     "translated_now": 0,
     "translation_limit_per_run": 0,
     "translator_enabled": false
+  },
+  "persisted_stats": {
+    "conference": "ICLR2026",
+    "year": 2026,
+    "source": "openreview",
+    "generated_at_utc": "2026-03-27T10:14:00Z",
+    "input_json": "/Users/wave/Projects/iclr2026/tmp/iclr2026_20260319_075421_utc/05_github_labeled.json",
+    "papers_json": "/Users/wave/Projects/iclr2026/data/ICLR2026/papers.json",
+    "records_input": 5340,
+    "records_normalized": 5340,
+    "records_deduplicated": 0,
+    "records_persisted": 5340,
+    "validation_errors_before_drop": 0,
+    "validation_errors_final": 0,
+    "dropped_invalid": 0,
+    "with_abstract_en": 5340,
+    "with_abstract_zh": 5340,
+    "with_repo_candidates": 1663,
+    "repo_found_by_title_search": 1663,
+    "full_code": 0,
+    "only_readme": 0,
+    "only_project": 1663,
+    "only_checkpoint": 0
   }
 }
