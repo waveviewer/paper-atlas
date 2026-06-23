@@ -54,15 +54,14 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "3d shape"
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -691,15 +690,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -1569,15 +1569,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -2200,7 +2201,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -2452,8 +2454,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -3334,15 +3334,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -3572,15 +3573,17 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
+      "3d reconstruction",
+      "novel view synthesis",
+      "nerf",
+      "neural radiance fields",
       "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "gaussian splatting"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -3699,10 +3702,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "novel view synthesis",
-      "zero-shot",
-      "few-shot",
-      "generalization"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -4218,6 +4220,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -6561,8 +6564,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "3d reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -7464,7 +7466,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -8178,8 +8179,8 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "depth estimation"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -8545,8 +8546,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "diffusion",
-      "human mesh recovery"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -8652,15 +8654,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -9112,8 +9115,10 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "novel view synthesis",
+      "point cloud",
+      "mesh",
+      "surface reconstruction"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -9580,16 +9585,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -11411,16 +11416,15 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "depth estimation",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "motion estimation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -12873,15 +12877,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -14149,16 +14154,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -14476,16 +14481,19 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "point cloud",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "video",
+      "video understanding",
+      "temporal",
+      "action recognition",
+      "video tracking"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -15530,15 +15538,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -15601,7 +15610,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -15660,16 +15670,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -16228,16 +16238,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
       "mesh",
-      "surface reconstruction"
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -16809,7 +16819,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -16999,7 +17010,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -17711,9 +17721,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "depth estimation",
-      "3d reconstruction",
-      "novel view synthesis"
+      "depth estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -18092,15 +18100,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -18555,15 +18564,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -19713,16 +19723,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -20552,16 +20562,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -20750,15 +20760,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -21466,15 +21477,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -21535,7 +21547,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -22180,16 +22193,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -24560,15 +24573,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -24618,16 +24632,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "3d shape",
+      "segmentation",
+      "instance segmentation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -25080,6 +25094,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -25327,7 +25342,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -25580,16 +25596,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -26793,16 +26809,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -27803,16 +27819,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -28681,15 +28697,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -28931,16 +28948,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -29372,15 +29389,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -30665,8 +30683,7 @@
       "reconstruction",
       "nerf",
       "novel view synthesis",
-      "gaussian splatting",
-      "3dgs"
+      "gaussian splatting"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -30720,16 +30737,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -31414,19 +31431,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "depth estimation",
-      "semantic segmentation",
-      "instance segmentation",
-      "benchmark",
-      "dataset"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -31691,16 +31705,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -33618,9 +33632,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis",
-      "vision transformer",
-      "vit"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -33843,16 +33855,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
+      "point cloud",
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "3d shape"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -35566,7 +35577,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -37061,15 +37073,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -37761,16 +37774,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -38730,7 +38743,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -38906,16 +38918,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -39168,17 +39180,18 @@
     "repo_is_fake_open_source": false,
     "repo_fake_reason": "",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "Learning Theory & Optimization",
+      "Training Techniques",
+      "Fine-Tuning & Adaptation"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "fine-tuning",
+      "adaptation",
+      "domain adaptation",
+      "transfer",
+      "test-time adaptation"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "Fine-Tuning & Adaptation"
   },
   {
     "conference": "CVPR2026",
@@ -40053,15 +40066,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -40957,16 +40971,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -41139,7 +41153,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -42088,15 +42103,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -42404,15 +42420,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -42712,17 +42729,16 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "motion estimation",
+      "trajectory"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -43073,17 +43089,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Classification"
     ],
     "taxonomy_keywords": [
-      "self-supervised learning",
-      "contrastive learning",
-      "vision transformer",
-      "3d reconstruction",
-      "reconstruction"
+      "classification",
+      "image classification",
+      "recognition",
+      "fine-grained",
+      "medical imaging"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Classification"
   },
   {
     "conference": "CVPR2026",
@@ -43545,16 +43561,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Gaussian Splatting"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "3dgs",
+      "gaussian splatting",
+      "3d gaussian",
+      "splatting",
+      "uncertainty estimation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Gaussian Splatting"
   },
   {
     "conference": "CVPR2026",
@@ -43922,7 +43938,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -44560,9 +44577,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "surface reconstruction",
+      "3d shape"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -45716,10 +45732,13 @@
     ],
     "taxonomy_keywords": [
       "3d reconstruction",
-      "reconstruction",
+      "novel view synthesis",
       "nerf",
       "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "gaussian splatting",
+      "3dgs",
+      "diffusion"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -45778,11 +45797,11 @@
       "3D Reconstruction"
     ],
     "taxonomy_keywords": [
+      "novel view synthesis",
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "neural radiance fields"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -46991,15 +47010,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -47059,7 +47079,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -48463,8 +48484,10 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "diffusion",
+      "latent diffusion",
+      "text-to-image"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -49033,15 +49056,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -49103,15 +49127,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
+      "4d reconstruction",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -50860,7 +50884,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -50920,6 +50945,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -52609,7 +52635,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -53376,14 +53401,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Depth Estimation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "depth estimation",
+      "depth",
+      "monocular depth",
+      "stereo",
+      "iterative refinement"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Depth Estimation"
   },
   {
     "conference": "CVPR2026",
@@ -53632,7 +53659,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -55484,9 +55510,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "diffusion",
-      "novel view synthesis",
-      "reconstruction"
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -55619,7 +55643,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -57502,15 +57527,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -57630,6 +57656,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -57881,7 +57908,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -58652,6 +58680,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -59101,16 +59130,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "3d reconstruction"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -59505,6 +59534,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -59623,15 +59653,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -60310,15 +60341,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -60506,17 +60538,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "semantic segmentation",
-      "instance segmentation",
-      "temporal",
-      "video understanding"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -63128,7 +63159,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -63191,7 +63223,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -63598,16 +63631,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "depth estimation",
-      "semantic segmentation"
+      "3d shape",
+      "surface reconstruction",
+      "mesh",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -63786,7 +63819,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -64292,7 +64326,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -64718,15 +64751,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -64779,20 +64813,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Semantic Segmentation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis",
-      "depth estimation",
-      "point cloud",
-      "mesh",
-      "surface reconstruction",
-      "3d shape"
+      "semantic segmentation",
+      "segmentation",
+      "instance segmentation",
+      "panoptic segmentation",
+      "remote sensing"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Semantic Segmentation"
   },
   {
     "conference": "CVPR2026",
@@ -64848,15 +64879,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -64914,16 +64946,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -65108,15 +65140,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -65818,7 +65851,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -67030,16 +67062,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -68238,8 +68270,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -68355,15 +68385,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -70159,11 +70190,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis",
-      "adversarial",
-      "robustness",
-      "point cloud",
-      "mesh"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -71564,15 +71591,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -71980,8 +72008,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "point cloud",
-      "diffusion"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -72168,16 +72197,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -72413,15 +72442,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -74256,16 +74286,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "mesh",
+      "3d shape",
+      "point cloud",
+      "surface reconstruction"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -74963,16 +74992,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -75584,18 +75613,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Video Analysis"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "depth estimation",
-      "novel view synthesis",
-      "dataset",
-      "benchmark"
+      "video",
+      "video understanding",
+      "temporal",
+      "action recognition",
+      "video tracking"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Video Analysis"
   },
   {
     "conference": "CVPR2026",
@@ -76059,7 +76087,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -76430,16 +76459,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -77011,7 +77040,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -77774,15 +77804,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -78867,8 +78898,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -78994,8 +79023,8 @@
       "3d reconstruction",
       "reconstruction",
       "zero-shot",
-      "few-shot",
-      "point cloud"
+      "point cloud",
+      "anomaly detection"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -79169,15 +79198,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "motion",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -79368,9 +79398,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "3d reconstruction",
-      "reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -79747,7 +79775,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
+      "dataset",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -80335,8 +80363,8 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "point cloud"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -80512,16 +80540,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -81884,9 +81912,7 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting",
-      "3d reconstruction",
-      "reconstruction"
+      "splatting"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -82470,15 +82496,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -82725,6 +82752,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -83109,7 +83137,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -83228,16 +83255,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Object Detection"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "depth estimation",
-      "monocular depth"
+      "object detection",
+      "detection",
+      "object",
+      "yolo",
+      "faster r-cnn"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Object Detection"
   },
   {
     "conference": "CVPR2026",
@@ -84112,15 +84140,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -85005,16 +85034,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -85766,7 +85795,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -86211,7 +86239,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -86450,9 +86477,7 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting",
-      "novel view synthesis",
-      "neural radiance fields"
+      "splatting"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -86640,16 +86665,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Depth Estimation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "depth estimation",
-      "semantic segmentation",
-      "novel view synthesis"
+      "depth",
+      "monocular depth",
+      "stereo",
+      "iterative refinement"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Depth Estimation"
   },
   {
     "conference": "CVPR2026",
@@ -86974,16 +86999,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -87422,21 +87447,18 @@
     "repo_is_fake_open_source": true,
     "repo_fake_reason": "README mentions \"coming soon\"",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "Multimodal & Vision-Language",
+      "Vision-Language Models",
+      "CLIP & Alignment"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
       "clip",
       "vision-language",
       "vision-language models",
-      "cross-modal"
+      "cross-modal",
+      "cross-modal alignment"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "CLIP & Alignment"
   },
   {
     "conference": "CVPR2026",
@@ -87617,6 +87639,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
+      "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -87856,16 +87880,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -88062,7 +88086,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -89318,18 +89341,14 @@
     "repo_is_fake_open_source": false,
     "repo_fake_reason": "",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Embodied AI & Robotics",
+      "Sim-to-Real",
+      "Domain Transfer"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "domain transfer"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Domain Transfer"
   },
   {
     "conference": "CVPR2026",
@@ -90382,15 +90401,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -91076,16 +91096,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -91142,7 +91162,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -91776,15 +91795,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -92166,8 +92186,10 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "zero-shot",
+      "few-shot",
+      "generalization"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -92361,6 +92383,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -92557,7 +92580,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "depth estimation",
+      "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -92879,7 +92903,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -93194,20 +93219,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Video Analysis"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "depth estimation",
-      "novel view synthesis",
-      "video generation",
-      "video synthesis",
-      "dataset",
-      "benchmark"
+      "video",
+      "video understanding",
+      "temporal",
+      "action recognition",
+      "video tracking"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Video Analysis"
   },
   {
     "conference": "CVPR2026",
@@ -93334,7 +93356,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "structure from motion"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -93846,10 +93870,7 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting",
-      "novel view synthesis",
-      "3d reconstruction",
-      "reconstruction"
+      "splatting"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -94118,6 +94139,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -94310,8 +94332,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -94435,15 +94455,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -94631,8 +94652,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -94817,16 +94836,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -95005,15 +95024,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -95209,10 +95229,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "nerf",
-      "3d reconstruction",
-      "reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -96681,6 +96698,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
+      "nerf",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -97242,17 +97260,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Semantic Segmentation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "semantic segmentation",
+      "segmentation",
+      "instance segmentation",
+      "panoptic segmentation",
+      "remote sensing"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Semantic Segmentation"
   },
   {
     "conference": "CVPR2026",
@@ -97429,16 +97447,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -98767,15 +98785,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -99662,17 +99681,17 @@
     "repo_fake_reason": "README too short (possible placeholder)",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Object Detection"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "object detection",
+      "detection",
+      "object",
+      "yolo",
+      "faster r-cnn"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Object Detection"
   },
   {
     "conference": "CVPR2026",
@@ -100888,8 +100907,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
+      "point cloud",
+      "mesh",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -101406,14 +101425,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Gaussian Splatting"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "3dgs",
+      "gaussian splatting",
+      "3d gaussian",
+      "splatting"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Gaussian Splatting"
   },
   {
     "conference": "CVPR2026",
@@ -101667,6 +101687,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -101849,15 +101870,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -102490,7 +102512,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -102819,11 +102842,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis",
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -103325,7 +103344,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -104790,16 +104808,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -105177,16 +105195,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "motion",
-      "tracking",
-      "depth estimation"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -105305,6 +105323,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -105555,15 +105574,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -106715,15 +106735,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -106841,15 +106862,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -107717,6 +107738,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -108036,15 +108058,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Gaussian Splatting"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "3dgs",
+      "gaussian splatting",
+      "3d gaussian",
+      "splatting",
+      "uncertainty estimation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Gaussian Splatting"
   },
   {
     "conference": "CVPR2026",
@@ -108162,17 +108185,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Semantic Segmentation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "semantic segmentation",
+      "segmentation",
+      "instance segmentation",
+      "panoptic segmentation",
+      "remote sensing"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Semantic Segmentation"
   },
   {
     "conference": "CVPR2026",
@@ -108410,11 +108433,11 @@
       "3D Reconstruction"
     ],
     "taxonomy_keywords": [
+      "novel view synthesis",
       "3d reconstruction",
-      "reconstruction",
       "nerf",
       "neural radiance fields",
-      "novel view synthesis"
+      "reconstruction"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -108848,15 +108871,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -109031,15 +109055,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -109096,7 +109121,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -109286,9 +109312,7 @@
       "reconstruction",
       "nerf",
       "neural radiance fields",
-      "novel view synthesis",
-      "diffusion",
-      "text-to-image"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -110629,8 +110653,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -111948,19 +111970,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -112333,15 +112352,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -113186,7 +113206,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -114081,11 +114102,10 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis",
       "gaussian splatting",
       "3dgs",
-      "3d gaussian"
+      "semantic segmentation"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -114712,16 +114732,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "3d shape",
+      "semantic segmentation",
+      "segmentation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -114842,15 +114862,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -116267,16 +116288,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -116818,7 +116839,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -118919,15 +118941,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -119612,16 +119635,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -123078,16 +123101,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
-      "neural radiance fields"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -124844,16 +124867,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -126826,15 +126849,17 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "novel view synthesis",
+      "self-supervised learning",
+      "dynamic environments",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -127242,18 +127267,18 @@
     "repo_is_fake_open_source": false,
     "repo_fake_reason": "",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Multimodal & Vision-Language",
+      "Vision-Language Models",
+      "Multimodal LLMs"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "multimodal large language models",
+      "multimodal llm",
+      "vision-language pre-training",
+      "multimodal",
+      "training-free"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Multimodal LLMs"
   },
   {
     "conference": "CVPR2026",
@@ -128013,8 +128038,6 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "3d reconstruction",
-      "reconstruction",
       "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
@@ -130344,6 +130367,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -130404,10 +130428,8 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis",
-      "depth estimation",
-      "benchmark",
-      "dataset"
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -130781,16 +130803,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -132055,7 +132077,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -132245,16 +132268,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -132763,16 +132786,17 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis",
+      "4d reconstruction",
+      "tracking",
+      "motion",
       "depth estimation",
-      "tracking"
+      "novel view synthesis",
+      "event cameras"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -133008,17 +133032,16 @@
     "repo_fake_reason": "no README",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "motion estimation",
+      "temporal"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -135272,17 +135295,18 @@
     "repo_is_fake_open_source": true,
     "repo_fake_reason": "README mentions \"will be released\"",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "Embodied AI & Robotics",
+      "Autonomous Driving",
+      "Driving Perception"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "autonomous driving",
+      "driving",
+      "perception",
+      "scene understanding",
+      "bev"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "Driving Perception"
   },
   {
     "conference": "CVPR2026",
@@ -135742,15 +135766,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -136256,7 +136281,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -136503,15 +136529,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -136572,6 +136599,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
+      "nerf",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -137352,15 +137380,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -137686,16 +137715,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -139071,11 +139100,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "novel view synthesis",
-      "pose",
-      "benchmark",
-      "dataset",
-      "evaluation"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -139574,7 +139599,11 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "nerf",
+      "novel view synthesis",
+      "editing",
+      "inpainting"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -139895,16 +139924,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
+      "4d reconstruction",
+      "motion",
+      "tracking",
       "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -140602,8 +140631,7 @@
       "3d reconstruction",
       "reconstruction",
       "semantic segmentation",
-      "depth estimation",
-      "point cloud"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -140845,16 +140873,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -141768,14 +141796,14 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "4d reconstruction",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -142276,15 +142304,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -142340,16 +142369,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -142671,9 +142700,7 @@
       "reconstruction",
       "nerf",
       "novel view synthesis",
-      "depth estimation",
-      "semantic segmentation",
-      "generalization"
+      "gaussian splatting"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -142733,9 +142760,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "point cloud",
-      "mesh",
-      "surface reconstruction"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -142795,8 +142822,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -143309,15 +143334,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -143441,15 +143467,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "3d shape"
+      "mesh",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -144466,7 +144492,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -146079,17 +146106,10 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "3D Vision & Reconstruction"
     ],
-    "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
-    ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_keywords": [],
+    "taxonomy_domain": "3D Vision & Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -146145,15 +146165,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -146527,16 +146548,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -146592,15 +146613,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -147244,9 +147266,7 @@
       "reconstruction",
       "nerf",
       "neural radiance fields",
-      "novel view synthesis",
-      "dataset",
-      "benchmark"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -148072,18 +148092,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
       "3d reconstruction",
       "reconstruction",
+      "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -148392,16 +148410,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -149161,8 +149179,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -149287,15 +149303,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -149465,15 +149482,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -149702,16 +149720,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -150278,18 +150296,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
-      "benchmark",
-      "dataset",
-      "evaluation"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -150723,16 +150739,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -150971,6 +150987,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -152370,16 +152387,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "semantic segmentation",
-      "cross-modal alignment"
+      "mesh",
+      "3d shape",
+      "semantic segmentation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -153267,8 +153283,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -153659,15 +153673,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -153801,10 +153816,10 @@
     ],
     "taxonomy_keywords": [
       "3d reconstruction",
-      "reconstruction",
+      "novel view synthesis",
       "nerf",
       "neural radiance fields",
-      "novel view synthesis"
+      "reconstruction"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -154495,15 +154510,18 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "novel view synthesis",
       "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3dgs",
+      "super-resolution"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -154695,15 +154713,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -154894,16 +154913,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -155705,7 +155724,8 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis"
+      "novel view synthesis",
+      "point cloud"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -156144,15 +156164,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -156258,15 +156279,17 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "novel view synthesis",
       "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "gaussian splatting"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -156778,15 +156801,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -157218,15 +157242,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -157276,16 +157301,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -157468,15 +157493,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "mesh"
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -157536,15 +157562,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -157605,8 +157632,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -157861,17 +157886,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Object Detection"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "object detection",
+      "detection",
+      "object",
+      "zero-shot",
+      "open-vocabulary"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Object Detection"
   },
   {
     "conference": "CVPR2026",
@@ -158183,15 +158208,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Object Detection"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "pose estimation"
+      "object detection",
+      "detection",
+      "object",
+      "yolo",
+      "faster r-cnn"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Object Detection"
   },
   {
     "conference": "CVPR2026",
@@ -159081,16 +159108,14 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -159663,17 +159688,16 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Object Detection"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "object detection",
+      "detection",
+      "object",
+      "3dgs"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Object Detection"
   },
   {
     "conference": "CVPR2026",
@@ -160679,16 +160703,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -161251,15 +161275,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -162073,8 +162097,8 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "3d reconstruction",
-      "novel view synthesis"
+      "novel view synthesis",
+      "3d reconstruction"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -162849,17 +162873,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
-      "motion",
-      "scene flow"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -163098,15 +163121,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -163363,7 +163387,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -165746,15 +165769,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -166506,15 +166530,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -166568,15 +166593,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -167526,17 +167552,18 @@
     "repo_is_fake_open_source": false,
     "repo_fake_reason": "",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "Embodied AI & Robotics",
+      "Autonomous Driving",
+      "Driving Perception"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "autonomous driving",
+      "driving",
+      "perception",
+      "scene understanding",
+      "bev"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "Driving Perception"
   },
   {
     "conference": "CVPR2026",
@@ -168683,7 +168710,10 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis",
+      "surface reconstruction",
+      "rendering quality"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -169261,15 +169291,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -170095,10 +170126,11 @@
       "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "novel view synthesis",
       "3d reconstruction",
+      "reconstruction",
       "nerf",
-      "neural radiance fields"
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -170358,9 +170390,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "3d reconstruction",
-      "reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -172417,15 +172447,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -172612,7 +172643,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "diffusion",
+      "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -172801,7 +172833,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -173123,7 +173154,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -173179,16 +173211,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -173589,16 +173621,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
       "mesh",
-      "surface reconstruction"
+      "3d shape",
+      "segmentation",
+      "instance segmentation"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -174408,15 +174440,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -174475,6 +174508,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -175529,17 +175563,16 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "motion estimation",
+      "trajectory"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -176586,15 +176619,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "3d shape"
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -177091,15 +177125,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -177275,15 +177309,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -177329,15 +177364,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -178002,15 +178038,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -178375,6 +178412,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -178609,16 +178647,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -178870,8 +178908,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "depth estimation",
-      "slam"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -179765,16 +179804,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -181030,15 +181069,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -181099,8 +181139,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -182187,15 +182225,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -182254,7 +182293,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -182894,8 +182934,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -183418,7 +183456,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -183922,15 +183961,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "3d reconstruction",
+      "reconstruction",
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -184258,9 +184298,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "semantic segmentation",
-      "3d reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -185861,16 +185899,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "3d shape",
+      "surface reconstruction",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -187095,13 +187133,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -187233,7 +187274,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -187361,15 +187403,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -188434,16 +188477,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -188753,17 +188796,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
       "mesh",
-      "3d shape"
+      "surface reconstruction",
+      "3d shape",
+      "point cloud",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -189261,16 +189303,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
+      "4d reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "volumetric video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -190554,15 +190595,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -190678,16 +190720,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -191071,15 +191113,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -191141,7 +191184,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -191451,8 +191495,11 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "self-supervised learning",
+      "self-supervised",
+      "contrastive learning",
+      "ssl"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -192826,15 +192873,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -193597,15 +193645,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
       "point cloud",
-      "novel view synthesis"
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -195572,17 +195621,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "point cloud",
-      "surface reconstruction",
-      "novel view synthesis",
-      "neural radiance fields"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -195712,9 +195760,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "3d reconstruction",
-      "reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -196487,16 +196533,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -197273,14 +197319,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Depth Estimation"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "depth estimation",
+      "depth",
+      "monocular depth",
+      "stereo",
+      "iterative refinement"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Depth Estimation"
   },
   {
     "conference": "CVPR2026",
@@ -200204,16 +200252,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -202196,15 +202244,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -202632,16 +202681,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -202806,16 +202855,14 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -202943,15 +202990,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -203866,19 +203914,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
-      "diffusion",
-      "text-to-image",
-      "editing",
-      "image editing"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -203931,15 +203976,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -204140,7 +204186,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "novel view synthesis"
+      "novel view synthesis",
+      "object detection",
+      "segmentation"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -205040,11 +205088,8 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "novel view synthesis",
-      "scene understanding",
-      "semantic segmentation",
-      "object detection",
-      "depth estimation"
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -206116,9 +206161,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "self-supervised learning",
-      "masked autoencoding",
-      "multi-view"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -206172,16 +206217,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Gaussian Splatting"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "3dgs",
+      "gaussian splatting",
+      "3d gaussian",
+      "splatting"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Gaussian Splatting"
   },
   {
     "conference": "CVPR2026",
@@ -207182,8 +207226,8 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "novel view synthesis"
+      "novel view synthesis",
+      "diffusion"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -207430,17 +207474,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
-      "3d reconstruction",
-      "reconstruction"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -208788,15 +208831,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -208858,7 +208902,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -208917,17 +208962,18 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
       "point cloud",
-      "3d shape"
+      "mesh",
+      "3d shape",
+      "point cloud registration",
+      "transformer",
+      "attention",
+      "cross-modal"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -209197,16 +209243,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -209329,7 +209375,7 @@
       "reconstruction",
       "nerf",
       "novel view synthesis",
-      "neural radiance fields"
+      "gaussian splatting"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -209523,7 +209569,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "depth estimation"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -210080,19 +210128,19 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video",
       "novel view synthesis",
       "benchmark",
-      "dataset",
-      "evaluation"
+      "dataset"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -211641,17 +211689,16 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Recognition & Detection",
+      "Classification"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "classification",
+      "recognition",
+      "image classification",
+      "fine-grained"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Classification"
   },
   {
     "conference": "CVPR2026",
@@ -212031,17 +212078,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
-      "gaussian splatting",
-      "3dgs"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -212170,16 +212216,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -213652,16 +213698,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -213723,7 +213769,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -214558,7 +214605,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "reconstruction"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -215378,16 +215426,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -215887,16 +215935,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "nerf",
-      "novel view synthesis",
-      "3dgs",
-      "gaussian splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -216522,10 +216570,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "3d scene understanding",
-      "object detection",
-      "language",
-      "language generation"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -217015,16 +217062,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -217466,7 +217513,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -218279,7 +218327,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -218465,7 +218514,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -218725,8 +218773,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "object detection",
-      "scene understanding"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -221492,7 +221539,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -221751,7 +221799,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -222828,15 +222877,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -223031,16 +223081,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -223672,15 +223722,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -224208,7 +224259,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -224272,16 +224324,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -224892,16 +224944,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -225591,18 +225643,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -225718,7 +225768,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -226563,19 +226614,17 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Generative & Synthesis",
+      "Diffusion Models"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "novel view synthesis",
       "diffusion",
       "latent diffusion",
-      "text-to-image"
+      "text-to-image",
+      "image generation",
+      "3d reconstruction"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Diffusion Models"
   },
   {
     "conference": "CVPR2026",
@@ -228646,15 +228695,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -228703,15 +228753,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -228961,7 +229012,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -230179,15 +230231,16 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Video Understanding",
+      "Motion & Tracking"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "motion",
+      "tracking",
+      "motion estimation",
+      "trajectory"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Motion & Tracking"
   },
   {
     "conference": "CVPR2026",
@@ -231467,18 +231520,17 @@
     "repo_is_fake_open_source": false,
     "repo_fake_reason": "",
     "taxonomy_path": [
-      "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Multimodal & Vision-Language",
+      "Text-to-Image & Grounding",
+      "Visual Grounding"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "grounding",
+      "visual grounding",
+      "referring expression",
+      "phrase grounding"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Visual Grounding"
   },
   {
     "conference": "CVPR2026",
@@ -231607,7 +231659,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -232037,16 +232088,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -232763,15 +232813,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "depth estimation",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -233018,6 +233069,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -233960,15 +234012,14 @@
     "repo_fake_reason": "",
     "taxonomy_path": [
       "Vision",
-      "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Low-Level Vision",
+      "Image Enhancement"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "novel view synthesis"
+      "enhancement",
+      "multi-modal fusion"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Image Enhancement"
   },
   {
     "conference": "CVPR2026",
@@ -234285,6 +234336,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -234983,7 +235035,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -236350,8 +236401,7 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
+      "point cloud",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -236796,7 +236846,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -239313,16 +239364,15 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "3D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
       "3d reconstruction",
+      "reconstruction",
       "nerf",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "3D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -239706,16 +239756,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -240138,9 +240188,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "novel view synthesis",
-      "3d reconstruction",
-      "reconstruction"
+      "novel view synthesis"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -240326,7 +240374,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -240771,7 +240820,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -242384,15 +242432,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Gaussian Splatting"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
+      "3dgs",
+      "gaussian splatting",
+      "3d gaussian",
+      "splatting",
       "novel view synthesis"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Gaussian Splatting"
   },
   {
     "conference": "CVPR2026",
@@ -242874,7 +242923,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -243201,7 +243249,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -243472,16 +243519,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -243859,8 +243906,10 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "novel view synthesis",
+      "mesh",
+      "surface reconstruction",
+      "3d shape"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -244705,6 +244754,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -245129,7 +245179,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -245764,15 +245815,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -246590,15 +246642,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -246785,16 +246838,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -248008,7 +248061,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -248466,15 +248520,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -249273,16 +249328,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "Point Cloud & Mesh"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "point cloud",
+      "mesh",
+      "surface reconstruction",
+      "3d shape",
+      "point cloud registration"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "Point Cloud & Mesh"
   },
   {
     "conference": "CVPR2026",
@@ -250621,15 +250676,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -251581,10 +251637,7 @@
       "gaussian splatting",
       "3d gaussian",
       "splatting",
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields"
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -251839,8 +251892,6 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -251910,6 +251961,7 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
+      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -252675,16 +252727,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -252867,15 +252919,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -253651,7 +253704,8 @@
       "3dgs",
       "gaussian splatting",
       "3d gaussian",
-      "splatting"
+      "splatting",
+      "uncertainty estimation"
     ],
     "taxonomy_domain": "Gaussian Splatting"
   },
@@ -254704,16 +254758,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -254767,15 +254821,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -255165,15 +255220,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -255349,16 +255405,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -256021,16 +256077,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -257106,7 +257162,6 @@
       "3d reconstruction",
       "reconstruction",
       "nerf",
-      "neural radiance fields",
       "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
@@ -257407,12 +257462,9 @@
     "taxonomy_keywords": [
       "3d reconstruction",
       "reconstruction",
-      "point cloud",
-      "depth estimation",
-      "transformer",
-      "quantization",
-      "efficient",
-      "compression"
+      "nerf",
+      "neural radiance fields",
+      "novel view synthesis"
     ],
     "taxonomy_domain": "3D Reconstruction"
   },
@@ -257542,15 +257594,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -258866,16 +258919,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -259057,15 +259110,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "Gaussian Splatting"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3dgs",
-      "gaussian splatting",
-      "3d gaussian",
-      "splatting"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "Gaussian Splatting"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",
@@ -259326,16 +259380,16 @@
     "taxonomy_path": [
       "Vision",
       "3D Vision & Reconstruction",
-      "3D Reconstruction"
+      "4D Reconstruction"
     ],
     "taxonomy_keywords": [
-      "3d reconstruction",
-      "reconstruction",
-      "nerf",
-      "neural radiance fields",
-      "novel view synthesis"
+      "4d reconstruction",
+      "4dgs",
+      "4d gaussian splatting",
+      "volumetric video",
+      "free viewpoint video"
     ],
-    "taxonomy_domain": "3D Reconstruction"
+    "taxonomy_domain": "4D Reconstruction"
   },
   {
     "conference": "CVPR2026",

@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_at": "2026-03-30 14:54:13",
+    "generated_at": "2026-06-23 18:30:31",
     "total_papers": 2701,
     "open_source_papers": 1273,
     "unique_keywords": 9047,
@@ -8,7 +8,10 @@
     "total_topics": 656,
     "translated_papers": 2341,
     "top_domain_name": "LLM & 语言模型",
-    "top_domain_papers": 755
+    "top_domain_papers": 755,
+    "taxonomy_mode": false,
+    "l1_categories": [],
+    "l2_categories": []
   },
   "domain_stats": [
     {
@@ -1020,6 +1023,54 @@
     {
       "keyword": "diffusion",
       "count": 115
+    },
+    {
+      "keyword": "robustness (evolution)",
+      "count": 108
+    },
+    {
+      "keyword": "diffusion models",
+      "count": 102
+    },
+    {
+      "keyword": "inference",
+      "count": 100
+    },
+    {
+      "keyword": "consistency (knowledge bases)",
+      "count": 98
+    },
+    {
+      "keyword": "motion (physics)",
+      "count": 98
+    },
+    {
+      "keyword": "process (computing)",
+      "count": 96
+    },
+    {
+      "keyword": "gaussian",
+      "count": 95
+    },
+    {
+      "keyword": "transformer",
+      "count": 87
+    },
+    {
+      "keyword": "psychology",
+      "count": 84
+    },
+    {
+      "keyword": "object detection",
+      "count": 83
+    },
+    {
+      "keyword": "context (archaeology)",
+      "count": 77
+    },
+    {
+      "keyword": "engineering",
+      "count": 75
     }
   ],
   "category_distribution": {

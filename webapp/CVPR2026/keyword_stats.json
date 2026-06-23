@@ -1,31 +1,31 @@
 {
   "summary": {
-    "generated_at": "2026-06-23 10:26:43",
+    "generated_at": "2026-06-23 18:30:25",
     "total_papers": 4068,
     "open_source_papers": 3056,
-    "unique_keywords": 316,
-    "domain_count": 41,
-    "total_topics": 121,
+    "unique_keywords": 327,
+    "domain_count": 43,
+    "total_topics": 126,
     "translated_papers": 4068,
     "top_domain_name": "Multimodal LLMs",
-    "top_domain_papers": 521,
+    "top_domain_papers": 522,
     "taxonomy_mode": true,
     "l1_categories": [
       {
         "name": "Vision",
-        "count": 2680
+        "count": 2673
       },
       {
         "name": "Multimodal & Vision-Language",
-        "count": 756
+        "count": 759
       },
       {
         "name": "Embodied AI & Robotics",
-        "count": 318
+        "count": 321
       },
       {
         "name": "Learning Theory & Optimization",
-        "count": 241
+        "count": 242
       },
       {
         "name": "Language & LLMs",
@@ -39,31 +39,31 @@
     "l2_categories": [
       {
         "name": "Generative & Synthesis",
-        "count": 957
+        "count": 958
       },
       {
         "name": "3D Vision & Reconstruction",
-        "count": 747
+        "count": 720
       },
       {
         "name": "Vision-Language Models",
-        "count": 700
+        "count": 702
       },
       {
         "name": "Recognition & Detection",
-        "count": 441
+        "count": 451
       },
       {
         "name": "Video Understanding",
-        "count": 268
+        "count": 276
       },
       {
         "name": "Low-Level Vision",
-        "count": 267
+        "count": 268
       },
       {
         "name": "Training Techniques",
-        "count": 167
+        "count": 168
       },
       {
         "name": "Robotic Manipulation",
@@ -71,11 +71,11 @@
       },
       {
         "name": "Autonomous Driving",
-        "count": 119
+        "count": 121
       },
       {
         "name": "Text-to-Image & Grounding",
-        "count": 56
+        "count": 57
       },
       {
         "name": "Navigation",
@@ -103,7 +103,7 @@
       },
       {
         "name": "Sim-to-Real",
-        "count": 4
+        "count": 5
       },
       {
         "name": "NLP Fundamentals",
@@ -114,35 +114,35 @@
   "domain_stats": [
     {
       "name": "Multimodal LLMs",
-      "paper_count": 521,
-      "open_source_paper_count": 400,
+      "paper_count": 522,
+      "open_source_paper_count": 401,
       "topic_count": 3,
       "topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 521
+          "count": 522
         },
         {
           "name": "Vision-Language Models",
-          "count": 521
+          "count": 522
         },
         {
           "name": "Multimodal LLMs",
-          "count": 521
+          "count": 522
         }
       ],
       "top_topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 521
+          "count": 522
         },
         {
           "name": "Vision-Language Models",
-          "count": 521
+          "count": 522
         },
         {
           "name": "Multimodal LLMs",
-          "count": 521
+          "count": 522
         }
       ],
       "sample_keywords": [
@@ -152,49 +152,7 @@
         "multimodal llm",
         "visual grounding"
       ],
-      "description": "这个领域共 521 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Vision-Language Models, Multimodal LLMs。"
-    },
-    {
-      "name": "3D Reconstruction",
-      "paper_count": 408,
-      "open_source_paper_count": 320,
-      "topic_count": 3,
-      "topics": [
-        {
-          "name": "Vision",
-          "count": 408
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 408
-        },
-        {
-          "name": "3D Reconstruction",
-          "count": 408
-        }
-      ],
-      "top_topics": [
-        {
-          "name": "Vision",
-          "count": 408
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 408
-        },
-        {
-          "name": "3D Reconstruction",
-          "count": 408
-        }
-      ],
-      "sample_keywords": [
-        "3d reconstruction",
-        "reconstruction",
-        "novel view synthesis",
-        "nerf",
-        "neural radiance fields"
-      ],
-      "description": "这个领域共 408 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, 3D Reconstruction。"
+      "description": "这个领域共 522 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Vision-Language Models, Multimodal LLMs。"
     },
     {
       "name": "Video Generation",
@@ -237,6 +195,48 @@
         "diffusion"
       ],
       "description": "这个领域共 304 篇正式录用论文，重点 topic 包括 Vision, Generative & Synthesis, Video Generation。"
+    },
+    {
+      "name": "3D Reconstruction",
+      "paper_count": 275,
+      "open_source_paper_count": 214,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 275
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 275
+        },
+        {
+          "name": "3D Reconstruction",
+          "count": 275
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 275
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 275
+        },
+        {
+          "name": "3D Reconstruction",
+          "count": 275
+        }
+      ],
+      "sample_keywords": [
+        "3d reconstruction",
+        "reconstruction",
+        "novel view synthesis",
+        "nerf",
+        "neural radiance fields"
+      ],
+      "description": "这个领域共 275 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, 3D Reconstruction。"
     },
     {
       "name": "Image Generation",
@@ -282,35 +282,35 @@
     },
     {
       "name": "Diffusion Models",
-      "paper_count": 226,
-      "open_source_paper_count": 162,
+      "paper_count": 227,
+      "open_source_paper_count": 163,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 226
+          "count": 227
         },
         {
           "name": "Generative & Synthesis",
-          "count": 226
+          "count": 227
         },
         {
           "name": "Diffusion Models",
-          "count": 226
+          "count": 227
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 226
+          "count": 227
         },
         {
           "name": "Generative & Synthesis",
-          "count": 226
+          "count": 227
         },
         {
           "name": "Diffusion Models",
-          "count": 226
+          "count": 227
         }
       ],
       "sample_keywords": [
@@ -320,81 +320,39 @@
         "stable diffusion",
         "ddpm"
       ],
-      "description": "这个领域共 226 篇正式录用论文，重点 topic 包括 Vision, Generative & Synthesis, Diffusion Models。"
-    },
-    {
-      "name": "Gaussian Splatting",
-      "paper_count": 221,
-      "open_source_paper_count": 164,
-      "topic_count": 3,
-      "topics": [
-        {
-          "name": "Vision",
-          "count": 221
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 221
-        },
-        {
-          "name": "Gaussian Splatting",
-          "count": 221
-        }
-      ],
-      "top_topics": [
-        {
-          "name": "Vision",
-          "count": 221
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 221
-        },
-        {
-          "name": "Gaussian Splatting",
-          "count": 221
-        }
-      ],
-      "sample_keywords": [
-        "3dgs",
-        "gaussian splatting",
-        "3d gaussian",
-        "splatting",
-        "novel view synthesis"
-      ],
-      "description": "这个领域共 221 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Gaussian Splatting。"
+      "description": "这个领域共 227 篇正式录用论文，重点 topic 包括 Vision, Generative & Synthesis, Diffusion Models。"
     },
     {
       "name": "Image Enhancement",
-      "paper_count": 172,
+      "paper_count": 173,
       "open_source_paper_count": 127,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 172
+          "count": 173
         },
         {
           "name": "Low-Level Vision",
-          "count": 172
+          "count": 173
         },
         {
           "name": "Image Enhancement",
-          "count": 172
+          "count": 173
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 172
+          "count": 173
         },
         {
           "name": "Low-Level Vision",
-          "count": 172
+          "count": 173
         },
         {
           "name": "Image Enhancement",
-          "count": 172
+          "count": 173
         }
       ],
       "sample_keywords": [
@@ -404,39 +362,39 @@
         "tone mapping",
         "image restoration"
       ],
-      "description": "这个领域共 172 篇正式录用论文，重点 topic 包括 Vision, Low-Level Vision, Image Enhancement。"
+      "description": "这个领域共 173 篇正式录用论文，重点 topic 包括 Vision, Low-Level Vision, Image Enhancement。"
     },
     {
       "name": "Object Detection",
-      "paper_count": 160,
-      "open_source_paper_count": 116,
+      "paper_count": 165,
+      "open_source_paper_count": 120,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 160
+          "count": 165
         },
         {
           "name": "Recognition & Detection",
-          "count": 160
+          "count": 165
         },
         {
           "name": "Object Detection",
-          "count": 160
+          "count": 165
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 160
+          "count": 165
         },
         {
           "name": "Recognition & Detection",
-          "count": 160
+          "count": 165
         },
         {
           "name": "Object Detection",
-          "count": 160
+          "count": 165
         }
       ],
       "sample_keywords": [
@@ -446,7 +404,133 @@
         "yolo",
         "faster r-cnn"
       ],
-      "description": "这个领域共 160 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Object Detection。"
+      "description": "这个领域共 165 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Object Detection。"
+    },
+    {
+      "name": "4D Reconstruction",
+      "paper_count": 155,
+      "open_source_paper_count": 124,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 155
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 155
+        },
+        {
+          "name": "4D Reconstruction",
+          "count": 155
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 155
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 155
+        },
+        {
+          "name": "4D Reconstruction",
+          "count": 155
+        }
+      ],
+      "sample_keywords": [
+        "4d reconstruction",
+        "volumetric video",
+        "free viewpoint video",
+        "4dgs",
+        "4d gaussian splatting"
+      ],
+      "description": "这个领域共 155 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, 4D Reconstruction。"
+    },
+    {
+      "name": "Classification",
+      "paper_count": 154,
+      "open_source_paper_count": 102,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 154
+        },
+        {
+          "name": "Recognition & Detection",
+          "count": 154
+        },
+        {
+          "name": "Classification",
+          "count": 154
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 154
+        },
+        {
+          "name": "Recognition & Detection",
+          "count": 154
+        },
+        {
+          "name": "Classification",
+          "count": 154
+        }
+      ],
+      "sample_keywords": [
+        "classification",
+        "recognition",
+        "image classification",
+        "fine-grained",
+        "object detection"
+      ],
+      "description": "这个领域共 154 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Classification。"
+    },
+    {
+      "name": "Video Analysis",
+      "paper_count": 154,
+      "open_source_paper_count": 116,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 154
+        },
+        {
+          "name": "Video Understanding",
+          "count": 154
+        },
+        {
+          "name": "Video Analysis",
+          "count": 154
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 154
+        },
+        {
+          "name": "Video Understanding",
+          "count": 154
+        },
+        {
+          "name": "Video Analysis",
+          "count": 154
+        }
+      ],
+      "sample_keywords": [
+        "video",
+        "video understanding",
+        "temporal",
+        "action recognition",
+        "video tracking"
+      ],
+      "description": "这个领域共 154 篇正式录用论文，重点 topic 包括 Vision, Video Understanding, Video Analysis。"
     },
     {
       "name": "Image Editing",
@@ -489,90 +573,6 @@
         "style transfer"
       ],
       "description": "这个领域共 153 篇正式录用论文，重点 topic 包括 Vision, Generative & Synthesis, Image Editing。"
-    },
-    {
-      "name": "Classification",
-      "paper_count": 152,
-      "open_source_paper_count": 101,
-      "topic_count": 3,
-      "topics": [
-        {
-          "name": "Vision",
-          "count": 152
-        },
-        {
-          "name": "Recognition & Detection",
-          "count": 152
-        },
-        {
-          "name": "Classification",
-          "count": 152
-        }
-      ],
-      "top_topics": [
-        {
-          "name": "Vision",
-          "count": 152
-        },
-        {
-          "name": "Recognition & Detection",
-          "count": 152
-        },
-        {
-          "name": "Classification",
-          "count": 152
-        }
-      ],
-      "sample_keywords": [
-        "classification",
-        "recognition",
-        "image classification",
-        "fine-grained",
-        "object detection"
-      ],
-      "description": "这个领域共 152 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Classification。"
-    },
-    {
-      "name": "Video Analysis",
-      "paper_count": 152,
-      "open_source_paper_count": 115,
-      "topic_count": 3,
-      "topics": [
-        {
-          "name": "Vision",
-          "count": 152
-        },
-        {
-          "name": "Video Understanding",
-          "count": 152
-        },
-        {
-          "name": "Video Analysis",
-          "count": 152
-        }
-      ],
-      "top_topics": [
-        {
-          "name": "Vision",
-          "count": 152
-        },
-        {
-          "name": "Video Understanding",
-          "count": 152
-        },
-        {
-          "name": "Video Analysis",
-          "count": 152
-        }
-      ],
-      "sample_keywords": [
-        "video",
-        "video understanding",
-        "temporal",
-        "action recognition",
-        "video tracking"
-      ],
-      "description": "这个领域共 152 篇正式录用论文，重点 topic 包括 Vision, Video Understanding, Video Analysis。"
     },
     {
       "name": "Manipulation",
@@ -618,35 +618,35 @@
     },
     {
       "name": "Semantic Segmentation",
-      "paper_count": 129,
-      "open_source_paper_count": 103,
+      "paper_count": 132,
+      "open_source_paper_count": 106,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 129
+          "count": 132
         },
         {
           "name": "Recognition & Detection",
-          "count": 129
+          "count": 132
         },
         {
           "name": "Semantic Segmentation",
-          "count": 129
+          "count": 132
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 129
+          "count": 132
         },
         {
           "name": "Recognition & Detection",
-          "count": 129
+          "count": 132
         },
         {
           "name": "Semantic Segmentation",
-          "count": 129
+          "count": 132
         }
       ],
       "sample_keywords": [
@@ -656,81 +656,81 @@
         "panoptic segmentation",
         "vision-language models"
       ],
-      "description": "这个领域共 129 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Semantic Segmentation。"
+      "description": "这个领域共 132 篇正式录用论文，重点 topic 包括 Vision, Recognition & Detection, Semantic Segmentation。"
     },
     {
-      "name": "Driving Perception",
-      "paper_count": 119,
-      "open_source_paper_count": 94,
+      "name": "Gaussian Splatting",
+      "paper_count": 127,
+      "open_source_paper_count": 96,
       "topic_count": 3,
       "topics": [
         {
-          "name": "Embodied AI & Robotics",
-          "count": 119
+          "name": "Vision",
+          "count": 127
         },
         {
-          "name": "Autonomous Driving",
-          "count": 119
+          "name": "3D Vision & Reconstruction",
+          "count": 127
         },
         {
-          "name": "Driving Perception",
-          "count": 119
+          "name": "Gaussian Splatting",
+          "count": 127
         }
       ],
       "top_topics": [
         {
-          "name": "Embodied AI & Robotics",
-          "count": 119
+          "name": "Vision",
+          "count": 127
         },
         {
-          "name": "Autonomous Driving",
-          "count": 119
+          "name": "3D Vision & Reconstruction",
+          "count": 127
         },
         {
-          "name": "Driving Perception",
-          "count": 119
+          "name": "Gaussian Splatting",
+          "count": 127
         }
       ],
       "sample_keywords": [
-        "autonomous driving",
-        "driving",
-        "perception",
-        "scene understanding",
-        "bev"
+        "3dgs",
+        "gaussian splatting",
+        "3d gaussian",
+        "splatting",
+        "uncertainty estimation"
       ],
-      "description": "这个领域共 119 篇正式录用论文，重点 topic 包括 Embodied AI & Robotics, Autonomous Driving, Driving Perception。"
+      "description": "这个领域共 127 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Gaussian Splatting。"
     },
     {
       "name": "Motion & Tracking",
-      "paper_count": 116,
-      "open_source_paper_count": 81,
+      "paper_count": 122,
+      "open_source_paper_count": 86,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 116
+          "count": 122
         },
         {
           "name": "Video Understanding",
-          "count": 116
+          "count": 122
         },
         {
           "name": "Motion & Tracking",
-          "count": 116
+          "count": 122
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 116
+          "count": 122
         },
         {
           "name": "Video Understanding",
-          "count": 116
+          "count": 122
         },
         {
           "name": "Motion & Tracking",
-          "count": 116
+          "count": 122
         }
       ],
       "sample_keywords": [
@@ -740,39 +740,81 @@
         "trajectory",
         "optical flow"
       ],
-      "description": "这个领域共 116 篇正式录用论文，重点 topic 包括 Vision, Video Understanding, Motion & Tracking。"
+      "description": "这个领域共 122 篇正式录用论文，重点 topic 包括 Vision, Video Understanding, Motion & Tracking。"
+    },
+    {
+      "name": "Driving Perception",
+      "paper_count": 121,
+      "open_source_paper_count": 96,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Embodied AI & Robotics",
+          "count": 121
+        },
+        {
+          "name": "Autonomous Driving",
+          "count": 121
+        },
+        {
+          "name": "Driving Perception",
+          "count": 121
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Embodied AI & Robotics",
+          "count": 121
+        },
+        {
+          "name": "Autonomous Driving",
+          "count": 121
+        },
+        {
+          "name": "Driving Perception",
+          "count": 121
+        }
+      ],
+      "sample_keywords": [
+        "autonomous driving",
+        "driving",
+        "perception",
+        "scene understanding",
+        "bev"
+      ],
+      "description": "这个领域共 121 篇正式录用论文，重点 topic 包括 Embodied AI & Robotics, Autonomous Driving, Driving Perception。"
     },
     {
       "name": "Fine-Tuning & Adaptation",
-      "paper_count": 108,
-      "open_source_paper_count": 68,
+      "paper_count": 109,
+      "open_source_paper_count": 69,
       "topic_count": 3,
       "topics": [
         {
           "name": "Learning Theory & Optimization",
-          "count": 108
+          "count": 109
         },
         {
           "name": "Training Techniques",
-          "count": 108
+          "count": 109
         },
         {
           "name": "Fine-Tuning & Adaptation",
-          "count": 108
+          "count": 109
         }
       ],
       "top_topics": [
         {
           "name": "Learning Theory & Optimization",
-          "count": 108
+          "count": 109
         },
         {
           "name": "Training Techniques",
-          "count": 108
+          "count": 109
         },
         {
           "name": "Fine-Tuning & Adaptation",
-          "count": 108
+          "count": 109
         }
       ],
       "sample_keywords": [
@@ -782,39 +824,81 @@
         "transfer",
         "knowledge distillation"
       ],
-      "description": "这个领域共 108 篇正式录用论文，重点 topic 包括 Learning Theory & Optimization, Training Techniques, Fine-Tuning & Adaptation。"
+      "description": "这个领域共 109 篇正式录用论文，重点 topic 包括 Learning Theory & Optimization, Training Techniques, Fine-Tuning & Adaptation。"
+    },
+    {
+      "name": "Point Cloud & Mesh",
+      "paper_count": 108,
+      "open_source_paper_count": 74,
+      "topic_count": 3,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 108
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 108
+        },
+        {
+          "name": "Point Cloud & Mesh",
+          "count": 108
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 108
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 108
+        },
+        {
+          "name": "Point Cloud & Mesh",
+          "count": 108
+        }
+      ],
+      "sample_keywords": [
+        "point cloud",
+        "3d shape",
+        "mesh",
+        "surface reconstruction",
+        "point cloud registration"
+      ],
+      "description": "这个领域共 108 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Point Cloud & Mesh。"
     },
     {
       "name": "CLIP & Alignment",
-      "paper_count": 95,
-      "open_source_paper_count": 72,
+      "paper_count": 96,
+      "open_source_paper_count": 73,
       "topic_count": 3,
       "topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 95
+          "count": 96
         },
         {
           "name": "Vision-Language Models",
-          "count": 95
+          "count": 96
         },
         {
           "name": "CLIP & Alignment",
-          "count": 95
+          "count": 96
         }
       ],
       "top_topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 95
+          "count": 96
         },
         {
           "name": "Vision-Language Models",
-          "count": 95
+          "count": 96
         },
         {
           "name": "CLIP & Alignment",
-          "count": 95
+          "count": 96
         }
       ],
       "sample_keywords": [
@@ -824,7 +908,7 @@
         "vision-language",
         "clip"
       ],
-      "description": "这个领域共 95 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Vision-Language Models, CLIP & Alignment。"
+      "description": "这个领域共 96 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Vision-Language Models, CLIP & Alignment。"
     },
     {
       "name": "Super-Resolution",
@@ -911,78 +995,36 @@
       "description": "这个领域共 84 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Vision-Language Models, VQA & Captioning。"
     },
     {
-      "name": "Point Cloud & Mesh",
-      "paper_count": 67,
-      "open_source_paper_count": 47,
-      "topic_count": 3,
-      "topics": [
-        {
-          "name": "Vision",
-          "count": 67
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 67
-        },
-        {
-          "name": "Point Cloud & Mesh",
-          "count": 67
-        }
-      ],
-      "top_topics": [
-        {
-          "name": "Vision",
-          "count": 67
-        },
-        {
-          "name": "3D Vision & Reconstruction",
-          "count": 67
-        },
-        {
-          "name": "Point Cloud & Mesh",
-          "count": 67
-        }
-      ],
-      "sample_keywords": [
-        "point cloud",
-        "3d shape",
-        "mesh",
-        "surface reconstruction",
-        "3d reconstruction"
-      ],
-      "description": "这个领域共 67 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Point Cloud & Mesh。"
-    },
-    {
       "name": "Depth Estimation",
-      "paper_count": 51,
-      "open_source_paper_count": 37,
+      "paper_count": 54,
+      "open_source_paper_count": 38,
       "topic_count": 3,
       "topics": [
         {
           "name": "Vision",
-          "count": 51
+          "count": 54
         },
         {
           "name": "3D Vision & Reconstruction",
-          "count": 51
+          "count": 54
         },
         {
           "name": "Depth Estimation",
-          "count": 51
+          "count": 54
         }
       ],
       "top_topics": [
         {
           "name": "Vision",
-          "count": 51
+          "count": 54
         },
         {
           "name": "3D Vision & Reconstruction",
-          "count": 51
+          "count": 54
         },
         {
           "name": "Depth Estimation",
-          "count": 51
+          "count": 54
         }
       ],
       "sample_keywords": [
@@ -992,7 +1034,7 @@
         "stereo",
         "3d reconstruction"
       ],
-      "description": "这个领域共 51 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Depth Estimation。"
+      "description": "这个领域共 54 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction, Depth Estimation。"
     },
     {
       "name": "Visual Navigation",
@@ -1080,35 +1122,35 @@
     },
     {
       "name": "Visual Grounding",
-      "paper_count": 31,
-      "open_source_paper_count": 25,
+      "paper_count": 32,
+      "open_source_paper_count": 26,
       "topic_count": 3,
       "topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 31
+          "count": 32
         },
         {
           "name": "Text-to-Image & Grounding",
-          "count": 31
+          "count": 32
         },
         {
           "name": "Visual Grounding",
-          "count": 31
+          "count": 32
         }
       ],
       "top_topics": [
         {
           "name": "Multimodal & Vision-Language",
-          "count": 31
+          "count": 32
         },
         {
           "name": "Text-to-Image & Grounding",
-          "count": 31
+          "count": 32
         },
         {
           "name": "Visual Grounding",
-          "count": 31
+          "count": 32
         }
       ],
       "sample_keywords": [
@@ -1118,7 +1160,7 @@
         "phrase grounding",
         "cross-modal"
       ],
-      "description": "这个领域共 31 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Text-to-Image & Grounding, Visual Grounding。"
+      "description": "这个领域共 32 篇正式录用论文，重点 topic 包括 Multimodal & Vision-Language, Text-to-Image & Grounding, Visual Grounding。"
     },
     {
       "name": "LLM Reasoning",
@@ -1620,44 +1662,44 @@
     },
     {
       "name": "Domain Transfer",
-      "paper_count": 4,
-      "open_source_paper_count": 3,
+      "paper_count": 5,
+      "open_source_paper_count": 4,
       "topic_count": 3,
       "topics": [
         {
           "name": "Embodied AI & Robotics",
-          "count": 4
+          "count": 5
         },
         {
           "name": "Sim-to-Real",
-          "count": 4
+          "count": 5
         },
         {
           "name": "Domain Transfer",
-          "count": 4
+          "count": 5
         }
       ],
       "top_topics": [
         {
           "name": "Embodied AI & Robotics",
-          "count": 4
+          "count": 5
         },
         {
           "name": "Sim-to-Real",
-          "count": 4
+          "count": 5
         },
         {
           "name": "Domain Transfer",
-          "count": 4
+          "count": 5
         }
       ],
       "sample_keywords": [
+        "domain transfer",
         "sim-to-real",
         "domain adaptation",
-        "domain transfer",
         "transfer learning"
       ],
-      "description": "这个领域共 4 篇正式录用论文，重点 topic 包括 Embodied AI & Robotics, Sim-to-Real, Domain Transfer。"
+      "description": "这个领域共 5 篇正式录用论文，重点 topic 包括 Embodied AI & Robotics, Sim-to-Real, Domain Transfer。"
     },
     {
       "name": "Generative & Synthesis",
@@ -1809,56 +1851,82 @@
         "nlp"
       ],
       "description": "这个领域共 2 篇正式录用论文，重点 topic 包括 Language & LLMs, NLP Fundamentals, Language Understanding。"
+    },
+    {
+      "name": "3D Vision & Reconstruction",
+      "paper_count": 1,
+      "open_source_paper_count": 0,
+      "topic_count": 2,
+      "topics": [
+        {
+          "name": "Vision",
+          "count": 1
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 1
+        }
+      ],
+      "top_topics": [
+        {
+          "name": "Vision",
+          "count": 1
+        },
+        {
+          "name": "3D Vision & Reconstruction",
+          "count": 1
+        }
+      ],
+      "sample_keywords": [
+        "la-pose",
+        "latent",
+        "action",
+        "pretraining",
+        "meets"
+      ],
+      "description": "这个领域共 1 篇正式录用论文，重点 topic 包括 Vision, 3D Vision & Reconstruction。"
     }
   ],
   "top_keywords": [
     {
       "keyword": "multimodal",
-      "count": 541
+      "count": 542
     },
     {
       "keyword": "multimodal large language models",
-      "count": 526
+      "count": 527
     },
     {
       "keyword": "vision-language pre-training",
-      "count": 517
+      "count": 518
     },
     {
       "keyword": "multimodal llm",
-      "count": 511
+      "count": 512
     },
     {
       "keyword": "3d reconstruction",
-      "count": 493
-    },
-    {
-      "keyword": "reconstruction",
-      "count": 437
-    },
-    {
-      "keyword": "novel view synthesis",
-      "count": 414
-    },
-    {
-      "keyword": "nerf",
-      "count": 364
+      "count": 348
     },
     {
       "keyword": "diffusion",
-      "count": 337
+      "count": 334
     },
     {
       "keyword": "text-to-image",
-      "count": 322
+      "count": 321
+    },
+    {
+      "keyword": "novel view synthesis",
+      "count": 319
     },
     {
       "keyword": "video generation",
-      "count": 315
+      "count": 314
     },
     {
       "keyword": "image generation",
-      "count": 305
+      "count": 306
     },
     {
       "keyword": "motion generation",
@@ -1869,32 +1937,20 @@
       "count": 301
     },
     {
-      "keyword": "video synthesis",
+      "keyword": "reconstruction",
       "count": 293
     },
     {
-      "keyword": "neural radiance fields",
-      "count": 291
+      "keyword": "video synthesis",
+      "count": 292
     },
     {
       "keyword": "generative",
       "count": 280
     },
     {
-      "keyword": "3dgs",
-      "count": 237
-    },
-    {
-      "keyword": "gaussian splatting",
-      "count": 234
-    },
-    {
-      "keyword": "3d gaussian",
-      "count": 224
-    },
-    {
-      "keyword": "splatting",
-      "count": 222
+      "keyword": "nerf",
+      "count": 252
     },
     {
       "keyword": "image synthesis",
@@ -1902,15 +1958,15 @@
     },
     {
       "keyword": "video understanding",
-      "count": 215
+      "count": 217
     },
     {
       "keyword": "latent diffusion",
-      "count": 214
+      "count": 215
     },
     {
       "keyword": "temporal",
-      "count": 210
+      "count": 213
     },
     {
       "keyword": "stable diffusion",
@@ -1918,11 +1974,15 @@
     },
     {
       "keyword": "video",
-      "count": 196
+      "count": 199
+    },
+    {
+      "keyword": "neural radiance fields",
+      "count": 195
     },
     {
       "keyword": "action recognition",
-      "count": 190
+      "count": 193
     },
     {
       "keyword": "ddpm",
@@ -1930,7 +1990,23 @@
     },
     {
       "keyword": "object detection",
-      "count": 181
+      "count": 184
+    },
+    {
+      "keyword": "video tracking",
+      "count": 175
+    },
+    {
+      "keyword": "classification",
+      "count": 174
+    },
+    {
+      "keyword": "editing",
+      "count": 168
+    },
+    {
+      "keyword": "image editing",
+      "count": 166
     }
   ],
   "category_distribution": {
@@ -1947,8 +2023,8 @@
     "conference": "CVPR2026",
     "year": 2026,
     "source": "cvf",
-    "generated_at_utc": "2026-06-22T13:16:57Z",
-    "input_json": "/Users/wave/Projects/PaperAtlas/tmp/CVPR2026/papers_taxonomy_full.json",
+    "generated_at_utc": "2026-06-23T05:50:03Z",
+    "input_json": "/Users/wave/Projects/PaperAtlas/data/CVPR2026/papers.json",
     "papers_json": "/Users/wave/Projects/PaperAtlas/data/CVPR2026/papers.json",
     "records_input": 4068,
     "records_normalized": 4068,
